@@ -1,0 +1,2 @@
+This week on HN: 1 AI papers people recommended 🧵 https://agilealpha1.github.io/HackerPapers/#trending
+1. Looped Models are Fast Multi-Token Predictors https://agilealpha1.github.io/HackerPapers/#paper-arxiv-2611-33896

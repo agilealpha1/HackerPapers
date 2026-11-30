@@ -2,43 +2,43 @@
 
 ```json
 {
-  "hits_stories": 26934,
-  "hits_comments": 35083,
-  "hits_thread_comments": 1236,
-  "mentions": 51634,
+  "hits_stories": 27006,
+  "hits_comments": 35160,
+  "hits_thread_comments": 1732,
+  "mentions": 51775,
   "mentions_by_kind": {
-    "submission": 24538,
-    "story_text": 457,
-    "comment": 26639
+    "submission": 24604,
+    "story_text": 463,
+    "comment": 26708
   },
-  "substantive_comment_mentions": 21531,
-  "unique_papers": 29764,
+  "substantive_comment_mentions": 21592,
+  "unique_papers": 29846,
   "unique_papers_by_source": {
-    "arxiv": 28722,
-    "openreview": 384,
-    "acl": 310,
+    "arxiv": 28797,
+    "openreview": 386,
+    "acl": 314,
     "neurips": 224,
-    "pmlr": 124
+    "pmlr": 125
   },
-  "papers_ge2_users": 6783,
+  "papers_ge2_users": 6799,
   "papers_ge2_users_by_source": {
-    "arxiv": 6649,
+    "arxiv": 6665,
     "openreview": 58,
     "neurips": 35,
     "acl": 28,
     "pmlr": 13
   },
-  "papers_ge2_substantive_users": 2640,
+  "papers_ge2_substantive_users": 2649,
   "papers_ge2_substantive_users_by_source": {
-    "arxiv": 2564,
+    "arxiv": 2573,
     "openreview": 29,
     "neurips": 25,
     "acl": 15,
     "pmlr": 7
   },
-  "papers_hackertube_bar_3users_3months": 970,
-  "papers_ge2_users_incl_threads": 6815,
-  "papers_ge2_substantive_incl_threads": 2667
+  "papers_hackertube_bar_3users_3months": 972,
+  "papers_ge2_users_incl_threads": 6839,
+  "papers_ge2_substantive_incl_threads": 2685
 }
 ```
 
@@ -61,8 +61,8 @@
 | arxiv:2206.07682 | 36 | 27 | 23 | 4 | Emergent Abilities of Large Language Models |
 | arxiv:1803.03635 | 35 | 26 | 28 | 137 | The Lottery Ticket Hypothesis: Finding Small, Trainable Neural Networks |
 | arxiv:2303.08774 | 35 | 29 | 19 | 2 | GPT-4 Technical Report |
+| arxiv:2501.12948 | 34 | 25 | 12 | 1351 | DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via RL |
 | arxiv:1410.5401 | 34 | 22 | 27 | 75 | Neural Turing Machines [pdf] |
-| arxiv:2501.12948 | 33 | 24 | 12 | 1351 | DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via RL |
 | arxiv:quant-ph/9908043 | 32 | 14 | 31 | 40 | Physical Limits to Computation (2000) [pdf] |
 | arxiv:2309.10668 | 32 | 25 | 20 | 5 | Language Modeling Is Compression |
 | arxiv:2302.13971 | 32 | 27 | 10 | 2 | LLaMA: Open and Efficient Foundation Language Models (2023) |
@@ -74,5 +74,5 @@
 | arxiv:1803.05316 | 28 | 17 | 23 | 294 | Seven Sketches in Compositionality: An Invitation to Applied Category Theory |
 | arxiv:2305.07759 | 28 | 23 | 17 | 218 | TinyStories: How Small Can Language Models Be and Still Speak Coherent English? (2023) |
 | arxiv:2412.19437 | 28 | 23 | 12 | 132 | DeepSeek-V3 Technical Report |
+| arxiv:2506.08872 | 27 | 19 | 10 | 391 | Accumulation of cognitive debt when using an AI assistant for essay writing task |
 | arxiv:2106.09685 | 27 | 21 | 13 | 42 | LORA: Low-Rank Adaptation of Large Language Models |
-| arxiv:1312.6199 | 27 | 20 | 21 | 19 | Intriguing Properties of Neural Networks [pdf] |
