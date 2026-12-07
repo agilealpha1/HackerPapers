@@ -561,3 +561,4 @@
 {"paper_id": "arxiv:2610.29162", "hf_paper": true, "github": null, "github_stars": null, "github_added_by": null, "models": [{"id": "8q0sb/qwen25-1.5b-psycholinguistic-reversal-lora", "downloads": 22, "likes": 0}], "datasets": [], "spaces": []}
 {"paper_id": "arxiv:2603.24755", "hf_paper": true, "github": "https://github.com/SprocketLab/slop-code-bench", "github_stars": 358, "github_added_by": "user", "models": [], "datasets": [], "spaces": []}
 {"paper_id": "arxiv:2611.33896", "hf_paper": true, "github": null, "github_stars": null, "github_added_by": null, "models": [{"id": "MisakiTaro0414/floodgates", "downloads": 0, "likes": 1}], "datasets": [], "spaces": []}
+{"paper_id": "arxiv:2212.11281", "hf_paper": false, "github": null, "github_stars": null, "github_added_by": null, "models": [], "datasets": [], "spaces": []}

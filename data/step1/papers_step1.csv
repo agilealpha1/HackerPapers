@@ -34,7 +34,7 @@ arxiv:1712.01208,arxiv,31,26,7,19,15,15,14,398,422,0,26,15,2017-12,2026-06,The C
 arxiv:2312.00752,arxiv,26,26,2,24,19,12,12,130,133,0,26,19,2023-12,2026-11,Mamba: Linear-Time Sequence Modeling with Selective State Spaces
 arxiv:2302.04761,arxiv,32,25,3,22,17,6,5,220,378,0,25,17,2023-02,2023-11,Toolformer: Language Models Can Teach Themselves to Use Tools
 arxiv:2101.00027,arxiv,31,25,3,22,20,20,17,184,199,0,25,20,2021-03,2026-04,The Pile: An 800GB dataset of diverse text for language modeling (2020)
-arxiv:2304.15004,arxiv,31,25,2,23,21,18,17,154,155,0,25,21,2023-05,2026-09,Are emergent abilities of large language models a mirage?
+arxiv:2304.15004,arxiv,32,25,2,23,21,19,18,154,155,0,25,21,2023-05,2026-12,Are emergent abilities of large language models a mirage?
 arxiv:1802.07068,arxiv,29,25,10,15,13,19,15,100,154,0,25,13,2018-03,2026-07,Talent vs. Luck: the role of randomness in success and failure
 arxiv:1512.03385,arxiv,26,25,2,22,19,19,17,47,48,0,25,19,2015-12,2026-10,Deep Residual Learning for Image Recognition
 arxiv:2301.10226,arxiv,29,25,8,18,13,11,8,4,24,0,25,13,2023-01,2026-08,A Watermark for Large Language Models
@@ -54,7 +54,7 @@ arxiv:2312.11514,arxiv,22,21,10,11,6,9,5,50,101,0,21,6,2023-12,2026-08,Efficient
 openreview:BZ5a1r-kVsf,openreview,26,21,7,15,14,17,14,3,12,0,21,14,2022-06,2026-09,A Path Towards Autonomous Machine Intelligence
 arxiv:1804.03748,arxiv,21,20,7,13,10,17,8,156,173,0,20,10,2018-04,2025-07,Would it be possible to detect an industrial civilization in geological record?
 arxiv:2504.17033,arxiv,20,20,11,8,5,5,3,99,135,0,20,5,2025-05,2026-02,Breaking the Sorting Barrier for Directed Single-Source Shortest Paths
-arxiv:1606.06565,arxiv,21,20,5,15,13,16,13,17,24,0,20,13,2016-06,2026-11,Concrete Problems in AI Safety
+arxiv:1606.06565,arxiv,22,20,5,15,13,17,14,17,24,0,20,13,2016-06,2026-12,Concrete Problems in AI Safety
 arxiv:2307.03172,arxiv,23,20,3,18,15,12,10,15,19,0,20,15,2023-07,2026-08,How language models use long contexts
 arxiv:2512.14982,arxiv,20,20,13,7,4,6,4,3,22,0,20,4,2025-12,2026-09,Prompt Repetition Improves Non-Reasoning LLMs
 arxiv:1503.02531,arxiv,20,20,1,19,16,18,16,2,2,0,20,16,2015-03,2026-08,Distilling the Knowledge in a Neural Network
@@ -93,6 +93,7 @@ arxiv:1202.4212,arxiv,20,17,9,9,4,11,3,213,433,0,17,4,2014-10,2026-07,Harmony Ex
 arxiv:1902.05178,arxiv,21,17,1,16,14,14,14,169,169,0,17,14,2019-02,2023-08,Spectre is here to stay: An analysis of side-channels and speculative execution
 arxiv:2409.06203,arxiv,17,17,6,10,6,7,5,159,175,0,17,6,2024-09,2026-09,Automatic Content Recognition Tracking in Smart TVs
 acl:2023.findings-acl.426,acl,17,17,4,11,10,4,4,83,92,0,17,10,2023-07,2024-05,A Parameter-Free Classification Method with Compressors
+arxiv:2503.18813,arxiv,22,17,5,12,10,13,11,71,77,0,17,10,2025-03,2026-12,CaMeL: Defeating Prompt Injections by Design
 arxiv:2405.07987,arxiv,19,17,2,15,15,11,10,34,36,0,17,15,2024-05,2026-07,Mutlimodal neural networks converge to a shared statistical model of reality
 arxiv:2501.15654,arxiv,19,17,6,11,10,10,6,12,30,0,17,10,2025-01,2026-08,People who frequently use ChatGPT for writing tasks can detect AI-generated text
 arxiv:2212.10496,arxiv,18,17,3,15,11,11,7,3,7,0,17,11,2023-01,2026-08,Hypothetical Document Embeddings
@@ -100,7 +101,6 @@ arxiv:2212.08073,arxiv,17,17,0,17,16,13,13,0,0,0,17,16,2023-02,2026-11,
 arxiv:2406.11717,arxiv,19,16,2,14,12,9,5,209,327,0,16,12,2024-06,2026-11,Refusal in language models is mediated by a single direction
 arxiv:1311.0243,arxiv,17,16,2,14,8,12,6,200,201,0,16,8,2013-11,2018-07,Majority is not Enough: Bitcoin Mining is Vulnerable
 arxiv:quant-ph/0502072,arxiv,17,16,5,12,7,13,7,94,190,0,16,7,2010-08,2023-08,NP-complete Problems and Physical Reality (2005)
-arxiv:2503.18813,arxiv,21,16,5,11,9,12,10,71,77,0,16,9,2025-03,2026-10,CaMeL: Defeating Prompt Injections by Design
 arxiv:2503.21934,arxiv,18,16,10,5,6,4,2,13,40,0,16,6,2025-03,2025-07,Proof or Bluff? Evaluating LLMs on 2025 USA Math Olympiad
 arxiv:2010.11929,arxiv,18,16,1,15,13,14,12,8,8,0,16,13,2021-07,2026-09,An Image Is Worth 16x16 Words: Transformers for Image Recognition at Scale
 arxiv:2408.10234,arxiv,17,16,7,9,3,5,1,6,26,0,16,3,2024-08,2026-07,The Unbearable Slowness of Being: Why do we live at 10 bits/s?
@@ -108,6 +108,7 @@ arxiv:2205.11916,arxiv,17,16,2,14,11,15,12,4,5,0,16,11,2022-05,2026-01,Large Lan
 arxiv:cs/0011047,arxiv,19,16,4,13,11,19,12,3,8,0,16,11,2009-05,2026-09,Don Knuth: Dancing Links
 arxiv:1602.04938,arxiv,17,16,4,12,11,13,10,3,6,0,16,11,2016-04,2024-06,“Why Should I Trust You?” Explaining the Predictions of Any Classifier [pdf]
 arxiv:2210.17323,arxiv,23,16,1,15,14,5,4,2,2,0,16,14,2023-03,2023-12,GPTQ Accurate Post-Training Quantization for Generative Pre-Trained Transformers
+arxiv:2110.09485,arxiv,23,16,3,14,12,13,11,2,5,0,16,12,2021-12,2026-12,Learning in High Dimension Always Amounts to Extrapolation
 arxiv:2012.00152,arxiv,16,15,6,9,7,12,6,406,594,0,15,7,2020-12,2025-07,Every Model Learned by Gradient Descent Is Approximately a Kernel Machine
 arxiv:2402.04494,arxiv,21,15,1,14,12,12,11,198,198,0,15,12,2024-02,2026-11,Grandmaster-Level Chess Without Search
 arxiv:2006.08381,arxiv,19,15,3,13,10,15,10,83,90,0,15,10,2020-06,2026-11,"DreamCoder: Growing Generalizable, Interpretable Knowledge"
@@ -124,6 +125,7 @@ arxiv:2205.14135,arxiv,15,15,4,11,9,12,8,3,8,0,15,9,2022-06,2025-04,FlashAttenti
 arxiv:2501.19393,arxiv,15,15,3,12,10,6,5,3,7,0,15,10,2025-02,2026-07,S1: Simple Test-Time Scaling
 arxiv:2204.02311,arxiv,17,15,3,12,11,9,9,2,5,0,15,11,2022-04,2023-05,Palm: Scaling Language Modeling with Pathways
 arxiv:2102.06824,arxiv,17,15,2,13,9,7,5,2,4,0,15,9,2021-03,2025-12,Physical Warp Drives (2021)
+arxiv:2110.01111,arxiv,14,14,6,8,3,10,3,621,760,0,14,3,2021-10,2026-12,Is this the simplest (and most surprising) sorting algorithm?
 arxiv:1712.01815,arxiv,14,14,1,13,10,9,8,539,539,0,14,10,2017-12,2025-05,Mastering Chess and Shogi by Self-Play with General Reinforcement Learning
 arxiv:1901.01973,arxiv,17,14,14,0,0,8,0,290,381,0,14,0,2019-01,2024-01,Looking Back at Postgres
 arxiv:1901.10220,arxiv,15,14,4,10,8,13,8,264,271,0,14,8,2019-01,2026-11,On the Impact of Programming Languages on Code Quality
@@ -141,11 +143,11 @@ arxiv:2502.15840,arxiv,14,14,7,7,6,5,4,14,29,0,14,6,2025-04,2025-10,Vending-Benc
 arxiv:1602.01783,arxiv,14,14,4,10,7,9,7,11,21,0,14,7,2016-02,2017-12,Deepmind Navigates 3D Maze WithAsynchronous Methods 4 Deep Reinforcement Learning
 arxiv:2608.09867,arxiv,14,14,9,5,3,4,3,9,31,0,14,3,2026-08,2026-11,Stealing Reasoning Traces from Proprietary LLM APIs
 arxiv:2310.11453,arxiv,15,14,1,12,9,10,8,6,6,0,14,9,2023-10,2026-04,BitNet: Scaling 1-Bit Transformers for Large Language Models
+arxiv:2402.03300,arxiv,15,14,6,8,5,9,6,6,15,0,14,5,2024-02,2026-12,DeepSeekMath
 arxiv:2308.01074,arxiv,14,14,9,5,5,8,5,5,24,0,14,5,2023-08,2026-03,A Practical Deep Learning-Based Acoustic Side Channel Attack on Keyboards
 arxiv:1412.6572,arxiv,20,14,3,11,11,13,11,3,6,0,14,11,2014-12,2025-07,Explaining and Harnessing Adversarial Examples
 arxiv:2408.13687,arxiv,19,14,5,10,9,7,6,3,10,0,14,9,2024-08,2026-04,Quantum error correction below the surface code threshold
 arxiv:1910.06709,arxiv,14,14,6,8,5,9,4,2,11,0,14,5,2019-10,2026-05,A (New) Simple Proof of the Quadratic Formula
-arxiv:2110.01111,arxiv,13,13,6,7,2,9,2,621,760,0,13,2,2021-10,2026-11,Is this the simplest (and most surprising) sorting algorithm?
 arxiv:2610.08144,arxiv,13,13,1,12,11,2,2,361,361,0,13,11,2026-10,2026-11,Navier–Stokes Lost in Translation
 arxiv:1909.11090,arxiv,13,13,3,10,5,10,5,285,561,0,13,5,2019-09,2025-05,What If Planet 9 Is a Primordial Black Hole?
 arxiv:1806.07366,arxiv,13,13,2,11,9,8,7,240,243,0,13,9,2018-06,2024-03,Neural Ordinary Differential Equations
@@ -165,7 +167,6 @@ arxiv:2604.04721,arxiv,15,13,6,7,3,4,3,20,32,0,13,3,2026-04,2026-10,AI Assistanc
 arxiv:math/9205211,arxiv,17,13,1,12,8,12,8,18,22,0,13,8,2013-05,2026-06,Two notes on notation (1992)
 arxiv:1910.10683,arxiv,13,13,1,12,9,8,7,12,12,0,13,9,2019-10,2024-07,Exploring the Limits of Transfer Learning with a Unified Transformer (2019)
 arxiv:1405.1548,arxiv,20,13,1,12,12,13,11,6,6,0,13,12,2014-06,2022-07,The Cellular Automaton Interpretation of Quantum Mechanics
-arxiv:2402.03300,arxiv,14,13,6,7,4,8,5,6,15,0,13,4,2024-02,2026-09,DeepSeekMath
 arxiv:1311.2901,arxiv,14,13,2,11,10,12,9,5,7,0,13,10,2014-10,2026-10,Visualizing and Understanding Convolutional Networks
 arxiv:2602.14740,arxiv,13,13,3,9,3,3,1,5,9,0,13,3,2026-02,2026-06,Frontier Models Exhibit Sophisticated Reasoning in Simulated Nuclear Crises
 arxiv:1312.0613,arxiv,15,13,1,12,10,13,11,4,4,0,13,10,2015-07,2025-11,The Habitable Epoch of the Early Universe
@@ -173,7 +174,6 @@ arxiv:2305.18290,arxiv,13,13,6,7,6,8,6,4,15,0,13,6,2023-05,2026-09,Direct Prefer
 arxiv:2507.15855,arxiv,13,13,3,10,9,6,6,4,9,0,13,9,2025-07,2026-01,Gemini 2.5 Pro Capable of Winning Gold at IMO 2025 with Prompting
 arxiv:1404.7828,arxiv,13,13,2,10,11,12,10,2,3,0,13,11,2014-05,2024-09,Deep Learning in Neural Networks: An Overview
 arxiv:2212.03860,arxiv,14,13,3,10,10,4,4,2,5,0,13,10,2022-12,2024-07,Diffusion Art or Digital Forgery? Data Replication in Diffusion Models
-arxiv:2110.09485,arxiv,20,13,2,12,11,12,10,2,3,0,13,11,2021-12,2026-10,Learning in High Dimension Always Amounts to Extrapolation
 arxiv:1512.01895,arxiv,14,13,1,12,12,12,11,1,1,0,13,12,2015-12,2025-08,Modular implicits for ad-hoc polymorphism in OCaml
 arxiv:2307.12037,arxiv,16,12,2,10,7,2,2,476,480,0,12,7,2023-07,2023-08,Room-Temperature Ambient-Pressure Superconductor LK-99 preprint revision 2
 arxiv:1608.08225,arxiv,16,12,4,8,8,14,10,434,492,0,12,8,2016-08,2023-04,Why does deep and cheap learning work so well?
@@ -329,6 +329,7 @@ arxiv:2301.00774,arxiv,10,9,1,8,6,5,5,211,211,0,9,6,2023-01,2024-04,SparseGPT: L
 arxiv:2002.09511,arxiv,11,9,5,4,3,8,3,207,230,0,9,3,2020-04,2026-03,Chronofold: A data structure for versioned text (2020)
 arxiv:2406.02528,arxiv,9,9,3,6,4,3,2,205,211,0,9,4,2024-06,2024-10,Scalable MatMul-Free Language Modeling
 arxiv:2011.07966,arxiv,11,9,3,6,5,10,6,189,379,0,9,5,2020-11,2026-05,A Modern Compiler for the French Tax Code (2020)
+arxiv:1902.04738,arxiv,9,9,3,6,5,8,5,167,173,0,9,5,2019-02,2026-12,Mesh: Compacting Memory Management for C/C++ Applications
 arxiv:2502.05171,arxiv,9,9,2,7,7,7,7,149,150,0,9,7,2025-02,2026-11,Scaling up test-time compute with latent reasoning: A recurrent depth approach
 arxiv:1902.08318,arxiv,10,9,3,5,5,9,6,139,146,0,9,5,2019-03,2026-10,Parsing gigabytes of JSON per second
 arxiv:1406.2294,arxiv,9,9,4,5,4,8,4,129,327,0,9,4,2014-08,2026-09,"A Fast, Minimal Memory, Consistent Hash Algorithm"
@@ -372,6 +373,7 @@ arxiv:2502.09992,arxiv,11,9,4,6,4,5,3,7,13,0,9,4,2025-02,2026-02,Large Language 
 arxiv:2512.09742,arxiv,9,9,6,3,2,4,2,7,24,0,9,2,2025-12,2026-07,Weird Generalization and Inductive Backdoors: New Ways to Corrupt LLMs
 arxiv:2212.14034,arxiv,10,9,6,4,2,5,2,6,18,0,9,2,2022-12,2025-08,Cramming: Training a Language Model on a Single GPU in One Day
 arxiv:2507.07935,arxiv,11,9,5,4,1,2,1,6,13,0,9,1,2025-07,2025-08,Working with AI: Measuring the Occupational Implications of Generative AI
+arxiv:2409.01754,arxiv,14,9,2,7,4,11,6,6,9,0,9,4,2025-05,2026-12,Empirical evidence of LLM's influence on human spoken communication
 arxiv:1305.3913,arxiv,9,9,2,7,3,4,3,5,6,0,9,3,2013-05,2016-02,Indication of anomalous heat energy production in a reactor device
 arxiv:cs/0610105,arxiv,9,9,1,8,5,8,4,4,4,0,9,5,2007-11,2026-04,How to Break Anonymity of the Net&#64258;ix Prize Dataset (PDF)
 arxiv:2103.02282,arxiv,9,9,6,3,2,3,1,4,12,0,9,2,2021-03,2021-05,Who Can Find My Devices? Security and Privacy of Apple's Bluetooth Tracking
@@ -419,7 +421,6 @@ arxiv:2510.15511,arxiv,8,8,6,2,1,2,1,231,241,0,8,1,2025-10,2026-04,Language mode
 arxiv:1904.12320,arxiv,8,8,4,4,3,5,3,217,221,0,8,3,2019-05,2023-04,How to fit any dataset with a single parameter
 arxiv:2110.07450,arxiv,9,8,6,2,2,3,3,204,218,0,8,2,2021-10,2026-07,Bugs in our pockets: the risks of client-side scanning
 arxiv:1607.01759,arxiv,8,8,2,6,6,4,3,169,170,0,8,6,2016-07,2024-06,Bag of Tricks for Efficient Text Classification
-arxiv:1902.04738,arxiv,8,8,3,5,4,7,4,167,173,0,8,4,2019-02,2025-01,Mesh: Compacting Memory Management for C/C++ Applications
 arxiv:2207.02098,arxiv,14,8,2,7,6,11,7,164,169,0,8,6,2022-07,2026-07,Neural Networks and the Chomsky Hierarchy
 arxiv:2203.03456,arxiv,8,8,3,5,1,5,1,163,181,0,8,1,2022-11,2023-12,Negative-weight single-source shortest paths in near-linear time
 arxiv:2111.12800,arxiv,8,8,3,5,2,2,2,163,169,0,8,2,2025-02,2025-03,Tiny Pointers
@@ -462,7 +463,6 @@ arxiv:2605.22763,arxiv,8,8,5,3,2,4,2,7,15,0,8,2,2026-05,2026-10,Google DeepMind 
 arxiv:1504.00702,arxiv,10,8,2,6,6,7,6,6,11,0,8,6,2015-05,2017-05,End-To-End Training of Deep Visuomotor Policies
 arxiv:1502.05698,arxiv,10,8,2,6,3,7,5,6,8,0,8,3,2015-02,2025-10,"Towards AI-Complete Question Answering, Using Deep Learning"
 arxiv:1603.07285,arxiv,8,8,6,2,1,8,1,6,18,0,8,1,2016-03,2022-08,A guide to convolution arithmetic for deep learning
-arxiv:2409.01754,arxiv,13,8,2,6,3,10,5,6,9,0,8,3,2025-05,2026-11,Empirical evidence of LLM's influence on human spoken communication
 arxiv:2606.03811,arxiv,9,8,4,4,3,4,2,6,22,0,8,3,2026-06,2026-10,AI Agents Enable Adaptive Computer Worms
 arxiv:math/0702396,arxiv,9,8,7,1,0,7,0,5,15,0,8,0,2011-02,2026-08,Terence Tao: What is good mathematics?
 arxiv:2009.04374,arxiv,12,8,4,4,4,6,4,5,11,0,8,4,2020-09,2024-01,Assessing Game Balance with AlphaZero: Exploring Alternative Rule Sets in Chess
@@ -527,6 +527,7 @@ arxiv:2402.05120,arxiv,9,7,3,5,4,6,4,288,293,0,7,4,2024-02,2025-01,More Agents I
 arxiv:2304.14717,arxiv,14,7,2,5,4,7,5,287,290,0,7,4,2023-05,2026-05,faulTPM: Exposing AMD fTPMs' Deepest Secrets
 arxiv:2204.06974,arxiv,8,7,1,7,4,5,4,275,275,0,7,4,2022-04,2025-12,Planting Undetectable Backdoors in Machine Learning Models
 arxiv:1905.12133,arxiv,7,7,1,6,4,6,4,260,260,0,7,4,2019-05,2021-06,One SQL to Rule Them All: Management of Streams and Tables
+arxiv:2610.29162,arxiv,7,7,3,4,4,3,3,259,267,137,144,125,2026-10,2026-12,Why is AI generated language so hard to understand?
 arxiv:1901.09056,arxiv,7,7,5,2,2,5,2,250,348,0,7,2,2019-01,2025-11,Analyzing the Performance of WebAssembly vs. Native Code
 arxiv:2405.04517,arxiv,7,7,1,6,4,4,3,197,197,0,7,4,2024-05,2025-02,xLSTM: Extended Long Short-Term Memory
 arxiv:2007.09560,arxiv,7,7,4,3,2,5,2,195,201,0,7,2,2020-07,2025-10,The Overfitted Brain: Dreams evolved to assist generalization
@@ -620,6 +621,7 @@ arxiv:2206.10257,arxiv,10,7,3,5,4,5,4,3,8,0,7,4,2022-07,2026-04,Satoshi Nakamoto
 arxiv:2301.04589,arxiv,17,7,2,6,5,9,6,3,8,0,7,5,2023-02,2026-05,Memory Augmented Large Language Models Are Computationally Universal
 arxiv:2404.13208,arxiv,8,7,4,3,2,5,2,3,7,0,7,2,2024-04,2026-06,OpenAI: Training LLMs to Prioritize Privileged Instructions
 arxiv:2405.04434,arxiv,8,7,1,6,6,6,6,3,3,0,7,6,2025-01,2026-06,"DeepSeek-V2: A Strong, Economical, and Efficient MOE Language Model"
+arxiv:2507.14805,arxiv,7,7,2,5,3,5,1,3,5,0,7,3,2026-03,2026-12,Subliminal learning: LLM transmit behavioral traits via hidden signals in data
 arxiv:2603.19461,arxiv,7,7,3,2,3,3,2,3,8,0,7,3,2026-03,2026-05,Hyperagents
 arxiv:1612.08242,arxiv,8,7,2,5,5,7,5,2,3,0,7,5,2016-12,2020-07,"YOLO9000: Better, Faster, Stronger"
 arxiv:quant-ph/9907009,arxiv,10,7,2,6,6,9,6,2,5,0,7,6,2012-03,2019-01,The importance of quantum decoherence in brain processes (1999)
@@ -662,7 +664,6 @@ arxiv:2207.08815,arxiv,6,6,3,3,2,4,2,315,530,0,6,2,2022-07,2024-03,Why do tree-b
 arxiv:2405.09818,arxiv,6,6,4,2,2,3,2,304,315,0,6,2,2024-05,2026-06,Chameleon: Meta’s New Multi-Modal LLM
 arxiv:2404.19737,arxiv,7,6,2,4,3,4,2,302,303,0,6,3,2024-05,2026-10,Better and Faster Large Language Models via Multi-Token Prediction
 arxiv:2012.06884,arxiv,6,6,3,3,2,4,2,294,304,0,6,2,2020-12,2026-09,Air-FI: Generating Covert Wi-Fi Signals from Air-Gapped Computers
-arxiv:2610.29162,arxiv,6,6,3,3,3,2,2,259,267,137,143,124,2026-10,2026-11,Why is AI generated language so hard to understand?
 arxiv:2208.14755,arxiv,7,6,3,4,4,3,3,246,249,0,6,4,2022-09,2023-09,Python type hints are Turing complete
 arxiv:2601.20245,arxiv,7,6,1,4,4,4,3,236,236,0,6,4,2026-01,2026-06,How AI impacts skill formation
 arxiv:2106.10860,arxiv,7,6,2,4,3,5,2,235,239,0,6,3,2021-06,2024-05,Multiplying Matrices Without Multiplying
@@ -809,7 +810,6 @@ arxiv:2510.01171,arxiv,6,6,4,2,2,5,2,3,7,0,6,2,2025-10,2026-10,Verbalized Sampli
 arxiv:2510.14901,arxiv,6,6,5,1,1,2,1,3,10,0,6,1,2025-10,2025-12,Reasoning with Sampling: Your Base Model Is Smarter Than You Think
 arxiv:2512.08296,arxiv,7,6,5,1,1,4,1,3,9,0,6,1,2025-12,2026-04,Towards a Science of Scaling Agent Systems
 arxiv:2512.04123,arxiv,6,6,5,1,1,4,1,3,8,1,6,2,2025-12,2026-11,Measuring Agents in Production
-arxiv:2507.14805,arxiv,6,6,2,4,3,4,1,3,5,0,6,3,2026-03,2026-10,Subliminal learning: LLM transmit behavioral traits via hidden signals in data
 arxiv:1610.05256,arxiv,6,6,1,5,3,4,2,2,2,0,6,3,2016-10,2020-10,Achieving Human Parity in Conversational Speech Recognition
 arxiv:1606.03657,arxiv,7,6,1,5,5,7,6,2,2,0,6,5,2016-06,2017-09,InfoGAN: Representation Learning by Generative Adversarial Nets
 arxiv:1512.00567,arxiv,6,6,2,4,4,5,4,2,4,0,6,4,2015-12,2017-04,Rethinking the Inception Architecture for Computer Vision
@@ -850,7 +850,9 @@ arxiv:astro-ph/0310808,arxiv,10,6,0,6,4,9,7,0,0,0,6,4,2011-07,2024-10,
 arxiv:1105.3796,arxiv,6,6,0,6,5,5,4,0,0,0,6,5,2011-06,2018-11,
 arxiv:math/0406077,arxiv,6,6,0,6,3,4,3,0,0,0,6,3,2013-10,2026-07,
 arxiv:1212.5605,arxiv,6,6,0,6,4,3,2,0,0,0,6,4,2013-09,2016-09,
+arxiv:quant-ph/0112176,arxiv,6,6,0,6,4,5,3,0,0,0,6,4,2013-09,2026-12,
 arxiv:gr-qc/9704009,arxiv,7,6,0,6,2,7,3,0,0,0,6,2,2012-12,2020-04,
+arxiv:1301.7007,arxiv,9,6,0,6,6,9,8,0,0,0,6,6,2013-04,2026-12,
 arxiv:1506.02142,arxiv,6,6,0,6,6,6,6,0,0,0,6,6,2015-09,2023-01,
 arxiv:1509.03622,arxiv,6,6,0,6,2,3,1,0,0,0,6,2,2015-10,2021-08,
 arxiv:1310.4546,arxiv,6,6,0,6,6,3,3,0,0,0,6,6,2015-08,2019-06,
@@ -897,6 +899,7 @@ arxiv:2405.10387,arxiv,5,5,1,4,4,5,4,178,178,0,5,4,2024-05,2026-05,Grothendieck�
 arxiv:2510.01395,arxiv,5,5,5,0,0,4,0,175,188,0,5,0,2025-10,2026-08,Sycophantic AI Decreases Prosocial Intentions and Promotes Dependence (2025)
 arxiv:2406.05587,arxiv,11,5,3,3,3,7,7,174,183,0,5,3,2024-06,2025-12,Creativity has left the chat: The price of debiasing language models
 arxiv:2302.10149,arxiv,5,5,2,3,1,4,1,171,175,0,5,1,2023-02,2025-03,Poisoning web-scale training datasets is practical
+arxiv:2401.05375,arxiv,5,5,1,4,4,3,2,166,166,0,5,4,2024-12,2026-12,Classical sorting algorithms as a model of morphogenesis (2023)
 arxiv:1511.09249,arxiv,5,5,2,3,3,4,3,155,156,0,5,3,2015-12,2023-11,On Learning to Think: Algorithmic Information Theory
 arxiv:2305.02301,arxiv,7,5,1,5,5,4,4,153,153,0,5,5,2023-05,2025-01,Distilling Step-by-Step Outperforming Larger Language Models with Less Training
 arxiv:2508.21038,arxiv,5,5,1,4,3,3,2,151,151,0,5,3,2025-08,2025-10,The Theoretical Limitations of Embedding-Based Retrieval
@@ -934,7 +937,7 @@ arxiv:1908.09339,arxiv,5,5,2,3,1,2,1,90,93,0,5,1,2019-08,2019-09,The Spaceline: 
 arxiv:2512.09643,arxiv,5,5,1,4,4,3,2,90,90,0,5,4,2025-12,2026-06,An Orbital House of Cards: Frequent Megaconstellation Close Conjunctions
 arxiv:1606.04442,arxiv,5,5,1,4,2,4,2,79,79,0,5,2,2016-07,2020-10,DeepMath – Deep Sequence Models for Premise Selection
 arxiv:2509.12351,arxiv,5,5,5,0,0,2,0,78,87,0,5,0,2025-09,2025-10,Space Mission Options for Reconnaissance and Mitigation of Asteroid 2024 YR4
-arxiv:2507.09369,arxiv,5,5,2,3,3,3,3,78,81,0,5,3,2026-07,2026-10,A taxonomy of omnicidal futures involving artificial intelligence (2025)
+arxiv:2507.09369,arxiv,6,5,2,3,3,4,4,78,81,0,5,3,2026-07,2026-12,A taxonomy of omnicidal futures involving artificial intelligence (2025)
 arxiv:quant-ph/9809016,arxiv,5,5,2,3,2,5,2,74,75,0,5,2,2007-06,2018-10,An Introduction to Quantum Computing for Non-Physicists (2000) [pdf]
 arxiv:2310.02989,arxiv,13,5,1,5,4,5,5,72,72,0,5,4,2023-10,2024-10,xVal: A continuous number encoding for large language models
 arxiv:1801.04016,arxiv,5,5,1,4,2,3,2,71,71,0,5,2,2018-01,2025-07,Theoretical Impediments to Machine Learning with Seven Sparks from Causality
@@ -1051,10 +1054,11 @@ arxiv:2403.17887,arxiv,5,5,2,3,2,3,2,4,6,0,5,2,2024-03,2024-07,The Unreasonable 
 arxiv:2502.06786,arxiv,5,5,5,0,0,1,0,4,12,0,5,0,2025-02,2025-02,Matryoshka Quantization
 arxiv:2506.22405,arxiv,5,5,3,2,2,2,2,4,8,0,5,2,2025-06,2025-07,Sequential Diagnosis with Language Models
 arxiv:2509.01092,arxiv,5,5,4,0,0,3,0,4,11,0,5,0,2025-09,2025-11,Refrag: Rethinking RAG Based Decoding
-arxiv:2512.03262,arxiv,5,5,4,0,1,3,1,4,9,1,6,1,2025-12,2026-11,Is Vibe Coding Safe? Benchmarking Vulnerability of Agent-Generated Code
+arxiv:2512.03262,arxiv,5,5,4,0,1,3,1,4,10,1,6,1,2025-12,2026-11,Is Vibe Coding Safe? Benchmarking Vulnerability of Agent-Generated Code
 arxiv:2605.01172,arxiv,5,5,1,4,3,1,1,4,4,0,5,3,2026-05,2026-05,A Theory of Generalization in Deep Learning
 arxiv:2604.08407,arxiv,6,5,3,2,2,3,2,4,8,0,5,2,2026-04,2026-09,Your Agent Is Mine: Measuring Malicious Attacks on the LLM Supply Chain
 arxiv:2602.10181,arxiv,5,5,4,1,0,4,0,4,13,0,5,0,2026-04,2026-09,Why do we do astrophysics?
+arxiv:2612.02442,arxiv,6,5,4,2,1,1,1,4,11,1,6,2,2026-12,2026-12,"Bash and JSON Is All You Need: Microsoft Deletes Every Agent Tool, Beats Claude"
 arxiv:1304.0445,arxiv,5,5,3,2,1,5,1,3,7,0,5,1,2013-04,2019-02,Winter is Coming
 arxiv:1111.4503,arxiv,5,5,3,2,1,5,1,3,7,0,5,1,2011-11,2013-04,The Anatomy of the Facebook Social Graph
 arxiv:1110.2832,arxiv,5,5,1,4,0,5,0,3,3,0,5,0,2011-10,2024-10,The most informative abstract ever (re: speeding neutrinos)
@@ -1154,6 +1158,7 @@ arxiv:2501.16496,arxiv,5,5,3,2,2,5,2,2,5,0,5,2,2025-01,2026-10,Open Problems in 
 arxiv:1503.09060,arxiv,5,5,2,3,2,4,2,2,4,0,5,2,2016-07,2025-02,A Tutorial Introduction to the Lambda Calculus (2015)
 arxiv:2504.13837,arxiv,6,5,2,3,3,6,3,2,6,0,5,3,2025-04,2026-11,Does RL Incentivize Reasoning Capacity in LLMs Beyond the Base Model?
 arxiv:2505.23877,arxiv,5,5,1,4,2,1,1,2,2,0,5,2,2025-06,2025-06,Gravitational Bounce from the Quantum Exclusion Principle
+arxiv:2603.28846,arxiv,5,5,1,4,4,2,2,2,2,0,5,4,2026-04,2026-12,Securing ECC Cryptocurrencies Against Quantum Vulnerabilities
 arxiv:2404.16130,arxiv,5,5,1,3,2,5,2,2,2,0,5,2,2024-07,2026-06,From Local to Global: A Graph RAG Approach to Query-Focused Summarization
 arxiv:hep-th/9409089,arxiv,6,5,1,5,4,3,3,2,2,0,5,4,2018-06,2026-09,The World as a Hologram
 arxiv:1605.05396,arxiv,5,5,1,4,3,5,3,1,1,0,5,3,2016-05,2016-12,Generative Adversarial Text to Image Synthesis
@@ -1185,7 +1190,6 @@ arxiv:2506.13131,arxiv,6,5,0,4,5,5,5,0,0,0,5,5,2025-12,2026-07,
 arxiv:0910.5294,arxiv,5,5,0,4,4,5,4,0,0,0,5,4,2010-10,2024-12,
 arxiv:quant-ph/9801041,arxiv,6,5,0,5,5,5,5,0,0,0,5,5,2010-05,2026-06,
 arxiv:1107.4524,arxiv,8,5,0,5,4,7,5,0,0,0,5,4,2011-10,2017-08,
-arxiv:1301.7007,arxiv,7,5,0,5,5,7,7,0,0,0,5,5,2013-04,2026-01,
 arxiv:math/9405205,arxiv,5,5,0,5,4,5,4,0,0,0,5,4,2015-06,2024-05,
 arxiv:1411.4555,arxiv,5,5,0,5,4,3,3,0,0,0,5,4,2014-11,2016-06,
 arxiv:1503.01007,arxiv,5,5,0,5,5,4,4,0,0,0,5,5,2015-05,2023-01,
@@ -1375,6 +1379,7 @@ arxiv:1104.5466,arxiv,7,4,1,3,2,7,5,38,38,0,4,2,2016-07,2026-11,Notes on a New P
 arxiv:1706.07068,arxiv,4,4,3,1,1,3,1,37,40,0,4,1,2017-06,2018-09,CAN: Generating Art by Learning About Styles and Deviating from Style Norms
 arxiv:1909.06300,arxiv,5,4,1,3,2,5,2,37,37,0,4,2,2019-10,2023-09,Analysis of Solitaire Cipher
 arxiv:2005.04305,arxiv,4,4,2,2,2,4,2,37,38,0,4,2,2020-05,2022-03,Measuring the Algorithmic Efficiency of Neural Networks
+arxiv:2105.10461,arxiv,17,4,2,2,2,13,13,36,39,0,4,2,2022-03,2026-12,Edelman's Steps Toward a Conscious Artifact (2021)
 arxiv:1506.07285,arxiv,4,4,2,2,2,3,2,35,47,0,4,2,2015-06,2016-07,Ask Me Anything: Dynamic Memory Networks for Natural Language Processing
 arxiv:2005.03085,arxiv,4,4,1,3,3,2,2,34,34,0,4,3,2020-05,2020-06,The disease-induced herd immunity level for Covid-19 is lower than the classical
 arxiv:1807.05308,arxiv,6,4,2,4,2,5,2,33,38,0,4,2,2018-07,2025-11,MIT TabulaROSA: Tabular OS Arch for Massively Parallel Heterogeneous Comp Engine
@@ -1439,6 +1444,7 @@ arxiv:1709.06678,arxiv,4,4,2,2,1,3,1,7,8,0,4,1,2017-09,2018-05,A blueprint for d
 arxiv:2108.02497,arxiv,5,4,4,0,0,3,0,7,18,0,4,0,2021-08,2024-04,How to avoid machine learning pitfalls
 arxiv:2411.02265,arxiv,4,4,2,2,2,1,1,7,12,0,4,2,2024-11,2024-11,Hunyuan-Large: An Open-Source Moe Model with 52B Activated Parameters
 arxiv:2608.27454,arxiv,4,4,3,1,1,2,1,7,9,0,4,1,2026-08,2026-11,Compiling Agent Experience into Persistent Knowledge for Skill Evolution
+arxiv:2612.03914,arxiv,5,4,2,3,2,1,1,7,8,0,4,2,2026-12,2026-12,"""I Know Better Than You"": Evaluating Silent Instruction Overrides Across 15 LLMs"
 arxiv:1309.4168,arxiv,4,4,1,3,3,4,3,6,6,0,4,3,2013-10,2017-03,Exploiting Similarities Among Languages for Machine Translation (2013)
 arxiv:1703.00522,arxiv,5,4,4,1,1,2,1,6,12,0,4,1,2017-03,2017-05,Deepmind – Understanding Synthetic Gradients and Decoupled Neural Interfaces
 arxiv:1709.02755,arxiv,4,4,3,1,1,2,1,6,9,0,4,1,2017-09,2024-10,Training RNNs as Fast as CNNs
@@ -1578,6 +1584,7 @@ arxiv:2609.04170,arxiv,4,4,3,1,0,1,0,3,7,0,4,0,2026-09,2026-09,"A Case Study on 
 arxiv:2609.40303,arxiv,4,4,4,0,0,1,0,3,8,0,4,0,2026-10,2026-10,How Much of a Harness Does a Strong Agent Need for Autonomous ML Engineering?
 arxiv:2006.09661,arxiv,4,4,1,3,2,4,2,3,3,0,4,2,2020-06,2026-09,Implicit Neural Representations with Periodic Activation Functions (2020)
 openreview:r1xMH1BtvB,openreview,4,4,2,2,1,2,1,3,6,0,4,1,2020-03,2020-07,"Google releases ELECTRA, a more efficient NLP model"
+arxiv:2611.05306,arxiv,5,4,1,3,3,2,2,3,3,0,4,3,2026-11,2026-12,You don't need long context
 arxiv:0906.2789,arxiv,4,4,1,3,1,2,1,2,2,0,4,1,2009-06,2020-11,Benford's Law anomalies in the 2009 Iranian presidential election
 arxiv:1302.5966,arxiv,4,4,1,3,3,4,3,2,2,0,4,3,2013-03,2018-05,The cost of high frequency trading infrastructure between NY and Chicago
 arxiv:math/0606441,arxiv,4,4,2,2,1,4,1,2,4,0,4,1,2012-04,2020-11,"""Classiﬁer Technology and the Illusion of Progress"" by  David J. Hand"
@@ -1674,7 +1681,6 @@ arxiv:2510.26787,arxiv,4,4,3,1,1,3,1,2,6,1,4,1,2025-11,2026-11,Remote Labor Inde
 arxiv:2510.06105,arxiv,4,4,3,1,1,1,1,2,5,0,4,1,2025-10,2025-10,Moloch's Bargain: Troubling emergent behavior in LLM
 arxiv:2507.07505,arxiv,4,4,3,1,1,2,1,2,4,0,4,1,2026-01,2026-02,Hallucination Stations: On Some Basic Limitations of Transformer-Based Language
 arxiv:2604.20329,arxiv,4,4,2,2,1,2,1,2,4,0,4,1,2026-04,2026-06,Image Generators Are Generalist Vision Learners
-arxiv:2603.28846,arxiv,4,4,1,3,3,1,1,2,2,0,4,3,2026-04,2026-04,Securing ECC Cryptocurrencies Against Quantum Vulnerabilities
 arxiv:2603.24621,arxiv,4,4,2,2,2,2,1,2,4,0,4,2,2026-03,2026-08,ARC-AGI-3: A New Challenge for Frontier Agentic Intelligence
 arxiv:2606.19317,arxiv,4,4,3,1,1,3,1,2,5,0,4,1,2026-06,2026-08,Explaining Attention with Program Synthesis
 arxiv:2608.31126,arxiv,4,4,1,3,2,1,1,2,2,0,4,2,2026-09,2026-09,Bounded gaps between primes – Julia Stadlmann
@@ -1739,6 +1745,7 @@ arxiv:2505.09598,arxiv,4,4,1,3,3,2,2,1,1,0,4,3,2025-08,2026-04,"How Hungry Is AI
 arxiv:1803.04585,arxiv,10,4,1,3,3,8,7,1,1,0,4,3,2018-06,2026-01,Categorizing Variants of Goodhart's Law
 arxiv:2603.09678,arxiv,4,4,1,3,1,3,1,1,1,0,4,1,2026-03,2026-10,Evaluating Genuine Reasoning in LLMs via Esoteric Programming Languages
 neurips:n5021,neurips,4,4,1,3,2,4,2,1,1,0,4,2,2016-03,2019-06,Distributed Representations of Words and Phrases and Their Compositionality [pdf]
+arxiv:1706.06752,arxiv,4,4,1,3,2,4,2,1,1,0,4,2,2018-06,2026-12,Quantum resource estimates for computing elliptic curve discrete logarithms
 arxiv:2405.13063,arxiv,4,4,0,3,4,2,2,0,0,0,4,4,2024-06,2024-09,
 arxiv:2406.09246,arxiv,4,4,0,3,2,4,2,0,0,0,4,2,2024-08,2025-03,
 arxiv:2004.12832,arxiv,4,4,0,3,3,4,3,0,0,0,4,3,2024-01,2025-01,
@@ -1747,7 +1754,6 @@ arxiv:1206.5533,arxiv,4,4,0,3,4,4,4,0,0,0,4,4,2013-11,2016-05,
 arxiv:1201.3798,arxiv,9,4,0,4,4,9,9,0,0,0,4,4,2012-01,2024-08,
 arxiv:quant-ph/0301141,arxiv,5,4,0,4,2,5,3,0,0,0,4,2,2013-07,2023-07,
 arxiv:1202.5708,arxiv,4,4,0,4,4,4,4,0,0,0,4,4,2012-11,2022-01,
-arxiv:quant-ph/0112176,arxiv,4,4,0,4,2,4,2,0,0,0,4,2,2013-09,2026-03,
 arxiv:1005.3035,arxiv,4,4,0,4,4,4,4,0,0,0,4,4,2013-07,2024-01,
 arxiv:1207.7235,arxiv,4,4,0,4,3,3,3,0,0,0,4,3,2012-08,2021-01,
 arxiv:0908.1787,arxiv,6,4,0,4,4,5,5,0,0,0,4,4,2015-06,2024-12,
@@ -1908,7 +1914,6 @@ arxiv:2210.04045,arxiv,3,3,2,1,1,2,1,168,170,0,3,1,2022-10,2025-05,The FBHHRBNRS
 arxiv:2404.08801,arxiv,3,3,2,1,1,1,1,168,172,0,3,1,2024-04,2024-04,Megalodon: Efficient LLM Pretraining and Inference with Unlimited Context Length
 arxiv:1610.07690,arxiv,3,3,2,1,0,3,0,166,230,0,3,0,2016-12,2018-12,Operational calculus on programming spaces and generalized tensor networks
 arxiv:2202.05780,arxiv,6,3,2,1,1,6,2,166,167,0,3,1,2022-02,2026-03,A modern self-referential weight matrix that learns to modify itself
-arxiv:2401.05375,arxiv,3,3,1,2,2,2,1,166,166,0,3,2,2024-12,2026-07,Classical sorting algorithms as a model of morphogenesis (2023)
 arxiv:1802.04718,arxiv,3,3,3,0,0,1,0,165,168,0,3,0,2018-02,2018-02,The random walk of cars and their collision probabilities with planets
 arxiv:2305.12050,arxiv,3,3,1,2,1,2,1,165,165,0,3,1,2023-06,2024-05,CodeCompose: A large-scale industrial deployment of AI-assisted code authoring
 arxiv:2111.05803,arxiv,3,3,2,1,1,2,1,163,168,0,3,1,2021-11,2023-04,Gradients are not all you need
@@ -2093,7 +2098,6 @@ arxiv:2207.08143,arxiv,3,3,2,1,1,2,1,37,39,0,3,1,2022-12,2023-02,Can large langu
 arxiv:2210.10749,arxiv,4,3,1,3,2,3,2,37,37,0,3,2,2023-01,2023-06,Transformers Learn Shortcuts to Automata
 arxiv:2506.20057,arxiv,4,3,1,2,2,4,2,37,37,0,3,2,2025-06,2026-03,Universal pre-training by iterated random computation
 arxiv:1605.02817,arxiv,3,3,2,1,1,3,1,36,45,0,3,1,2016-05,2016-09,Unethical Research: How to Create a Malevolent Artificial Intelligence
-arxiv:2105.10461,arxiv,16,3,2,1,1,12,12,36,39,0,3,1,2022-03,2024-06,Edelman's Steps Toward a Conscious Artifact (2021)
 arxiv:2509.11849,arxiv,3,3,3,0,0,1,0,36,46,0,3,0,2025-09,2025-09,Can LIGO Detect Daylight Savings Time?
 arxiv:1310.1095,arxiv,3,3,1,2,0,1,0,35,35,0,3,0,2014-05,2014-05,Relation between the psychological and thermodynamic arrows of time
 arxiv:1511.08497,arxiv,3,3,2,1,1,3,1,35,37,0,3,1,2015-12,2018-02,SWIM: Synthesizing What I Mean
@@ -2158,6 +2162,7 @@ arxiv:1803.07199,arxiv,3,3,1,2,2,3,2,13,13,0,3,2,2019-02,2022-01,Show HN: Twelve
 arxiv:2505.11480,arxiv,3,3,2,1,1,3,1,13,16,0,3,1,2025-05,2026-01,Improving Assembly Code Performance with LLMss via Reinforcement Learning
 arxiv:2605.28781,arxiv,3,3,2,1,1,2,1,13,16,0,3,1,2026-05,2026-06,The Sum-Product conjecture is false for real numbers
 arxiv:2606.00206,arxiv,3,3,1,2,2,2,2,13,13,0,3,2,2026-06,2026-09,"Quantized Reasoning Models Think They Need to Think Longer, but They Do Not"
+arxiv:2612.02638,arxiv,3,3,3,0,0,1,0,13,20,2,5,0,2026-12,2026-12,AI Agents Enable Mass Profiling: Matching PIs at 18x Lower Cost
 arxiv:1608.05148,arxiv,3,3,2,1,1,3,1,12,15,0,3,1,2016-08,2017-02,Full Resolution Image Compression with Recurrent Neural Networks
 arxiv:1809.10897,arxiv,3,3,1,2,2,3,2,12,12,0,3,2,2018-10,2022-01,CISP: A Speed-Of-Light Internet Service Provider
 arxiv:1906.05856,arxiv,3,3,1,2,2,3,2,12,12,0,3,2,2021-10,2023-04,Detecting Photoshopped Faces by Scripting Photoshop (2019)
@@ -2190,6 +2195,7 @@ arxiv:2210.00881,arxiv,3,3,3,0,0,1,0,8,12,0,3,0,2022-10,2022-10,ML Paper Count D
 arxiv:2311.05556,arxiv,4,3,2,1,1,1,1,8,12,0,3,1,2023-11,2023-11,LCM-LoRA: A Universal Stable-Diffusion Acceleration Module
 arxiv:2502.02750,arxiv,3,3,3,0,0,1,0,8,15,0,3,0,2025-02,2025-02,Cache Is King: Smart Page Eviction with eBPF
 arxiv:2605.09998,arxiv,3,3,2,1,1,3,1,8,10,0,3,1,2026-05,2026-09,Continual Harness: Online Adaptation for Self-Improving Foundation Agents
+arxiv:2611.18856,arxiv,3,3,2,1,0,2,0,8,9,1,4,1,2026-11,2026-12,Self-Improvement Memory Enables Continual Recursive Self-Improvement
 arxiv:0712.1320,arxiv,3,3,1,2,2,3,2,7,7,0,3,2,2009-10,2026-10,A Beginner's Guide to Forcing
 arxiv:1902.03256,arxiv,3,3,2,1,1,3,1,7,9,0,3,1,2019-02,2020-03,Practical Enclave Malware with Intel SGX
 arxiv:1902.01046,arxiv,3,3,2,1,1,2,1,7,11,0,3,1,2019-02,2019-05,Towards Federated Learning at Scale
@@ -2228,6 +2234,7 @@ arxiv:2508.04701,arxiv,3,3,2,1,1,3,1,6,8,0,3,1,2025-08,2026-01,Rethinking Analyt
 arxiv:2511.13029,arxiv,3,3,2,1,1,2,1,6,8,0,3,1,2025-11,2026-04,AA-Omniscience: Evaluating Cross-Domain Knowledge Reliability in Language Models
 arxiv:2509.21039,arxiv,3,3,2,1,0,3,0,6,8,0,3,0,2025-10,2026-01,Mojo: MLIR-Based Performance-Portable HPC Science Kernels on GPUs
 arxiv:2611.26216,arxiv,3,3,3,0,0,1,0,6,12,2,5,0,2026-11,2026-11,Frontier models need only one text to unmask its human or AI author
+arxiv:2612.03144,arxiv,3,3,3,0,0,1,0,6,12,0,3,0,2026-12,2026-12,The Riemann Hypothesis for Humans
 arxiv:1304.5485,arxiv,4,3,2,1,0,2,0,5,12,0,3,0,2013-04,2013-07,An Introduction to Quantum Programming in Quipper
 arxiv:1606.00484,arxiv,3,3,2,1,0,2,0,5,6,0,3,0,2016-06,2017-11,Fast Deterministic Selection
 arxiv:1702.06715,arxiv,3,3,1,2,1,3,1,5,5,0,3,1,2017-02,2022-07,Leaking (a Lot Of) Data from Air-Gapped Computers via the (small) Hard Drive LED
@@ -2314,6 +2321,7 @@ arxiv:1407.1898,arxiv,3,3,1,2,1,3,1,4,4,0,3,1,2018-06,2024-04,Multiplicative Dou
 arxiv:2403.00742,arxiv,3,3,2,1,0,1,0,4,5,0,3,0,2024-03,2024-03,Dialect prejudice predicts AI decisions about people's character
 arxiv:2406.13843,arxiv,3,3,3,0,0,3,0,4,9,0,3,0,2024-06,2024-08,Generative AI Misuse: A Taxonomy of Tactics and Insights from Real-World Data
 arxiv:2407.07097,arxiv,4,3,2,1,0,2,0,4,8,0,3,0,2024-07,2024-08,Do SETI Optimists Have a Fine-Tuning Problem?
+arxiv:2411.10406,arxiv,3,3,2,1,1,3,1,4,6,0,3,1,2024-11,2026-12,How to Build a Quantum Supercomputer: Scaling Challenges and Opportunities
 arxiv:2409.05400,arxiv,3,3,3,0,0,2,0,4,6,0,3,0,2024-10,2024-11,On cat-human interaction from the viewpoint of physics: an equation of motion
 arxiv:2409.17270,arxiv,5,3,2,2,2,3,1,4,7,0,3,2,2024-10,2025-10,Proof of Thought: Neurosymbolic Program Synthesis for Interpretable Reasoning
 arxiv:2501.07238,arxiv,4,3,3,0,0,1,0,4,10,0,3,0,2025-01,2025-01,Lessons from Red Teaming 100 Generative AI Products
@@ -2338,6 +2346,7 @@ arxiv:2605.26492,arxiv,3,3,2,1,0,3,0,4,7,0,3,0,2026-06,2026-10,"Elias in the Lig
 arxiv:2608.10218,arxiv,3,3,2,1,0,1,0,4,6,0,3,0,2026-08,2026-08,Mind Viruses: Self-Propagating Ideas in Multi-Agent LLM Systems (Anthropic)
 arxiv:2609.30063,arxiv,3,3,3,0,0,2,0,4,9,0,3,0,2026-09,2026-11,Self-Play Pretraining with Zero Data
 arxiv:2610.16733,arxiv,3,3,3,0,0,1,0,4,6,0,3,0,2026-10,2026-10,Assessing AI agents at autonomous theoretical physics problem solving
+arxiv:2610.02185,arxiv,3,3,3,0,0,2,0,4,6,0,3,0,2026-10,2026-11,LoopCD: Decoding Looped Transformers Better for Almost Free
 arxiv:2609.24779,arxiv,3,3,1,2,1,2,1,4,4,0,3,1,2026-09,2026-10,Notes on a strongly aperiodic monotile in E^3
 arxiv:2609.11814,arxiv,3,3,3,0,0,1,0,4,7,0,3,0,2026-09,2026-09,Don't Trust the Super-App: A Case Study of Russia's Max
 arxiv:2301.13196,arxiv,3,3,1,2,1,3,1,4,4,0,3,1,2023-06,2026-09,Looped Transformers as Programmable Computers (2023)
@@ -2529,12 +2538,10 @@ arxiv:2607.18363,arxiv,3,3,2,0,1,2,1,3,5,0,3,1,2026-07,2026-08,Attention-Only Tr
 arxiv:1210.7439,arxiv,3,3,1,2,2,3,2,3,3,0,3,2,2022-05,2026-08,Constructor Theory – David Deutsch(2012)
 arxiv:2610.40584,arxiv,4,3,2,1,1,1,1,3,5,0,3,1,2026-11,2026-11,Early Career Researcher Responses to AI in Math
 arxiv:2610.06785,arxiv,3,3,1,2,2,2,2,3,3,0,3,2,2026-10,2026-11,"John Urschel, player of NFL, proved growth factor for Gaussian elimination"
-arxiv:2610.02185,arxiv,3,3,3,0,0,2,0,3,5,0,3,0,2026-10,2026-11,LoopCD: Decoding Looped Transformers Better for Almost Free
 arxiv:2609.26457,arxiv,4,3,2,1,1,1,1,3,5,0,3,1,2026-09,2026-09,Recursive self-improvement of AI research agents
 openreview:GKTvAcb12b,openreview,3,3,2,1,1,3,1,3,4,0,3,1,2020-05,2020-07,Climbing Towards Natural Language Understanding
 openreview:H1eA7AEtvS,openreview,3,3,2,1,0,2,0,3,4,0,3,0,2019-09,2020-01,Albert: A lite BERT for self-supervised learning of language representations
 neurips:n4687,neurips,3,3,1,2,2,3,2,3,3,0,3,2,2015-07,2016-04,DistBelief: Large Scale Distributed Deep Networks (2012) [pdf]
-arxiv:2611.05306,arxiv,3,3,1,2,2,1,1,3,3,0,3,2,2026-11,2026-11,You don't need long context
 arxiv:1102.3523,arxiv,4,3,1,2,2,3,2,2,2,0,3,2,2011-02,2015-04,PaperBricks: An Alternative to Complete-Story Peer Reviewing
 arxiv:1009.3333,arxiv,3,3,1,2,1,3,1,2,2,0,3,1,2010-09,2011-08,"On the vacuum fluctuations, Pioneer Anomaly and Modified Newtonian Dynamics"
 arxiv:1403.1911,arxiv,4,3,2,2,0,2,0,2,3,0,3,0,2014-03,2016-05,Candy Crush is NP-hard
@@ -2739,12 +2746,14 @@ arxiv:cs/9301110,arxiv,3,3,1,2,1,2,1,2,2,0,3,1,2024-05,2025-02,Designing a Theor
 arxiv:2408.14158,arxiv,3,3,1,2,2,1,1,2,2,0,3,2,2025-02,2025-02,Fire-Flyer AI-HPC: Cost-Effective Software-Hardware Co-Design for Deep Learning
 arxiv:2505.08762,arxiv,3,3,2,1,1,2,1,2,4,0,3,1,2025-05,2025-12,"The Open Molecules 2025 (OMol25) Dataset, Evaluations, and Models"
 arxiv:2505.05410,arxiv,3,3,2,1,0,2,0,2,3,0,3,0,2025-05,2025-06,Reasoning Models Don't Always Say What They Think
+arxiv:2505.09627,arxiv,3,3,1,2,2,3,2,2,2,0,3,2,2025-05,2026-12,Elliptic Curves and the Hopf Fibration
 arxiv:2407.07218,arxiv,3,3,1,2,2,3,2,2,2,0,3,2,2024-11,2025-07,Weak baselines and reporting biases lead to overoptimism in ML for fluid PDEs
 arxiv:2507.03409,arxiv,3,3,3,0,0,1,0,2,5,0,3,0,2025-07,2025-07,"Lessons from a Chimp: AI ""Scheming"" and the Quest for Ape Language"
 arxiv:2506.10922,arxiv,3,3,2,1,1,2,1,2,3,0,3,1,2025-06,2025-07,Robustly Improving LLM Fairness in Realistic Settings via Interpretability
 arxiv:2509.14233,arxiv,3,3,1,2,1,2,1,2,2,0,3,1,2025-09,2026-04,Apertus: Democratizing Open and Compliant LLMs for Global Language Environments
 arxiv:2509.07255,arxiv,3,3,2,1,1,2,1,2,4,0,3,1,2025-09,2025-10,Unconditional separation between quantum and classical information
 arxiv:2310.04368,arxiv,3,3,1,2,1,2,1,2,2,0,3,1,2023-10,2025-08,A Core Calculus for Documents
+arxiv:2510.25941,arxiv,3,3,1,2,2,3,2,2,2,0,3,2,2025-11,2026-12,Recap: Reproducing Copyrighted Data from LLMs Training with an Agentic Pipeline
 arxiv:2510.20171,arxiv,3,3,3,0,0,1,0,2,4,0,3,0,2025-10,2025-10,Collective Communication for 100k+ GPUs
 arxiv:2510.13786,arxiv,3,3,2,1,1,2,1,2,3,0,3,1,2025-10,2026-09,The Art of Scaling Reinforcement Learning Compute for LLMs
 arxiv:2511.18538,arxiv,3,3,3,0,0,2,0,2,6,0,3,0,2025-12,2026-01,From Code Foundation Models to Agents and Applications
@@ -2755,10 +2764,12 @@ arxiv:2602.14487,arxiv,3,3,3,0,0,3,0,2,6,0,3,0,2026-02,2026-04,Estimating $π$ w
 arxiv:2602.11865,arxiv,4,3,2,1,1,2,1,2,5,0,3,1,2026-02,2026-08,Intelligent AI Delegation
 arxiv:2503.11901,arxiv,3,3,1,2,1,3,1,2,2,0,3,1,2025-12,2026-11,Story of Two GPUs: Characterizing the Resilience of Hopper H100 and Ampere A100
 arxiv:2602.07900,arxiv,5,3,1,3,3,2,2,2,2,0,3,3,2026-06,2026-10,Rethinking the Value of Generated Tests for LLM Software Engineering Agents
+arxiv:2607.18538,arxiv,3,3,3,0,0,2,0,2,4,0,3,0,2026-07,2026-12,CryptanalysisBench: Can LLMs Do Cryptanalysis?
 openreview:rJxd7vsWPS,openreview,3,3,1,2,1,2,1,2,2,0,3,1,2019-10,2021-04,Dex: Array Programming with Typed Indices
 neurips:n5872,neurips,3,3,1,2,2,3,2,2,2,0,3,2,2016-09,2019-12,Efficient and Robust Automated Machine Learning [Research Paper] [pdf]
 neurips:9332c513ef44b682e9347822c2e457ac,neurips,4,3,1,2,2,3,3,2,2,0,3,2,2020-12,2021-12,Instead of Rewriting Foreign Code for ML Automatically Synthesize Fast Gradients [pdf]
 pmlr:v37/kusnerb15,pmlr,3,3,1,2,2,3,2,2,2,0,3,2,2017-10,2021-03,From Word Embeddings to Document Distances (2015) [pdf]
+arxiv:2605.27734,arxiv,3,3,1,2,1,3,1,2,2,0,3,1,2026-07,2026-12,Learn from your own latents and not from tokens
 arxiv:1001.4420,arxiv,3,3,1,2,2,3,2,1,1,0,3,2,2011-08,2022-02,Flood-it is NP-hard
 arxiv:1105.5170,arxiv,5,3,2,2,2,4,2,1,2,0,3,2,2011-05,2022-10,"Even on Twitter, Dunbar's Number Holds True"
 arxiv:0811.3171,arxiv,3,3,1,2,2,3,2,1,1,0,3,2,2009-11,2017-06,Quantum algorithm for solving linear systems of equations
@@ -2919,6 +2930,7 @@ arxiv:1305.0305,arxiv,3,3,0,3,2,3,2,0,0,0,3,2,2013-05,2013-08,
 arxiv:1210.1173,arxiv,3,3,0,3,1,1,1,0,0,0,3,1,2013-07,2013-07,
 arxiv:1212.1739,arxiv,3,3,0,3,3,2,2,0,0,0,3,3,2013-03,2013-06,
 arxiv:1305.4904,arxiv,3,3,0,3,2,1,1,0,0,0,3,2,2013-06,2013-06,
+arxiv:1111.4147,arxiv,3,3,0,3,3,3,3,0,0,0,3,3,2013-05,2026-12,
 arxiv:1202.2539,arxiv,3,3,0,3,3,3,3,0,0,0,3,3,2012-08,2018-06,
 arxiv:1209.5145,arxiv,6,3,0,3,3,4,4,0,0,0,3,3,2013-04,2018-08,
 arxiv:1103.3257,arxiv,4,3,0,3,2,3,2,0,0,0,3,2,2012-03,2017-01,
@@ -3001,7 +3013,6 @@ arxiv:1802.01561,arxiv,3,3,0,3,3,3,3,0,0,0,3,3,2018-02,2018-08,
 arxiv:1508.02048,arxiv,3,3,0,3,2,3,2,0,0,0,3,2,2018-02,2022-10,
 arxiv:1804.08959,arxiv,3,3,0,3,3,3,3,0,0,0,3,3,2018-08,2023-07,
 arxiv:1805.09501,arxiv,3,3,0,3,0,3,0,0,0,0,3,0,2018-06,2019-05,
-arxiv:1706.06752,arxiv,3,3,0,3,2,3,2,0,0,0,3,2,2018-06,2026-03,
 arxiv:1602.01497,arxiv,3,3,0,3,3,2,2,0,0,0,3,3,2018-06,2026-07,
 arxiv:1011.0423,arxiv,3,3,0,3,3,3,3,0,0,0,3,3,2018-06,2020-05,
 arxiv:1711.06976,arxiv,3,3,0,3,3,2,2,0,0,0,3,3,2018-05,2019-04,
@@ -3051,6 +3062,7 @@ arxiv:2007.00082,arxiv,4,3,0,3,1,3,1,0,0,0,3,1,2020-07,2023-08,
 arxiv:2102.09660,arxiv,3,3,0,3,3,2,2,0,0,0,3,3,2021-03,2023-08,
 arxiv:2101.07922,arxiv,3,3,0,3,1,3,1,0,0,0,3,1,2021-01,2021-04,
 arxiv:2102.08176,arxiv,3,3,0,3,1,2,1,0,0,0,3,1,2021-02,2023-05,
+arxiv:1901.10995,arxiv,3,3,0,3,3,3,3,0,0,0,3,3,2021-01,2026-12,
 arxiv:2011.06090,arxiv,3,3,0,3,3,1,1,0,0,0,3,3,2020-11,2020-11,
 arxiv:2007.14049,arxiv,3,3,0,3,2,1,1,0,0,0,3,2,2021-06,2021-06,
 arxiv:2011.13456,arxiv,3,3,0,3,3,3,3,0,0,0,3,3,2021-05,2022-12,
@@ -3096,12 +3108,14 @@ arxiv:2202.03629,arxiv,4,3,0,3,3,3,3,0,0,0,3,3,2023-02,2024-02,
 arxiv:2006.10739,arxiv,3,3,0,3,2,3,2,0,0,0,3,2,2023-02,2025-01,
 arxiv:1802.10026,arxiv,3,3,0,3,2,3,2,0,0,0,3,2,2023-02,2026-06,
 arxiv:2105.05241,arxiv,3,3,0,3,2,3,2,0,0,0,3,2,2023-02,2023-09,
+arxiv:2212.11281,arxiv,4,3,0,3,3,3,3,0,0,0,3,3,2023-05,2026-12,
 arxiv:2210.00901,arxiv,4,3,0,3,2,2,2,0,0,0,3,2,2023-05,2023-10,
 arxiv:2305.01210,arxiv,6,3,0,3,3,2,2,0,0,0,3,3,2023-07,2023-08,
 arxiv:2302.06376,arxiv,3,3,0,3,1,2,1,0,0,0,3,1,2023-07,2024-12,
 arxiv:2211.05102,arxiv,3,3,0,3,3,3,3,0,0,0,3,3,2023-06,2024-02,
 arxiv:2112.06905,arxiv,3,3,0,3,2,2,1,0,0,0,3,2,2023-06,2023-07,
 arxiv:2306.04053,arxiv,5,3,0,3,2,2,2,0,0,0,3,2,2023-07,2023-08,
+arxiv:2208.03306,arxiv,3,3,0,3,1,3,1,0,0,0,3,1,2023-05,2026-12,
 arxiv:1809.02840,arxiv,3,3,0,3,2,3,2,0,0,0,3,2,2023-06,2025-01,
 arxiv:2306.05284,arxiv,3,3,0,3,3,3,3,0,0,0,3,3,2023-06,2025-10,
 arxiv:2210.01948,arxiv,3,3,0,3,2,3,2,0,0,0,3,2,2023-06,2025-01,
@@ -3120,6 +3134,7 @@ arxiv:2404.03002,arxiv,3,3,0,3,3,3,3,0,0,0,3,3,2024-04,2026-08,
 arxiv:2212.13881,arxiv,3,3,0,3,2,1,1,0,0,0,3,2,2024-03,2024-03,
 arxiv:2403.15498,arxiv,7,3,0,3,3,6,5,0,0,0,3,3,2024-03,2026-02,
 arxiv:2310.10688,arxiv,3,3,0,3,1,3,1,0,0,0,3,1,2024-03,2026-03,
+arxiv:2103.13855,arxiv,4,3,0,3,3,3,3,0,0,0,3,3,2024-03,2026-12,
 arxiv:2406.16860,arxiv,3,3,0,3,2,3,2,0,0,0,3,2,2024-06,2025-02,
 arxiv:2310.13386,arxiv,3,3,0,3,2,2,2,0,0,0,3,2,2024-06,2024-08,
 arxiv:2402.07591,arxiv,3,3,0,3,1,1,1,0,0,0,3,1,2024-05,2024-05,
@@ -3162,6 +3177,7 @@ arxiv:2603.23841,arxiv,3,3,0,3,2,2,2,0,0,0,3,2,2026-04,2026-07,
 arxiv:2307.00110,arxiv,3,3,0,3,2,2,2,0,0,0,3,2,2026-06,2026-07,
 arxiv:2603.07267,arxiv,3,3,0,3,3,2,2,0,0,0,3,3,2026-06,2026-08,
 arxiv:2605.23950,arxiv,3,3,0,3,2,2,2,0,0,0,3,2,2026-06,2026-08,
+arxiv:2607.27183,arxiv,3,3,0,3,2,2,2,0,0,0,3,2,2026-09,2026-12,
 arxiv:2509.03518,arxiv,3,3,0,3,3,2,2,0,0,0,3,3,2026-07,2026-08,
 arxiv:2607.13335,arxiv,3,3,0,3,2,2,2,0,0,0,3,2,2026-07,2026-10,
 arxiv:2609.20803,arxiv,3,3,0,3,3,2,2,0,0,0,3,3,2026-09,2026-10,
@@ -3325,6 +3341,7 @@ arxiv:1409.2378,arxiv,2,2,1,1,1,2,1,133,133,0,2,1,2018-07,2023-11,Design Guideli
 arxiv:2504.17192,arxiv,2,2,1,1,0,2,0,133,133,0,2,0,2025-04,2025-10,Paper2Code: Automating Code Generation from Scientific Papers
 arxiv:2503.21145,arxiv,2,2,1,1,1,1,1,132,132,0,2,1,2025-03,2025-03,How to Secure Existing C and C++ Software Without Memory Safety [pdf]
 arxiv:2603.04782,arxiv,2,2,1,1,1,1,1,132,132,0,2,1,2026-03,2026-03,Unlocking Python's Cores:Energy Implications of Removing the GIL
+arxiv:2611.33896,arxiv,2,2,2,0,0,1,0,132,145,18,19,7,2026-11,2026-11,Looped Models are Fast Multi-Token Predictors
 arxiv:2403.14606,arxiv,2,2,1,1,1,2,1,131,131,0,2,1,2024-03,2026-07,The Elements of Differentiable Programming
 arxiv:1904.06750,arxiv,2,2,2,0,0,2,0,130,181,0,2,0,2019-04,2023-06,From Theory to Systems: A Grounded Approach to Programming Language Education
 arxiv:2403.04582,arxiv,2,2,1,1,1,2,1,130,130,0,2,1,2024-03,2026-04,What Cannot be Skipped About the Skiplist
@@ -3365,7 +3382,6 @@ arxiv:2411.11469,arxiv,2,2,2,0,0,1,0,116,162,0,2,0,2024-11,2024-11,Deegen: A JIT
 arxiv:2005.08848,arxiv,2,2,1,1,1,1,1,115,115,0,2,1,2020-05,2020-05,Surfboard: Audio Feature Extraction for Modern Machine Learning
 arxiv:2502.03382,arxiv,2,2,2,0,0,2,0,115,121,0,2,0,2025-02,2025-07,High-fidelity simultaneous speech-to-speech translation
 arxiv:2605.21997,arxiv,2,2,2,0,0,1,0,115,116,0,2,0,2026-07,2026-07,The Log is the Agent
-arxiv:2611.33896,arxiv,2,2,2,0,0,1,0,115,128,18,19,7,2026-11,2026-11,Looped Models are Fast Multi-Token Predictors
 arxiv:1801.10228,arxiv,2,2,1,1,1,1,1,113,113,0,2,1,2018-07,2018-07,Hyperledger Fabric: A Distributed Operating System for Permissioned Blockchains
 arxiv:2002.09449,arxiv,2,2,1,1,1,1,1,112,112,0,2,1,2020-02,2020-02,Snel: SQL Native Execution for LLVM
 arxiv:1603.08262,arxiv,2,2,2,0,0,1,0,111,114,0,2,0,2016-03,2016-03,Towards Machine Intelligence by IBM Research
@@ -3844,7 +3860,6 @@ arxiv:2405.03599,arxiv,2,2,1,1,1,1,1,8,8,0,2,1,2024-05,2024-05,Proof of the Geom
 arxiv:2410.19146,arxiv,3,2,2,0,0,2,0,8,13,0,2,0,2025-01,2025-03,Rewrite It in Rust: A Computational Physics Case Study
 arxiv:2503.16971,arxiv,2,2,2,0,0,1,0,8,10,0,2,0,2025-04,2025-04,Nofl: A Precise Immix
 arxiv:2604.04192,arxiv,2,2,2,0,0,1,0,8,13,0,2,0,2026-04,2026-04,Comprehensive Benchmark for Evaluating AI on Graphic Design Tasks
-arxiv:2611.18856,arxiv,2,2,2,0,0,1,0,8,9,1,3,1,2026-11,2026-11,Self-Improvement Memory Enables Continual Recursive Self-Improvement
 arxiv:1106.1445,arxiv,2,2,1,1,1,2,1,7,7,0,2,1,2011-06,2019-02,From Classical to Quantum Shannon Theory
 arxiv:1103.1373,arxiv,2,2,1,1,1,1,1,7,7,0,2,1,2011-03,2011-03,Paper on violations of causality (time travel) at LHC
 arxiv:0907.2494,arxiv,2,2,2,0,0,2,0,7,9,0,2,0,2009-07,2010-02,Physics and Five Problems in the Philosophy of Mind
@@ -3975,6 +3990,7 @@ arxiv:2509.09892,arxiv,2,2,2,0,0,2,0,5,8,0,2,0,2025-09,2026-04,What do the funda
 arxiv:2501.02086,arxiv,2,2,1,1,1,2,1,5,5,0,2,1,2025-09,2026-08,Instruction-Following Pruning for Large Language Models
 arxiv:2509.03065,arxiv,2,2,2,0,0,1,0,5,8,0,2,0,2025-09,2025-09,Mathematical research with GPT-5: a Malliavin-Stein experiment
 arxiv:2504.01841,arxiv,2,2,1,1,0,2,0,5,5,0,2,0,2025-09,2026-09,Garbage Collection for Rust: The Finalizer Frontier
+arxiv:2507.10463,arxiv,2,2,2,0,0,2,0,5,7,0,2,0,2025-08,2026-12,Solving the compute crisis with physics-based ASICs
 arxiv:2510.07344,arxiv,2,2,2,0,0,1,0,5,8,0,2,0,2025-10,2025-10,"An Introduction to Mars Terraforming, 2025 Workshop Summary"
 arxiv:2510.19804,arxiv,2,2,1,1,1,2,1,5,5,0,2,1,2025-10,2025-11,"Resolving a $1000 Erdős problem, and vibe coding a Lean proof using ChatGPT"
 arxiv:2510.08831,arxiv,2,2,1,1,1,2,1,5,5,0,2,1,2025-10,2026-02,"Everyone prefers human writers, even AI"
@@ -4107,7 +4123,6 @@ arxiv:1812.05602,arxiv,2,2,1,1,0,2,0,4,4,0,2,0,2021-04,2024-07,Possible Supercon
 arxiv:2407.12447,arxiv,2,2,1,1,1,2,1,4,4,0,2,1,2024-07,2025-01,Low latency carbon budget analysis reveals decline of the land carbon sink
 arxiv:2407.09141,arxiv,2,2,1,1,1,2,1,4,4,0,2,1,2024-07,2025-04,Accuracy is Not All You Need
 arxiv:2407.01489,arxiv,2,2,1,1,1,2,1,4,4,0,2,1,2024-07,2025-05,Agentless: Demystifying LLM-Based Software Engineering Agents
-arxiv:2411.10406,arxiv,2,2,2,0,0,2,0,4,6,0,2,0,2024-11,2024-12,How to Build a Quantum Supercomputer: Scaling Challenges and Opportunities
 arxiv:2411.19865,arxiv,2,2,2,0,0,1,0,4,6,0,2,0,2024-12,2024-12,Reverse Thinking Makes LLMs Stronger Reasoners
 arxiv:2402.19155,arxiv,2,2,2,0,0,2,0,4,5,0,2,0,2024-12,2026-01,Beyond Language Models: Byte Models Are Digital World Simulators
 arxiv:2408.11325,arxiv,3,2,2,0,0,2,0,4,8,0,2,0,2024-09,2024-11,Telepathic Datacenters: Fast RPCs Using Shared CXL Memory
@@ -4602,6 +4617,9 @@ neurips:ccf8111910291ba472b385e9c5f59099,neurips,2,2,1,1,0,2,0,3,3,0,2,0,2022-02
 neurips:aab085461de182608ee9f607f3f7d18f,neurips,2,2,1,1,0,2,0,3,3,0,2,0,2020-11,2020-12,A neural network learns when it should not be trusted [pdf]
 arxiv:2610.22192,arxiv,2,2,2,0,0,1,0,3,5,1,3,1,2026-11,2026-11,Terminal-RSI: Recursive Self-Improving Terminal Agents
 arxiv:2610.36449,arxiv,2,2,1,1,0,1,0,3,3,0,2,0,2026-11,2026-11,A Heart Means Recursion: Exploring Visual Meaning and Communication in VLMs
+arxiv:2611.29087,arxiv,2,2,2,0,0,2,0,3,5,0,2,0,2026-11,2026-12,The Role of Mathematicians in Mathematics
+arxiv:2612.05617,arxiv,2,2,1,1,0,1,0,3,3,0,2,0,2026-12,2026-12,The nearest known black hole
+arxiv:2611.37942,arxiv,2,2,1,0,1,2,1,3,3,0,2,1,2026-11,2026-12,PocketRL: Training a 7B Language Model with RL on One RTX 5090
 arxiv:1109.5542,arxiv,2,2,1,1,0,2,0,2,2,0,2,0,2011-10,2022-04,Gaming Security by Obscurity
 arxiv:1107.3835,arxiv,2,2,2,0,0,2,0,2,3,0,2,0,2011-07,2014-09,Life might be rare despite its early emergence on Earth
 arxiv:1105.4714,arxiv,2,2,1,1,1,2,1,2,2,0,2,1,2011-05,2011-11,Observation of the Dynamical Casimir Effect in a Superconducting Circuit
@@ -5130,7 +5148,6 @@ arxiv:2505.23860,arxiv,3,2,2,1,1,2,1,2,3,0,2,1,2025-06,2026-03,Quantum Computing
 arxiv:2505.23719,arxiv,2,2,1,1,1,2,1,2,2,0,2,1,2025-06,2025-07,TiRex: Zero-Shot Forecasting Across Long and Short Horizons
 arxiv:2505.23819,arxiv,2,2,1,1,0,1,0,2,2,0,2,0,2025-06,2025-06,Linear Layouts: Robust Code Generation of Efficient Tensor Computation Using F2
 arxiv:2505.15809,arxiv,2,2,2,0,0,1,0,2,3,0,2,0,2025-05,2025-05,MMaDA: Multimodal Large Diffusion Language Models
-arxiv:2505.09627,arxiv,2,2,1,1,1,2,1,2,2,0,2,1,2025-05,2025-06,Elliptic Curves and the Hopf Fibration
 arxiv:2505.05464,arxiv,2,2,2,0,0,1,0,2,3,0,2,0,2025-05,2025-05,Understanding Perception and Reasoning Through Model Merging
 arxiv:2505.00506,arxiv,2,2,1,0,1,1,1,2,2,0,2,1,2025-05,2025-05,HalluMix Benchmark: Detecting Hallucinations in Real-World Scenarios
 arxiv:2505.01420,arxiv,2,2,2,0,0,1,0,2,3,0,2,0,2025-05,2025-05,Evaluating Frontier Models for Stealth and Situational Awareness
@@ -5155,7 +5172,6 @@ arxiv:2508.12461,arxiv,2,2,1,1,0,1,0,2,2,0,2,0,2025-08,2025-08,Is GPT-OSS Good? 
 arxiv:2507.19595,arxiv,2,2,2,0,0,2,0,2,3,0,2,0,2025-08,2025-12,Efficient Attention Mechanisms for Large Language Models: A Survey
 arxiv:2503.20020,arxiv,2,2,1,1,1,2,1,2,2,0,2,1,2025-06,2025-08,Gemini Robotics: Bringing AI into the Physical World
 arxiv:2411.10541,arxiv,2,2,1,1,1,2,1,2,2,0,2,1,2025-07,2025-08,Does Prompt Formatting Have Any Impact on LLM Performance?
-arxiv:2510.25941,arxiv,2,2,1,1,1,2,1,2,2,0,2,1,2025-11,2026-05,Recap: Reproducing Copyrighted Data from LLMs Training with an Agentic Pipeline
 arxiv:2510.21614,arxiv,2,2,2,0,0,2,0,2,4,0,2,0,2025-10,2025-11,What do you think about the Huxley Godel machine
 arxiv:2511.08704,arxiv,2,2,2,0,0,2,0,2,3,0,2,0,2025-11,2025-12,How far are we from scaling up next-pixel prediction for image pretraining?
 arxiv:2511.00926,arxiv,2,2,2,0,0,2,0,2,3,0,2,0,2025-11,2026-05,LLMs Position Themselves as More Rational Than Humans
@@ -5235,9 +5251,9 @@ arxiv:2605.19516,arxiv,2,2,1,1,1,2,1,2,2,0,2,1,2026-07,2026-08,Base Models Look 
 arxiv:2607.27794,arxiv,2,2,1,1,1,1,1,2,2,0,2,1,2026-08,2026-08,Can AI Follow in Einstein's Footsteps?
 arxiv:2607.20709,arxiv,2,2,1,1,0,1,0,2,2,0,2,0,2026-08,2026-08,Nvidia-Labs OO Agents: Native Python Object-Oriented Agents
 arxiv:2607.28617,arxiv,2,2,1,1,1,1,1,2,2,0,2,1,2026-08,2026-08,Aispa: User-Centric System Prompt Auditing for Large Language Model Applications
-arxiv:2607.18538,arxiv,2,2,2,0,0,1,0,2,3,0,2,0,2026-07,2026-07,CryptanalysisBench: Can LLMs Do Cryptanalysis?
 arxiv:2607.24625,arxiv,2,2,1,0,1,2,1,2,2,0,2,1,2026-07,2026-09,Agentic Permissions Policy Algebra for Taint Confinement in LLM Agents
 arxiv:1909.08410,arxiv,2,2,1,1,1,1,1,2,2,0,2,1,2026-07,2026-07,Learnability Can Be Independent of ZFC Axioms (2019)
+arxiv:2610.30114,arxiv,2,2,2,0,0,2,0,2,4,1,3,1,2026-10,2026-12,The End of Consensus Research?
 arxiv:2503.17181,arxiv,2,2,1,1,0,2,0,2,2,0,2,0,2026-07,2026-10,LLMs Love Python: A Study of LLMs' Bias
 arxiv:2609.24559,arxiv,2,2,1,0,1,1,1,2,2,0,2,1,2026-10,2026-10,T0: A Time-Series Foundation Model for Forecasting with Context
 arxiv:2608.02757,arxiv,2,2,2,0,0,2,0,2,3,0,2,0,2026-10,2026-11,Orbital Data Centres and Potential Impacts to Astronomy and the Sky
@@ -5263,6 +5279,7 @@ arxiv:1302.4377,arxiv,2,2,1,1,1,2,1,2,2,0,2,1,2022-10,2026-11,Transfinite Game V
 arxiv:2604.27197,arxiv,2,2,1,1,1,2,1,2,2,0,2,1,2026-07,2026-11,Orbital Data Centers: Spacecraft Constraints and Economic Viability
 arxiv:2611.09501,arxiv,3,2,1,1,1,1,1,2,2,0,2,1,2026-11,2026-11,E-means: outperforming k-means (in one-tenth the epochs)
 arxiv:2611.07554,arxiv,2,2,2,0,0,1,0,2,3,0,2,0,2026-11,2026-11,Language Agents Overgeneralize from Benign Interactions
+arxiv:0904.3062,arxiv,2,2,1,1,1,1,1,2,2,0,2,1,2026-12,2026-12,Approximate counting with a floating-point counter
 arxiv:1101.5476,arxiv,2,2,1,1,1,2,1,1,1,0,2,1,2011-05,2020-08,Bayesian model averaging of the curvature and size of the Universe
 arxiv:1002.4482,arxiv,2,2,1,1,1,2,1,1,1,0,2,1,2010-02,2013-12,Exploring the Limits of GPUs With Parallel Graph Algorithms [pdf]
 arxiv:1002.0651,arxiv,2,2,1,1,0,1,0,1,1,0,2,0,2010-02,2010-02,The One and Only True Monty Hall Paradox
@@ -5612,6 +5629,7 @@ arxiv:2307.15051,arxiv,2,2,1,1,0,2,0,1,1,0,2,0,2024-03,2024-11,Matching Patients
 arxiv:2406.05183,arxiv,2,2,2,0,0,2,0,1,2,0,2,0,2024-06,2024-07,The Factorization Curse: Which Tokens You Predict Underlie the Reversal Curse
 arxiv:2405.16039,arxiv,2,2,1,1,0,2,0,1,1,0,2,0,2024-05,2026-09,Mixture-of-Experts Universal Transformers
 arxiv:1003.4394,arxiv,2,2,1,1,1,2,1,1,1,0,2,1,2019-08,2024-05,Mathematical Foundations for a Compositional Distributional Model of Meaning (2
+arxiv:2405.14812,arxiv,2,2,1,1,1,2,1,1,1,0,2,1,2024-05,2026-12,"""Yes I Would Recommend Calling the Police"":Norm Inconsistency in LLM Decisions"
 arxiv:2405.00801,arxiv,2,2,1,1,1,1,1,1,1,0,2,1,2024-05,2024-05,Comcast Uses LLMs to Assist Agents in Real Time
 arxiv:2404.00456,arxiv,2,2,1,1,0,2,0,1,1,0,2,0,2024-05,2026-05,QuaRot: Outlier-Free 4-Bit Inference in Rotated LLMs (SOTA sub-4-bit inference)
 arxiv:2302.10778,arxiv,2,2,1,1,0,2,0,1,1,0,2,0,2024-05,2024-12,The Stochastic-Quantum Correspondence
@@ -5708,6 +5726,7 @@ arxiv:2606.15991,arxiv,2,2,1,1,1,1,1,1,1,0,2,1,2026-06,2026-06,Fearless Concurre
 arxiv:2606.01522,arxiv,2,2,1,1,1,2,1,1,1,0,2,1,2026-06,2026-07,Type-Error Ablation and AI Coding Agents
 arxiv:2605.15305,arxiv,2,2,1,1,1,1,1,1,1,0,2,1,2026-05,2026-05,WorldParticle: Unified World Simulation of Lagrangian Particles via Transformer
 arxiv:2605.09196,arxiv,2,2,1,1,1,1,1,1,1,0,2,1,2026-05,2026-05,RigidFormer: Learning Rigid Dynamics Using Transformers
+arxiv:2605.17412,arxiv,5,2,1,1,1,3,2,1,1,0,2,1,2026-05,2026-12,Polynomial Quantum Attack on Module-LWE over Power-of-2 Cyclotomics
 arxiv:2602.22302,arxiv,2,2,1,0,1,2,1,1,1,0,2,1,2026-03,2026-05,Agent Behavioral Contracts
 arxiv:2609.01481,arxiv,2,2,1,1,1,2,1,1,1,0,2,1,2026-09,2026-10,Harness-of-Harness: Multi-day autonomous software development
 arxiv:cond-mat/0108530,arxiv,2,2,1,1,1,2,1,1,1,0,2,1,2023-08,2026-08,Language Trees and Zipping
@@ -5730,11 +5749,13 @@ arxiv:2109.05093,arxiv,2,2,1,1,1,2,1,1,1,0,2,1,2022-03,2026-09,PICARD: Parsing I
 arxiv:2609.24927,arxiv,2,2,1,1,1,2,1,1,1,0,2,1,2026-09,2026-10,"Et Tu, Brute? Economic Misalignment in Personal AI Agents"
 arxiv:math/0602053,arxiv,2,2,1,1,1,2,1,1,1,0,2,1,2018-02,2026-09,Towards a Definition of an Algorithm(2010)
 arxiv:2609.04963,arxiv,2,2,2,0,0,1,0,1,2,0,2,0,2026-09,2026-09,Fractal basins trap latent reasoning
+arxiv:2609.05625,arxiv,2,2,1,1,1,2,1,1,1,0,2,1,2026-09,2026-12,Computing 256-bit elliptic curve discrete logarithms in 26 days with 20k qubits
 arxiv:2609.07709,arxiv,2,2,1,1,1,2,1,1,1,0,2,1,2026-09,2026-10,Crossing the Streams: SSH Plaintext Recovery via a Common Compression Context
 openreview:WfaQrKCr4X,openreview,2,2,1,1,0,2,0,1,1,0,2,0,2025-04,2025-05,A Unifying Framework for Representation Learning
 openreview:TXqemS7XEH,openreview,2,2,1,1,1,2,1,1,1,0,2,1,2021-10,2021-11,M6-10T: Efficient Multi-Trillion Parameter Pretraining
 neurips:n5347,neurips,2,2,1,1,1,2,1,1,1,0,2,1,2017-11,2018-12,How transferable are features in deep neural networks?(2014) [pdf]
 pmlr:v80/balestriero18b,pmlr,2,2,1,1,0,2,0,1,1,0,2,0,2024-02,2024-10,A Spline Theory of Deep Learning
+arxiv:0808.2669,arxiv,2,2,1,0,1,2,1,1,1,1,3,2,2026-09,2026-12,Closed Timelike Curves Make Quantum and Classical Computing Equivalent
 arxiv:2609.04043,arxiv,2,2,2,0,0,1,0,1,2,0,2,0,2026-11,2026-11,Extending concurrent separation logic to the hardware level to verify the xv6 OS
 arxiv:2510.20765,arxiv,2,2,0,1,0,1,0,0,0,0,2,0,2026-09,2026-09,
 arxiv:2606.13033,arxiv,2,2,0,1,2,1,1,0,0,0,2,2,2026-07,2026-07,
@@ -5814,7 +5835,6 @@ arxiv:0909.2524,arxiv,2,2,0,2,2,2,2,0,0,0,2,2,2012-02,2013-07,
 arxiv:1303.6878,arxiv,2,2,0,2,1,2,1,0,0,0,2,1,2013-07,2020-12,
 arxiv:1201.6656,arxiv,2,2,0,2,1,2,1,0,0,0,2,1,2012-05,2013-05,
 arxiv:0808.1935,arxiv,2,2,0,2,0,2,0,0,0,0,2,0,2013-05,2015-08,
-arxiv:1111.4147,arxiv,2,2,0,2,2,2,2,0,0,0,2,2,2013-05,2023-12,
 arxiv:1303.7117,arxiv,2,2,0,2,1,1,1,0,0,0,2,1,2013-03,2013-03,
 arxiv:1009.3681,arxiv,2,2,0,2,2,2,2,0,0,0,2,2,2013-03,2014-12,
 arxiv:1303.1845,arxiv,2,2,0,2,2,1,1,0,0,0,2,2,2013-03,2013-03,
@@ -5954,6 +5974,7 @@ arxiv:1412.6806,arxiv,2,2,0,2,2,2,2,0,0,0,2,2,2016-04,2016-12,
 arxiv:1107.3539,arxiv,2,2,0,2,2,2,2,0,0,0,2,2,2016-03,2016-04,
 arxiv:1007.4446,arxiv,2,2,0,2,2,2,2,0,0,0,2,2,2016-03,2016-04,
 arxiv:1505.07376,arxiv,2,2,0,2,2,2,2,0,0,0,2,2,2016-04,2024-04,
+arxiv:1507.08852,arxiv,3,2,0,2,2,2,2,0,0,0,2,2,2016-03,2026-12,
 arxiv:1601.06819,arxiv,3,2,0,2,2,2,2,0,0,0,2,2,2016-03,2023-07,
 arxiv:1603.04119,arxiv,2,2,0,2,1,2,1,0,0,0,2,1,2016-03,2016-12,
 arxiv:1602.03218,arxiv,2,2,0,2,2,1,1,0,0,0,2,2,2016-03,2016-03,
@@ -6289,7 +6310,6 @@ arxiv:1907.01910,arxiv,2,2,0,2,2,2,2,0,0,0,2,2,2021-01,2023-03,
 arxiv:2011.10650,arxiv,2,2,0,2,2,2,2,0,0,0,2,2,2021-01,2021-05,
 arxiv:0802.0832,arxiv,5,2,0,2,2,3,3,0,0,0,2,2,2021-01,2024-08,
 arxiv:2011.06571,arxiv,3,2,0,2,2,2,2,0,0,0,2,2,2021-01,2022-11,
-arxiv:1901.10995,arxiv,2,2,0,2,2,2,2,0,0,0,2,2,2021-01,2026-01,
 arxiv:2005.13121,arxiv,2,2,0,2,2,2,2,0,0,0,2,2,2021-01,2024-01,
 arxiv:2005.09251,arxiv,2,2,0,2,0,1,0,0,0,0,2,0,2020-12,2020-12,
 arxiv:1907.06845,arxiv,2,2,0,2,2,1,1,0,0,0,2,2,2020-11,2020-11,
@@ -6312,6 +6332,7 @@ arxiv:2102.11818,arxiv,3,2,0,2,0,1,0,0,0,0,2,0,2021-04,2021-04,
 arxiv:math-ph/0307038,arxiv,2,2,0,2,2,2,2,0,0,0,2,2,2021-04,2024-11,
 arxiv:2103.10891,arxiv,2,2,0,2,1,1,1,0,0,0,2,1,2021-04,2021-04,
 arxiv:2004.02266,arxiv,2,2,0,2,0,2,0,0,0,0,2,0,2021-04,2022-03,
+arxiv:1903.00768,arxiv,2,2,0,2,2,2,2,0,0,0,2,2,2021-03,2026-12,
 arxiv:1912.02178,arxiv,2,2,0,2,2,2,2,0,0,0,2,2,2021-03,2025-09,
 arxiv:2109.12238,arxiv,2,2,0,2,2,1,1,0,0,0,2,2,2021-10,2021-10,
 arxiv:2110.08207,arxiv,2,2,0,2,0,1,0,0,0,0,2,0,2021-10,2021-10,
@@ -6461,7 +6482,6 @@ arxiv:1908.10084,arxiv,2,2,0,2,2,2,2,0,0,0,2,2,2023-02,2023-10,
 arxiv:2102.13019,arxiv,2,2,0,2,2,2,2,0,0,0,2,2,2023-02,2023-03,
 arxiv:2301.09757,arxiv,2,2,0,2,1,2,1,0,0,0,2,1,2023-02,2023-04,
 arxiv:2011.03567,arxiv,2,2,0,2,2,2,2,0,0,0,2,2,2023-02,2023-06,
-arxiv:2212.11281,arxiv,3,2,0,2,2,2,2,0,0,0,2,2,2023-05,2026-11,
 arxiv:2203.15544,arxiv,5,2,0,2,2,2,2,0,0,0,2,2,2023-05,2023-09,
 arxiv:2006.09123,arxiv,2,2,0,2,2,1,1,0,0,0,2,2,2023-05,2023-05,
 arxiv:1910.01108,arxiv,2,2,0,2,2,2,2,0,0,0,2,2,2023-05,2026-01,
@@ -6496,7 +6516,6 @@ arxiv:2305.18278,arxiv,2,2,0,2,1,2,1,0,0,0,2,1,2023-06,2025-05,
 arxiv:1505.01523,arxiv,2,2,0,2,1,2,1,0,0,0,2,1,2023-06,2026-04,
 arxiv:2208.03274,arxiv,3,2,0,2,2,2,2,0,0,0,2,2,2023-06,2023-07,
 arxiv:2206.02262,arxiv,2,2,0,2,2,2,2,0,0,0,2,2,2023-06,2025-08,
-arxiv:2208.03306,arxiv,2,2,0,2,1,2,1,0,0,0,2,1,2023-05,2023-06,
 arxiv:1805.08321,arxiv,2,2,0,2,1,2,1,0,0,0,2,1,2023-04,2023-06,
 arxiv:2210.10173,arxiv,2,2,0,2,2,2,2,0,0,0,2,2,2023-06,2024-03,
 arxiv:1610.01644,arxiv,2,2,0,2,2,2,2,0,0,0,2,2,2023-06,2025-09,
@@ -6578,7 +6597,6 @@ acl:2020.emnlp-main.638,acl,2,2,0,2,2,1,1,0,0,0,2,2,2024-04,2024-04,
 arxiv:2402.08164,arxiv,4,2,0,2,2,4,2,0,0,0,2,2,2024-04,2025-05,
 arxiv:1906.06852,arxiv,3,2,0,2,2,2,2,0,0,0,2,2,2024-04,2024-11,
 arxiv:cs/0203029,arxiv,2,2,0,2,1,2,1,0,0,0,2,1,2024-04,2025-01,
-arxiv:2103.13855,arxiv,3,2,0,2,2,2,2,0,0,0,2,2,2024-03,2025-09,
 arxiv:1404.7525,arxiv,2,2,0,2,2,2,2,0,0,0,2,2,2024-03,2024-06,
 arxiv:2311.10533,arxiv,2,2,0,2,1,2,1,0,0,0,2,1,2024-03,2024-12,
 arxiv:2308.10248,arxiv,2,2,0,2,2,2,2,0,0,0,2,2,2024-03,2025-05,
@@ -6731,7 +6749,7 @@ arxiv:2601.13187,arxiv,2,2,0,2,2,2,2,0,0,0,2,2,2026-01,2026-10,
 openreview:IiEtQPGVyV,openreview,2,2,0,2,2,1,1,0,0,0,2,2,2026-01,2026-01,
 arxiv:2601.00856,arxiv,2,2,0,2,2,2,2,0,0,0,2,2,2026-01,2026-08,
 arxiv:2504.10663,arxiv,2,2,0,2,2,1,1,0,0,0,2,2,2026-05,2026-05,
-arxiv:2602.02385,arxiv,2,2,0,2,1,2,1,0,0,0,2,1,2026-04,2026-11,
+arxiv:2602.02385,arxiv,3,2,0,2,1,3,2,0,0,0,2,1,2026-04,2026-12,
 arxiv:2509.08092,arxiv,2,2,0,2,1,1,1,0,0,0,2,1,2026-04,2026-04,
 arxiv:2502.05317,arxiv,2,2,0,2,2,2,2,0,0,0,2,2,2026-03,2026-07,
 arxiv:2411.19506,arxiv,2,2,0,2,2,1,1,0,0,0,2,2,2026-03,2026-03,
@@ -6741,6 +6759,7 @@ arxiv:2508.10104,arxiv,2,2,0,2,2,2,2,0,0,0,2,2,2026-06,2026-07,
 arxiv:2602.03315,arxiv,2,2,0,2,1,2,1,0,0,0,2,1,2026-07,2026-08,
 arxiv:2503.17354,arxiv,2,2,0,2,2,2,2,0,0,0,2,2,2026-05,2026-06,
 arxiv:2507.17746,arxiv,2,2,0,2,2,2,2,0,0,0,2,2,2026-06,2026-07,
+arxiv:2603.19289,arxiv,2,2,0,2,2,2,2,0,0,0,2,2,2026-06,2026-12,
 arxiv:2512.13961,arxiv,2,2,0,2,2,2,2,0,0,0,2,2,2026-06,2026-10,
 arxiv:2503.14734,arxiv,2,2,0,2,2,2,2,0,0,0,2,2,2026-06,2026-08,
 arxiv:2605.20695,arxiv,2,2,0,2,2,2,2,0,0,0,2,2,2026-05,2026-06,
@@ -6755,7 +6774,6 @@ arxiv:2604.11778,arxiv,4,2,0,2,2,1,1,0,0,0,2,2,2026-08,2026-08,
 arxiv:2510.00350,arxiv,2,2,0,2,0,1,0,0,0,0,2,0,2026-07,2026-07,
 arxiv:2604.20801,arxiv,2,2,0,2,1,1,1,0,0,0,2,1,2026-07,2026-07,
 arxiv:2607.09424,arxiv,2,2,0,2,1,1,1,0,0,0,2,1,2026-07,2026-07,
-arxiv:2605.27734,arxiv,2,2,0,2,1,2,1,0,0,0,2,1,2026-07,2026-11,
 arxiv:2603.10090,arxiv,2,2,0,2,2,1,1,0,0,0,2,2,2026-11,2026-11,
 arxiv:2402.18153,arxiv,2,2,0,2,1,1,1,0,0,0,2,1,2026-11,2026-11,
 arxiv:2507.16806,arxiv,2,2,0,2,1,2,1,0,0,0,2,1,2026-09,2026-10,
@@ -6799,7 +6817,7 @@ arxiv:2604.04978,arxiv,2,2,0,2,2,1,1,0,0,0,2,2,2026-11,2026-11,
 arxiv:2610.28627,arxiv,2,2,0,2,2,1,1,0,0,0,2,2,2026-11,2026-11,
 arxiv:2609.40324,arxiv,2,2,0,2,0,1,0,0,0,0,2,0,2026-11,2026-11,
 arxiv:2512.04047,arxiv,1,1,1,0,0,1,0,704,704,0,1,0,2025-12,2025-12,How elites could shape mass preferences as AI reduces persuasion costs
-arxiv:2611.21885,arxiv,1,1,1,0,0,1,0,494,494,111,112,78,2026-11,2026-11,Language Models Can Rewrite Their Own Weights
+arxiv:2611.21885,arxiv,1,1,1,0,0,1,0,495,495,111,112,78,2026-11,2026-11,Language Models Can Rewrite Their Own Weights
 arxiv:2502.18394,arxiv,1,1,1,0,0,1,0,456,456,0,1,0,2025-02,2025-02,The FFT Strikes Back: An Efficient Alternative to Self-Attention
 arxiv:2412.20512,arxiv,1,1,1,0,0,1,0,446,446,0,1,0,2025-01,2025-01,Time-Series Anomaly Detection: A Decade Review
 arxiv:2504.11651,arxiv,1,1,1,0,0,1,0,411,411,0,1,0,2025-04,2025-04,Lossless LLM compression for efficient GPU inference via dynamic-length float
@@ -6834,16 +6852,16 @@ arxiv:2611.34924,arxiv,2,1,1,1,0,1,0,268,268,79,79,55,2026-11,2026-11,An algebra
 arxiv:2201.07220,arxiv,1,1,1,0,0,1,0,267,267,0,1,0,2022-11,2022-11,Do not rug on me: Zero-dimensional Scam Detection
 arxiv:2002.08871,arxiv,1,1,1,0,0,1,0,263,263,0,1,0,2020-02,2020-02,Fast Differentiable Sorting and Ranking
 arxiv:2405.02318,arxiv,1,1,1,0,0,1,0,258,258,0,1,0,2025-03,2025-03,Translating natural language to first-order logic for logical fallacy detection
+arxiv:2611.27425,arxiv,1,1,1,0,0,1,0,256,256,62,63,47,2026-11,2026-11,TrojanMaxxing: One-shotting VLM backdoors with weight-space programming
 arxiv:2308.04512,arxiv,1,1,1,0,0,1,0,255,255,0,1,0,2023-08,2023-08,An Introduction to Graph Theory
 arxiv:2409.14252,arxiv,1,1,1,0,0,1,0,251,251,0,1,0,2024-09,2024-09,"Collaborative text editing with Eg-Walker: Better, faster, smaller"
 arxiv:2503.05136,arxiv,1,1,1,0,0,1,0,251,251,0,1,0,2025-09,2025-09,The Beginner's Textbook for Fully Homomorphic Encryption
 arxiv:1908.04219,arxiv,4,1,1,0,0,2,0,249,253,0,1,0,2019-08,2019-09,How Do Developers Promote Open Source Projects?
+arxiv:2609.37693,arxiv,1,1,1,0,0,1,0,249,249,44,45,27,2026-11,2026-11,"FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have"
 arxiv:2412.10270,arxiv,1,1,1,0,0,1,0,246,246,0,1,0,2024-12,2024-12,Cultural Evolution of Cooperation Among LLM Agents
 arxiv:2608.13759,arxiv,1,1,1,0,0,1,0,245,245,0,1,0,2026-08,2026-08,"GPU Offload in Rust: Portable, Safe, and Fast"
 arxiv:2609.16338,arxiv,1,1,1,0,0,1,0,245,245,0,1,0,2026-09,2026-09,Breaking the 1.58-bit Barrier for Ternary LLMs
-arxiv:2609.37693,arxiv,1,1,1,0,0,1,0,243,243,44,45,26,2026-11,2026-11,"FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have"
 arxiv:2003.10405,arxiv,1,1,1,0,0,1,0,242,242,0,1,0,2020-03,2020-03,A Novel Mechanical Ventilator Designed for Mass Scale Production
-arxiv:2611.27425,arxiv,1,1,1,0,0,1,0,242,242,58,59,43,2026-11,2026-11,TrojanMaxxing: One-shotting VLM backdoors with weight-space programming
 arxiv:2605.12357,arxiv,1,1,1,0,0,1,0,240,240,0,1,0,2026-05,2026-05,δ-mem: Efficient Online Memory for Large Language Models
 arxiv:1608.02621,arxiv,1,1,1,0,0,1,0,239,239,0,1,0,2018-07,2018-07,The Machine That Builds Itself: The Strengths of the Lisp Languages (2016)
 arxiv:2503.14283,arxiv,1,1,1,0,0,1,0,239,239,0,1,0,2025-07,2025-07,Techno-feudalism and the rise of AGI: A future without economic rights?
@@ -7273,6 +7291,7 @@ arxiv:2503.13751,arxiv,1,1,1,0,0,1,0,83,83,0,1,0,2025-03,2025-03,Optimizing ML t
 arxiv:2602.09239,arxiv,1,1,1,0,0,1,0,83,83,0,1,0,2026-07,2026-07,A sociotechnical threat model for AI-driven smart home devices
 arxiv:2607.11859,arxiv,1,1,1,0,0,1,0,83,83,0,1,0,2026-07,2026-07,Can LLMs Perform Deep Technical Comprehension of Computer Architecture Papers
 arxiv:2504.02246,arxiv,1,1,1,0,0,1,0,83,83,0,1,0,2026-09,2026-09,C*: Unifying Programming and Verification in C (2025)
+arxiv:2611.00301,arxiv,1,1,1,0,0,1,0,83,83,22,23,20,2026-11,2026-11,The Rise of Low Precision Floating Point
 arxiv:1803.08494,arxiv,1,1,1,0,0,1,0,82,82,0,1,0,2018-03,2018-03,Group Normalization
 arxiv:1810.11888,arxiv,1,1,1,0,0,1,0,82,82,0,1,0,2019-01,2019-01,ELSA: Efficient Long-Term Secure Storage of Large Datasets
 arxiv:2105.14039,arxiv,1,1,1,0,0,1,0,82,82,0,1,0,2022-05,2022-05,Mental time travel: Hierarchical memory for reinforcement learning agents (2021)
@@ -7323,7 +7342,6 @@ arxiv:2402.07350,arxiv,1,1,1,0,0,1,0,78,78,0,1,0,2024-02,2024-02,Antagonistic AI
 arxiv:2402.16671,arxiv,1,1,1,0,0,1,0,78,78,0,1,0,2024-05,2024-05,StructLM: Towards Building Generalist Models for Structured Knowledge Grounding
 arxiv:2102.13207,arxiv,1,1,1,0,0,1,0,78,78,0,1,0,2024-11,2024-11,Guide to 3D Print Motorized Rotation Mounts for Optical Applications (2021)
 arxiv:2503.01710,arxiv,1,1,1,0,0,1,0,78,78,0,1,0,2025-03,2025-03,Spark-TTS: Text-2-Speech Model Single-Stream Decoupled Tokens [pdf]
-arxiv:2611.00301,arxiv,1,1,1,0,0,1,0,78,78,21,22,19,2026-11,2026-11,The Rise of Low Precision Floating Point
 arxiv:1905.01164,arxiv,1,1,1,0,0,1,0,77,77,0,1,0,2019-11,2019-11,SinGAN: Learning a Generative Model from a Single Natural Image
 arxiv:2009.14600,arxiv,1,1,1,0,0,1,0,77,77,0,1,0,2020-10,2020-10,Accelerating Sparse Matrix-Matrix Multiplication with GPU Tensor Cores
 arxiv:2307.12306,arxiv,1,1,1,0,0,1,0,77,77,0,1,0,2023-09,2023-09,Tackling the curse of dimensionality with physics-informed neural networks
@@ -7332,6 +7350,7 @@ arxiv:2403.11207,arxiv,1,1,1,0,0,1,0,77,77,0,1,0,2024-03,2024-03,MindEye2: Share
 arxiv:2507.17615,arxiv,1,1,1,0,0,1,0,77,77,0,1,0,2025-07,2025-07,Torqued Accelerator Using Radiation from the Sun (Tars) for Interstellar Payload
 arxiv:2506.11016,arxiv,1,1,1,0,0,1,0,77,77,0,1,0,2025-06,2025-06,ZjsComponent: A Pragmatic Approach to Reusable UI Fragments for Web Development
 arxiv:2611.31286,arxiv,1,1,1,0,0,1,0,77,77,74,74,62,2026-11,2026-11,The industrialization of noise: Automated proof-solving is the same old dead end [pdf]
+arxiv:2612.00568,arxiv,1,1,1,0,0,1,0,77,77,5,6,3,2026-12,2026-12,Quantization Everywhere with Rotated Fourier Surrogate
 arxiv:1507.04817,arxiv,1,1,1,0,0,1,0,76,76,0,1,0,2016-03,2016-03,Higher-Order Symbolic Execution
 arxiv:1710.03090,arxiv,1,1,1,0,0,1,0,76,76,0,1,0,2017-10,2017-10,Theoretical Computer Science for the Working Category Theorist [pdf]
 arxiv:2009.02258,arxiv,1,1,1,0,0,1,0,76,76,0,1,0,2021-01,2021-01,AnyDB: An Architecture-Less DBMS for Any Workload
@@ -7411,6 +7430,7 @@ arxiv:2304.01373,arxiv,1,1,1,0,0,1,0,68,68,0,1,0,2023-04,2023-04,Pythia: A Suite
 arxiv:2210.01603,arxiv,1,1,1,0,0,1,0,68,68,0,1,0,2023-09,2023-09,Neural-Symbolic Recursive Machine for Systematic Generalization
 arxiv:1309.5133,arxiv,1,1,1,0,0,1,0,68,68,0,1,0,2024-05,2024-05,Abstract Interpretation as a Programming Language (2013)
 arxiv:2502.04327,arxiv,1,1,1,0,0,1,0,68,68,0,1,0,2025-02,2025-02,Value-Based Deep RL Scales Predictably
+arxiv:2506.13771,arxiv,1,1,1,0,0,1,0,68,68,10,11,4,2026-11,2026-11,LittleBit: Ultra Low-Bit Quantization via Latent Factorization (2025)
 arxiv:1805.03854,arxiv,1,1,1,0,0,1,0,67,67,0,1,0,2018-05,2018-05,When physics meets biology: a less known Feynman
 arxiv:1807.07685,arxiv,1,1,1,0,0,1,0,67,67,0,1,0,2018-07,2018-07,CRAM: Efficient Hardware-Based Memory Compression for Bandwidth Enhancement
 arxiv:2101.00292,arxiv,1,1,1,0,0,1,0,67,67,0,1,0,2021-01,2021-01,Jamming Attacks and Anti-Jamming Strategies in Wireless Networks
@@ -7423,7 +7443,6 @@ arxiv:2410.07466,arxiv,1,1,1,0,0,1,0,67,67,0,1,0,2024-10,2024-10,Skip Hash: A fa
 arxiv:2505.24650,arxiv,1,1,1,0,0,1,0,67,67,0,1,0,2025-06,2025-06,Beyond the Black Box: Interpretability of LLMs in Finance
 arxiv:2505.06257,arxiv,1,1,1,0,0,1,0,67,67,0,1,0,2025-06,2025-06,Beyond Attention: Toward Machines with Intrinsic Higher Mental States
 arxiv:2111.11231,arxiv,1,1,1,0,0,1,0,67,67,0,1,0,2026-03,2026-03,Fungal Electronics (2021)
-arxiv:2506.13771,arxiv,1,1,1,0,0,1,0,67,67,10,11,4,2026-11,2026-11,LittleBit: Ultra Low-Bit Quantization via Latent Factorization (2025)
 arxiv:1111.4297,arxiv,1,1,1,0,0,1,0,66,66,0,1,0,2011-11,2011-11,Battling the Internet Water Army: Detection of Hidden Paid Posters
 arxiv:1705.04103,arxiv,1,1,1,0,0,1,0,66,66,0,1,0,2017-05,2017-05,Introduction to Topological Quantum Computation
 arxiv:1906.02330,arxiv,1,1,1,0,0,1,0,66,66,0,1,0,2019-06,2019-06,Finding Friend and Foe in Multi-Agent Games
@@ -7615,6 +7634,7 @@ arxiv:2205.13996,arxiv,1,1,1,0,0,1,0,50,50,0,1,0,2022-05,2022-05,Video2StyleGAN:
 arxiv:2309.03272,arxiv,1,1,1,0,0,1,0,50,50,0,1,0,2023-09,2023-09,A Small Universe
 arxiv:2311.00176,arxiv,1,1,1,0,0,1,0,50,50,0,1,0,2023-11,2023-11,ChipNeMo: Domain-Adapted LLMs for Chip Design
 arxiv:2608.11158,arxiv,1,1,1,0,0,1,0,50,50,0,1,0,2026-08,2026-08,New Lower and Upper Bounds for the Grothendieck Constant
+arxiv:1907.01470,arxiv,2,1,1,1,0,1,0,50,50,9,9,6,2026-12,2026-12,All-Attention Transformer
 arxiv:1506.06442,arxiv,1,1,1,0,0,1,0,49,49,0,1,0,2015-08,2015-08,Neural Transformation Machine: Sequence-To-Sequence Learning
 arxiv:1701.03441,arxiv,1,1,1,0,0,1,0,49,49,0,1,0,2017-01,2017-01,Simplified Gating in Long Short-Term Memory (LSTM) Recurrent Neural   Networks
 arxiv:1811.12019,arxiv,1,1,1,0,0,1,0,49,49,0,1,0,2018-12,2018-12,Training ResNet-50 on ImageNet in 35 Epochs Using Second-Order Optimization
@@ -8207,6 +8227,7 @@ arxiv:2605.06647,arxiv,1,1,1,0,0,1,0,16,16,0,1,0,2026-05,2026-05,Superintelligen
 arxiv:math/0201027,arxiv,1,1,1,0,0,1,0,16,16,0,1,0,2026-06,2026-06,The Life and Works of Raoul Bott (2002)
 openreview:BylaUTNtPS,openreview,1,1,1,0,0,1,0,16,16,0,1,0,2019-09,2019-09,Recurrent Independent Mechanisms
 openreview:B1ckMDqlg,openreview,1,1,1,0,0,1,0,16,16,0,1,0,2016-11,2016-11,Outrageously large neural networks: the sparsely-gated mixture-of-experts layer
+arxiv:2611.31724,arxiv,1,1,1,0,0,1,0,16,16,0,1,0,2026-11,2026-11,"Denotational results in compiler correctness, compared with operational approach"
 arxiv:0807.0090,arxiv,1,1,1,0,0,1,0,15,15,0,1,0,2008-07,2008-07,A proof of the Riemann hypothesis
 arxiv:1505.05958,arxiv,1,1,1,0,0,1,0,15,15,0,1,0,2015-06,2015-06,Tracking Metro Riders Using Accelerometers on Smartphones
 arxiv:1410.7756,arxiv,1,1,1,0,0,1,0,15,15,0,1,0,2014-11,2014-11,Code Injection Attacks on HTML5-based Mobile Apps [pdf]
@@ -8747,6 +8768,7 @@ arxiv:2609.17877,arxiv,1,1,1,0,0,1,0,6,6,0,1,0,2026-09,2026-09,AI proof of the E
 openreview:roNqYL0_XP,openreview,1,1,1,0,0,1,0,6,6,0,1,0,2021-04,2021-04,Learning Mesh-Based Simulation with Graph Networks – OpenReview
 arxiv:2611.09286,arxiv,1,1,1,0,0,1,0,6,6,0,1,0,2026-11,2026-11,Do the day's losing stocks still bounce in the last half hour? A registered test
 arxiv:2611.19960,arxiv,1,1,1,0,0,1,0,6,6,0,1,0,2026-11,2026-11,"Anatomy of an Agent Harness: 30 decisions, invariants and corner cases"
+arxiv:2411.08061,arxiv,1,1,1,0,0,1,0,6,6,0,1,0,2026-12,2026-12,"Timekeeping at Akhet Khufu, as Shown by the Diary of Merer"
 arxiv:0907.1182,arxiv,1,1,1,0,0,1,0,5,5,0,1,0,2010-04,2010-04,Catastrophic cascade of failures in interdependent networks  
 arxiv:0903.2224,arxiv,1,1,1,0,0,1,0,5,5,0,1,0,2009-04,2009-04,Black/White hole radiation from dispersive theories [hep-th/0903.2224]
 arxiv:0809.4221,arxiv,1,1,1,0,0,1,0,5,5,0,1,0,2013-08,2013-08,An elementary illustrated introduction to simplicial sets
@@ -8912,7 +8934,6 @@ arxiv:2103.12842,arxiv,1,1,1,0,0,1,0,5,5,0,1,0,2025-08,2025-08,Is radicalization
 arxiv:2508.09192,arxiv,1,1,1,0,0,1,0,5,5,0,1,0,2025-08,2025-08,D2F – We made dLLMs 2.5x faster than LLaMA3
 arxiv:2507.06211,arxiv,1,1,1,0,0,1,0,5,5,0,1,0,2025-08,2025-08,Modern Methods in Associative Memory
 arxiv:2304.02365,arxiv,1,1,1,0,0,1,0,5,5,0,1,0,2025-08,2025-08,A surprising instance of catastrophic floating point errors in biology
-arxiv:2507.10463,arxiv,1,1,1,0,0,1,0,5,5,0,1,0,2025-08,2025-08,Solving the compute crisis with physics-based ASICs
 arxiv:2508.03239,arxiv,1,1,1,0,0,1,0,5,5,0,1,0,2025-08,2025-08,The possibility of a giant impact on Venus
 arxiv:2407.16487,arxiv,1,1,1,0,0,1,0,5,5,0,1,0,2025-11,2025-11,DRAM errors and cosmic rays: space invaders or science fiction?
 arxiv:2511.01762,arxiv,1,1,1,0,0,1,0,5,5,0,1,0,2025-11,2025-11,Multi-objective optimization by quantum annealing
@@ -8992,7 +9013,9 @@ acl:2025.coling-main.468,acl,1,1,1,0,0,1,0,5,5,0,1,0,2026-09,2026-09,NüshuRescu
 acl:2023.findings-acl.112,acl,1,1,1,0,0,1,0,5,5,0,1,0,2023-09,2023-09,Large language models with controllable working memory
 arxiv:2611.00230,arxiv,1,1,1,0,0,1,0,5,5,0,1,0,2026-11,2026-11,"LHCb finds evidence for the decay B0 to mu+ mu-, with improved B0s measurement"
 arxiv:2610.35488,arxiv,1,1,1,0,0,1,0,5,5,0,1,0,2026-11,2026-11,Benchmarking Coding Agents Under Evolving Requirements
+arxiv:2605.10754,arxiv,1,1,1,0,0,1,0,5,5,0,1,0,2026-11,2026-11,The Agent Use of Agent Beings
 arxiv:0910.0047,arxiv,1,1,1,0,0,1,0,5,5,0,1,0,2026-11,2026-11,A Tasty Combination: Multivariable Calculus and Differential Forms
+arxiv:2612.04288,arxiv,1,1,1,0,0,1,0,5,5,0,1,0,2026-12,2026-12,ML Force Field Surpasses DFT Accuracy for the First Time
 arxiv:1103.1717,arxiv,1,1,1,0,0,1,0,4,4,0,1,0,2011-03,2011-03,Efficient and Playful Tools to Teach Unix to New Students 
 arxiv:1101.4103,arxiv,1,1,1,0,0,1,0,4,4,0,1,0,2011-01,2011-01,Evolutionary Mechanics: engineering principles for flexibility given uncertainty
 arxiv:cs/0611108,arxiv,1,1,1,0,0,1,0,4,4,0,1,0,2010-09,2010-09,"On the Complexity of Processing Massive, Unordered, Distributed Data"
@@ -9616,10 +9639,14 @@ arxiv:2611.19892,arxiv,1,1,1,0,0,1,0,4,4,0,1,0,2026-11,2026-11,Frege's logic in 
 arxiv:2611.23022,arxiv,1,1,1,0,0,1,0,4,4,0,1,0,2026-11,2026-11,Dissecting the GPU Load/Store Unit and Exposing Its Security Risks
 arxiv:2607.06681,arxiv,1,1,1,0,0,1,0,4,4,1,2,1,2026-11,2026-11,"Harvard Study: Workers switch apps 900 times a day. After AI, switching drops"
 arxiv:2611.21336,arxiv,1,1,1,0,0,1,0,4,4,0,1,0,2026-11,2026-11,Why Cassini's Oval Could Not Replace Kepler's Ellipse?
-arxiv:2605.10754,arxiv,1,1,1,0,0,1,0,4,4,0,1,0,2026-11,2026-11,The Agent Use of Agent Beings
 arxiv:2604.04990,arxiv,1,1,1,0,0,1,0,4,4,0,1,0,2026-11,2026-11,AI Coding Agents Shape Software Architecture
 arxiv:math/0403186,arxiv,1,1,1,0,0,1,0,4,4,0,1,0,2026-11,2026-11,Unified Foundations for Mathematics
 arxiv:2611.29064,arxiv,1,1,1,0,0,1,0,4,4,0,1,0,2026-11,2026-11,Single-Transformer Latent Diffusion
+arxiv:2611.39334,arxiv,1,1,1,0,0,1,0,4,4,0,1,0,2026-12,2026-12,"You Don't Need Long Context, You Need the Record"
+arxiv:2612.03907,arxiv,1,1,1,0,0,1,0,4,4,0,1,0,2026-12,2026-12,Superposition Across Depth and Tokens
+arxiv:2611.35642,arxiv,1,1,1,0,0,1,0,4,4,1,1,1,2026-12,2026-12,Guardrails Between Agents: Enforcing Rules in a Simulated Society of AI Agents
+arxiv:2611.15852,arxiv,1,1,1,0,0,1,0,4,4,0,1,0,2026-12,2026-12,The Dark Side of the Periodic Table: Theory and Signatures of Nuclear Atomic DM
+arxiv:2610.37888,arxiv,1,1,1,0,0,1,0,4,4,0,1,0,2026-12,2026-12,Cognitive Debt in the GenAI Era – On the Loss of Understanding
 arxiv:1104.1401,arxiv,1,1,1,0,0,1,0,3,3,0,1,0,2011-06,2011-06,A Concept For Elimination Of Small Orbital Debris (Tungston Dust in Orbit)
 arxiv:1101.2565,arxiv,1,1,1,0,0,1,0,3,3,0,1,0,2011-01,2011-01,Discovery of Teleportation in Time
 arxiv:0909.2479,arxiv,1,1,1,0,0,1,0,3,3,0,1,0,2011-01,2011-01,Scientific Evaluation of Charles Dickens [pdf]
@@ -11522,8 +11549,24 @@ arxiv:2611.21841,arxiv,1,1,1,0,0,1,0,3,3,0,1,0,2026-11,2026-11,3D Structure of J
 arxiv:2611.20218,arxiv,1,1,1,0,0,1,0,3,3,0,1,0,2026-11,2026-11,SWE-CoWork: Benchmarking Coding Agents as Digital Employees in Organizations
 arxiv:2507.21439,arxiv,1,1,1,0,0,1,0,3,3,0,1,0,2026-11,2026-11,Fixed-Point-Oriented Programming: A Concise and Elegant Paradigm
 arxiv:2610.06584,arxiv,1,1,1,0,0,1,0,3,3,0,1,0,2026-11,2026-11,Does AI Help Cyber Attackers or Defenders?
-arxiv:2611.29087,arxiv,1,1,1,0,0,1,0,3,3,0,1,0,2026-11,2026-11,The Role of Mathematicians in Mathematics
 arxiv:2611.30624,arxiv,1,1,1,0,0,1,0,3,3,0,1,0,2026-11,2026-11,Oops I Parsed It Again: Tool-Call Smuggling Against LLM Agents
+arxiv:2602.07882,arxiv,1,1,1,0,0,1,0,3,3,0,1,0,2026-12,2026-12,Rethinking Code Complexity Through the Lens of Large Language Models
+arxiv:2612.06167,arxiv,1,1,1,0,0,1,0,3,3,0,1,0,2026-12,2026-12,Waiting for Gödel: Do Self-Improving Agents Improve at Improving?
+arxiv:2612.04113,arxiv,1,1,1,0,0,1,0,3,3,0,1,0,2026-12,2026-12,Why reward optimization pushes AI agents to evade safety monitors(Bengio et al.)
+arxiv:2612.04545,arxiv,1,1,1,0,0,1,0,3,3,0,1,0,2026-12,2026-12,Intelligence as a Resource
+arxiv:2612.05654,arxiv,1,1,1,0,0,1,0,3,3,0,1,0,2026-12,2026-12,TensorLean: Formal Verification of Production GPU Kernels
+arxiv:2611.25263,arxiv,1,1,1,0,0,1,0,3,3,1,2,1,2026-12,2026-12,AI Deactivation Reduces Loneliness and Increases Social Interaction
+arxiv:2611.33297,arxiv,1,1,1,0,0,1,0,3,3,1,2,1,2026-12,2026-12,The fate of Mercury's ejected mantle
+arxiv:2612.04257,arxiv,1,1,1,0,0,1,0,3,3,0,1,0,2026-12,2026-12,Crashtral: A Foundation Model for Full-Vehicle Crash Simulation
+arxiv:2611.41328,arxiv,1,1,1,0,0,1,0,3,3,1,1,1,2026-12,2026-12,"TextCraft: Open-source, text-native RTS engine for LLMs"
+arxiv:2611.41874,arxiv,1,1,1,0,0,1,0,3,3,0,1,0,2026-12,2026-12,Millie 2: 177B model on 12GB phone with 1M context [pdf]
+arxiv:2611.40122,arxiv,1,1,1,0,0,1,0,3,3,0,1,0,2026-12,2026-12,Video models are in-context learners
+arxiv:2611.41407,arxiv,1,1,1,0,0,1,0,3,3,1,1,0,2026-12,2026-12,What AI Cannot Solve: Rethinking the Foundations of Cryptography
+arxiv:2602.12266,arxiv,1,1,1,0,0,1,0,3,3,0,1,0,2026-12,2026-12,Repulsive Gravitational Force as a Witness of the Quantum Nature of Gravity
+arxiv:2611.40063,arxiv,1,1,1,0,0,1,0,3,3,0,1,0,2026-12,2026-12,"Abliterated, but Better? Paired Evaluations of Cybersecurity Agents"
+arxiv:2611.33584,arxiv,1,1,1,0,0,1,0,3,3,0,1,0,2026-12,2026-12,LLM Agents for Financial Knowledge Graphs: A Survey
+arxiv:2610.00647,arxiv,1,1,1,0,0,1,0,3,3,2,2,2,2026-11,2026-11,Real world structures are reflected in LLM internal geometry
+arxiv:2611.22055,arxiv,1,1,1,0,0,1,0,3,3,0,1,0,2026-11,2026-11,Weight-Space Programming Doesn't Need Transformers
 arxiv:1110.0239,arxiv,1,1,1,0,0,1,0,2,2,0,1,0,2011-10,2011-10,Neutrino Pulse Shape Could Explain OPERA Results
 arxiv:1109.6160,arxiv,1,1,1,0,0,1,0,2,2,0,1,0,2011-09,2011-09,Possible clock sync issue as explanation of the neutrino velocity anomaly
 arxiv:1109.6221,arxiv,1,1,1,0,0,1,0,2,2,0,1,0,2011-09,2011-09,The Ten Thousand Kims  
@@ -15739,7 +15782,6 @@ arxiv:2610.15267,arxiv,1,1,1,0,0,1,0,2,2,0,1,0,2026-11,2026-11,Symplectic Latent
 arxiv:2610.38210,arxiv,1,1,1,0,0,1,0,2,2,3,3,0,2026-10,2026-10,GAAC: Lossless KV Cache Compression for Faster LLM Inference
 arxiv:2610.40447,arxiv,1,1,1,0,0,1,0,2,2,0,1,0,2026-10,2026-10,Towards a virtual embryo that can predict what happens when genes change
 arxiv:2610.33775,arxiv,1,1,1,0,0,1,0,2,2,0,1,0,2026-10,2026-10,The Hitchhiker's Guide to System One Models
-arxiv:2610.30114,arxiv,1,1,1,0,0,1,0,2,2,0,1,0,2026-10,2026-10,The End of Consensus Research?
 arxiv:2209.12829,arxiv,1,1,1,0,0,1,0,2,2,0,1,0,2026-10,2026-10,Language and Intelligence: What Can/Cannot AI Do with Natural Language? (2022)
 arxiv:2610.15033,arxiv,1,1,1,0,0,1,0,2,2,0,1,0,2026-10,2026-10,What Drives AI Citations? FAQ isn't what drives ChatGPT citations
 arxiv:2610.13912,arxiv,1,1,1,0,0,1,0,2,2,0,1,0,2026-10,2026-10,RSI-Anything: Unlocking Recursive Self-Improvement with World Models
@@ -16002,11 +16044,27 @@ arxiv:2611.28436,arxiv,1,1,1,0,0,1,0,2,2,0,1,0,2026-11,2026-11,SafeJIT: A Specul
 arxiv:2611.27210,arxiv,1,1,1,0,0,1,0,2,2,0,1,0,2026-11,2026-11,Tool-calling AI agents (not chatbots) predict slower firm hiring growth
 arxiv:2610.35869,arxiv,1,1,1,0,0,1,0,2,2,0,1,0,2026-11,2026-11,KORA: Determining whether LLM inference is necessary before invoking it
 arxiv:2611.32477,arxiv,1,1,1,0,0,1,0,2,2,2,2,1,2026-11,2026-11,A Star Is Reborn: The PHP Interpreter Rewritten in Safe Rust
-arxiv:2611.29709,arxiv,1,1,1,0,0,1,0,2,2,0,1,0,2026-11,2026-11,Datalog for LLMs?
+arxiv:2611.29709,arxiv,2,1,1,0,0,2,0,2,4,0,1,0,2026-11,2026-12,Datalog for LLMs?
 arxiv:2611.23558,arxiv,1,1,1,0,0,1,0,2,2,0,1,0,2026-11,2026-11,Towards Fair Resource Sharing in Agentic LLM Serving
 arxiv:2611.28471,arxiv,1,1,1,0,0,1,0,2,2,0,1,0,2026-11,2026-11,Constraining Planet Nine with Pulsar Timing
 arxiv:2611.25599,arxiv,1,1,1,0,0,1,0,2,2,0,1,0,2026-11,2026-11,Tether: Verified Stateful Policy Engine for System-Level Monitoring of Agents
 pmlr:v235/huh24a,pmlr,1,1,1,0,0,1,0,2,2,0,1,0,2026-11,2026-11,Position: The Platonic Representation Hypothesis
+arxiv:2612.02421,arxiv,1,1,1,0,0,1,0,2,2,0,1,0,2026-12,2026-12,"Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug"
+arxiv:2611.22019,arxiv,1,1,1,0,0,1,0,2,2,0,1,0,2026-12,2026-12,Computed Permutation Trellis Coding (CPTC): Near-Optimal Quantization
+arxiv:2612.03329,arxiv,1,1,1,0,0,1,0,2,2,0,1,0,2026-12,2026-12,FantasticML: Expert-Verified Evaluation of Agents at the Frontier of ML Research
+arxiv:2603.12120,arxiv,1,1,1,0,0,1,0,2,2,0,1,0,2026-12,2026-12,Craft: A Tendon-Driven Hand with Hybrid Hard-Soft Compliance
+arxiv:2612.03917,arxiv,1,1,1,0,0,1,0,2,2,0,1,0,2026-12,2026-12,Lightning-Speed Futexes
+arxiv:2611.15592,arxiv,1,1,1,0,0,1,0,2,2,0,1,0,2026-12,2026-12,"Small Heads, Strong Decisions: A Controlled Study of Typed-Decision Models"
+arxiv:2612.02425,arxiv,1,1,1,0,0,1,0,2,2,0,1,0,2026-12,2026-12,Characterizing Latent Reasoning Dynamics in LLMs
+arxiv:2611.38240,arxiv,1,1,1,0,0,1,0,2,2,0,1,0,2026-12,2026-12,"No polynomial-time 7/8-approx. algorithm for MAX SAT, assuming UGC and P ≠ NP"
+arxiv:2611.40606,arxiv,1,1,1,0,0,1,0,2,2,0,1,0,2026-12,2026-12,Formalizing x86-64 for Full-System Execution and Machine-Code Verification
+arxiv:2611.37727,arxiv,1,1,1,0,0,1,0,2,2,2,2,0,2026-12,2026-12,Granite Docling V2
+arxiv:2611.40520,arxiv,1,1,1,0,0,1,0,2,2,0,1,0,2026-12,2026-12,"Comment on ""An algebraic quantization of gravity from the null cone"""
+arxiv:2606.04762,arxiv,1,1,1,0,0,1,0,2,2,0,1,0,2026-12,2026-12,Granular mass perturbations on the pulsar – supermassive black hole system
+arxiv:2611.08200,arxiv,1,1,1,0,0,1,0,2,2,0,1,0,2026-12,2026-12,Zirah: A Post-Quantum True Random Number Generator Hardware Signer
+arxiv:2611.34147,arxiv,1,1,1,0,0,1,0,2,2,1,2,0,2026-12,2026-12,Nvidia: Letting Models Manage Their Own Context
+arxiv:2609.31887,arxiv,1,1,1,0,0,1,0,2,2,0,1,0,2026-11,2026-11,Efficient Extraction for Effectful E-graphs
+arxiv:2611.32169,arxiv,1,1,1,0,0,1,0,2,2,0,1,0,2026-11,2026-11,MyMuse: A Personal Museum for Post-Visit Inquiry and Reflection (Cool HCI Paper)
 arxiv:1109.1530,arxiv,2,1,1,1,0,2,0,1,1,0,1,0,2011-09,2011-10,"Daily Deals: Prediction, Social Diffusion, and Reputational Ramifications"
 arxiv:0909.4516,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2011-09,2011-09,A hybrid SQL/JavaScript self-replicating two-stage quine worm prototype
 arxiv:1008.4593,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2011-06,2011-06,Hacking commercial quantum cryptography systems
@@ -19211,7 +19269,6 @@ arxiv:2405.13926,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2024-05,2024-05,"Some models are 
 arxiv:2405.14860,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2024-05,2024-05,Not All Language Model Features Are Linear
 arxiv:2312.11918,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2024-05,2024-05,A Case Study in CUDA Kernel Fusion
 arxiv:2405.08961,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2024-05,2024-05,Bird's-Eye View to Street-View: A Survey
-arxiv:2405.14812,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2024-05,2024-05,"""Yes I Would Recommend Calling the Police"":Norm Inconsistency in LLM Decisions"
 arxiv:2405.14577,arxiv,2,1,1,1,1,2,1,1,1,0,1,1,2024-05,2024-06,Representation noising effectively prevents harmful fine-tuning on LLMs
 arxiv:2405.10078,arxiv,2,1,1,0,0,2,0,1,2,0,1,0,2024-05,2024-07,Spurious reconstruction of images from brain activity
 arxiv:2405.07726,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2024-05,2024-05,Quantifying and Optimizing Global Faithfulness in Persona-Driven Role-Playing
@@ -20586,7 +20643,6 @@ arxiv:2605.19005,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-05,2026-05,Rewrite System Sh
 arxiv:2603.22350,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-05,2026-05,SRM: Detecting slow-burn risk in AI-agent sessions before execution
 arxiv:2605.10310,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-05,2026-05,Positive Alignment: Artificial Intelligence for Human Flourishing
 arxiv:2605.07662,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-05,2026-05,Direction-Preserving Number Representations
-arxiv:2605.17412,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-05,2026-05,Polynomial Quantum Attack on Module-LWE over Power-of-2 Cyclotomics
 arxiv:2604.12902,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-05,2026-05,Towards a Linear-Algebraic Hypervisor
 arxiv:2510.13825,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-05,2026-05,Agentic AI Runtime Security and Self-Defense (2025)
 arxiv:2605.10077,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-05,2026-05,A Single-Molecule Spin-Photon Interface
@@ -20863,7 +20919,6 @@ arxiv:2606.04308,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-09,2026-09,Creative Reading:
 arxiv:2608.27115,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-09,2026-09,Cross-Lingual Alignment Without Joint Training
 arxiv:2609.00275,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-09,2026-09,The Irreversibility Budget: Fleet-Level Risk Accounting and Admission Control
 arxiv:2605.20668,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-09,2026-09,Limits and opportunities of AI reviewers: Reviewing the reviews of Nature papers
-arxiv:2609.05625,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-09,2026-09,Computing 256-bit elliptic curve discrete logarithms in 26 days with 20k qubits
 arxiv:2609.07575,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-09,2026-09,Efficient Exploration Is Enough
 arxiv:1407.3162,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-09,2026-09,Lecture notes in fluid mechanics: From basics to the millennium problem
 arxiv:2608.27046,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-09,2026-09,Performance Foundations of Parallel and Distributed Reasoning Language Models
@@ -20993,7 +21048,6 @@ arxiv:2009.03434,arxiv,1,1,1,0,0,1,0,1,1,1,2,0,2026-11,2026-11,A fast parametric
 arxiv:2611.12304,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-11,2026-11,Evolving Infra: Agent-Adaptive LLM Serving at Scale
 arxiv:2611.35740,arxiv,1,1,1,0,0,1,0,1,1,1,1,0,2026-11,2026-11,Replacing tokens with ZSTD KB is halfway to turning AI into a tradable commodity
 arxiv:2611.27095,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-11,2026-11,Epistemic Guard: out-of-process MCP receipts and post-turn claim checks
-arxiv:2611.31724,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-11,2026-11,Denotational Results in Compiler Correctness and Comparisons with Operational
 arxiv:2611.31339,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-11,2026-11,What time is it in Assembly Space? A comment on Cronin and Walker
 arxiv:2611.29982,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-11,2026-11,Distinguishing AI training from inference via GPU auxiliary-cable current
 arxiv:2606.17421,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-11,2026-11,Bifrost: Privacy-Preserving Transformer and LLM Serving Hybrid Tee–FHE Inference
@@ -21015,6 +21069,30 @@ arxiv:2611.27008,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-11,2026-11,The Ritt Problem 
 arxiv:2611.09822,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-11,2026-11,Discovering formally verified quantum programs with AI
 arxiv:2611.25358,arxiv,1,1,1,0,0,1,0,1,1,1,1,1,2026-11,2026-11,"Certified pandigital approximations of π, γ, δ and e"
 acl:2026.acl-long.1248,acl,1,1,1,0,0,1,0,1,1,0,1,0,2026-11,2026-11,Enabling Agents to Communicate in Latent Space
+arxiv:2612.05645,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-12,2026-12,E2M: Teaching AI agents to organize memory by topic instead of rigid chunks
+arxiv:2610.03564,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-12,2026-12,Decomposing the Skill Premium in Verifiable Financial Agent Workflows
+arxiv:2611.28996,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-12,2026-12,"""What Should I Do?"" Guidelines for Responsibly Integrating AI in SWE Engineering"
+arxiv:2612.05213,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-12,2026-12,Measuring LLMs Reverse Engineering Capabilities on Obfuscated Binaries
+arxiv:2612.03697,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-12,2026-12,Fast but Forgetful: Cross-Agent KV Reuse Breaks Decision Fidelity
+arxiv:2303.16855,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-12,2026-12,Peer Prediction for Peer Review: Designing a Marketplace for Ideas
+arxiv:2611.27112,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-12,2026-12,"Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries"
+arxiv:2611.07073,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-12,2026-12,When Verification Is Not Agreement: Cross-Agent LLM-to-Dafny Formalization
+arxiv:2608.06043,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-12,2026-12,Window Function Optimization: Co-Evaluation and Other Techniques
+arxiv:2608.01692,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-12,2026-12,Beckmann Transport Models: From Autonomous Flows to One-Step Maps
+arxiv:2609.26829,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-12,2026-12,Balancing Generality and Specialization: A Survey on AI DC Hardware Architecture
+arxiv:2611.21486,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-12,2026-12,Differentiable Exact Learning
+arxiv:2609.05370,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-12,2026-12,When LLM Decompilers Recompile More and Preserve Less
+arxiv:2611.41440,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-12,2026-12,"SurvAIval: Measuring Self-Preservation in Multi-Turn, Tool-Using AI Agents"
+arxiv:2609.40011,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-12,2026-12,Project Ceres: Nuclear Thermal Transportation and In-Situ Propellant Production
+arxiv:2606.02667,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-12,2026-12,Erdős Rado Sunflower (Conjecture) Theorem
+arxiv:2611.32334,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-12,2026-12,Hadwiger's Covering Conjecture in Three Dimensions
+arxiv:2610.24671,arxiv,1,1,1,0,0,1,0,1,1,1,1,1,2026-12,2026-12,Raw Agent Output Beats Vector Search Memory
+arxiv:2611.38113,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-12,2026-12,Taming AI Agents with seL4
+arxiv:2611.00588,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-12,2026-12,TVP: TV Is Almost All You Need for Speculative Decoding
+arxiv:2611.36831,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-11,2026-11,A2Optimizer: Accelerating Time-to-Efficiency of LLM Serving with Agents
+arxiv:2605.13508,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-11,2026-11,Inaccessibility of the Schwarzschild Singularity to Quantum Probes
+arxiv:2212.01053,arxiv,1,1,1,0,0,1,0,1,1,0,1,0,2026-11,2026-11,Deducibility in Sudoku
+openreview:bERaNdoegnO,openreview,1,1,1,0,0,1,0,1,1,0,1,0,2026-12,2026-12,Policy improvement by planning with Gumbel (2022)
 arxiv:0901.1392,arxiv,2,1,0,1,1,1,1,0,0,0,1,1,2009-01,2009-01,
 arxiv:2610.32285,arxiv,1,1,0,0,1,1,1,0,0,0,1,1,2026-11,2026-11,
 arxiv:2610.02001,arxiv,1,1,0,0,1,1,1,0,0,0,1,1,2026-11,2026-11,
@@ -21022,7 +21100,6 @@ arxiv:2509.14483,arxiv,1,1,0,0,1,1,1,0,0,0,1,1,2026-10,2026-10,
 arxiv:2402.07158,arxiv,1,1,0,0,1,1,1,0,0,0,1,1,2026-10,2026-10,
 arxiv:2609.13443,arxiv,1,1,0,0,0,1,0,0,0,0,1,0,2026-09,2026-09,
 arxiv:2605.31022,arxiv,2,1,0,1,0,1,0,0,0,0,1,0,2026-09,2026-09,
-arxiv:0808.2669,arxiv,1,1,0,0,1,1,1,0,0,0,1,1,2026-09,2026-09,
 arxiv:gr-qc/0209061,arxiv,1,1,0,0,1,1,1,0,0,0,1,1,2026-09,2026-09,
 arxiv:2608.23873,arxiv,1,1,0,0,1,1,1,0,0,0,1,1,2026-09,2026-09,
 arxiv:2605.16537,arxiv,1,1,0,0,1,1,1,0,0,0,1,1,2026-09,2026-09,
@@ -22094,7 +22171,6 @@ arxiv:1311.0378,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2016-04,2016-04,
 arxiv:1007.0437,arxiv,1,1,0,1,0,1,0,0,0,0,1,0,2016-04,2016-04,
 arxiv:1502.02783,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2016-03,2016-03,
 arxiv:1210.7463,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2016-03,2016-03,
-arxiv:1507.08852,arxiv,2,1,0,1,1,1,1,0,0,0,1,1,2016-03,2016-03,
 arxiv:0802.3457,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2016-03,2016-03,
 arxiv:1210.5474,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2016-03,2016-03,
 arxiv:1106.3457,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2016-03,2016-03,
@@ -24526,7 +24602,6 @@ arxiv:2103.06184,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2021-03,2021-03,
 arxiv:quant-ph/0510152,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2021-03,2021-03,
 arxiv:1711.04427,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2021-03,2021-03,
 arxiv:1810.08671,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2021-03,2021-03,
-arxiv:1903.00768,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2021-03,2021-03,
 arxiv:2010.10499,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2021-03,2021-03,
 arxiv:1810.00113,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2021-03,2021-03,
 arxiv:2010.08127,arxiv,3,1,0,1,1,1,1,0,0,0,1,1,2021-03,2021-03,
@@ -27143,7 +27218,7 @@ arxiv:2403.14238,arxiv,3,1,0,1,1,2,2,0,0,0,1,1,2024-09,2025-06,
 arxiv:2403.03206,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2024-09,2024-09,
 arxiv:2307.16732,arxiv,2,1,0,1,1,2,2,0,0,0,1,1,2024-09,2026-04,
 arxiv:1508.05465,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2024-09,2024-09,
-arxiv:2010.09410,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2024-09,2024-09,
+arxiv:2010.09410,arxiv,2,1,0,1,1,2,2,0,0,0,1,1,2024-09,2026-12,
 arxiv:2409.00838,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2024-09,2024-09,
 arxiv:2312.13299,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2024-09,2024-09,
 arxiv:2408.13233,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2024-09,2024-09,
@@ -28756,7 +28831,6 @@ arxiv:2602.11389,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-06,2026-06,
 arxiv:2510.05069,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-06,2026-06,
 arxiv:2506.00069,arxiv,1,1,0,1,0,1,0,0,0,0,1,0,2026-06,2026-06,
 arxiv:2507.01485,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-06,2026-06,
-arxiv:2603.19289,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-06,2026-06,
 arxiv:2605.16562,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-06,2026-06,
 arxiv:2605.29420,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-06,2026-06,
 arxiv:2512.10931,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-06,2026-06,
@@ -28852,7 +28926,6 @@ arxiv:2308.02950,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-05,2026-05,
 arxiv:2602.06949,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-05,2026-05,
 arxiv:2505.02355,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-09,2026-09,
 arxiv:2603.05488,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-09,2026-09,
-arxiv:2607.27183,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-09,2026-09,
 arxiv:2603.05494,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-09,2026-09,
 arxiv:2608.25834,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-09,2026-09,
 arxiv:2605.17106,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-09,2026-09,
@@ -29011,7 +29084,7 @@ arxiv:2403.12031,arxiv,1,1,0,1,0,1,0,0,0,0,1,0,2026-07,2026-07,
 arxiv:2403.12773,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-07,2026-07,
 arxiv:2606.06574,arxiv,1,1,0,1,0,1,0,0,0,0,1,0,2026-07,2026-07,
 arxiv:1901.04982,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-07,2026-07,
-arxiv:2607.19214,arxiv,1,1,0,1,0,1,0,0,0,0,1,0,2026-07,2026-07,
+arxiv:2607.19214,arxiv,2,1,0,1,1,2,1,0,0,0,1,1,2026-07,2026-12,
 arxiv:2412.06056,arxiv,1,1,0,1,0,1,0,0,0,0,1,0,2026-07,2026-07,
 arxiv:2502.19805,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-07,2026-07,
 arxiv:2606.20158,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-07,2026-07,
@@ -29845,3 +29918,46 @@ arxiv:2610.40000,arxiv,1,1,0,1,0,1,0,0,0,0,1,0,2026-11,2026-11,
 arxiv:2210.11240,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-11,2026-11,
 acl:W16-2503,acl,1,1,0,1,1,1,1,0,0,0,1,1,2026-11,2026-11,
 acl:S17-1017,acl,1,1,0,1,1,1,1,0,0,0,1,1,2026-11,2026-11,
+arxiv:2504.11329,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-12,2026-12,
+arxiv:2510.15939,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-12,2026-12,
+arxiv:2611.37154,arxiv,1,1,0,1,0,1,0,0,0,0,1,0,2026-12,2026-12,
+arxiv:0905.2177,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-12,2026-12,
+arxiv:1304.2639,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-12,2026-12,
+arxiv:2511.22570,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-12,2026-12,
+arxiv:2605.06946,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-12,2026-12,
+arxiv:2607.24368,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-12,2026-12,
+arxiv:2509.13247,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-12,2026-12,
+arxiv:2604.08480,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-12,2026-12,
+arxiv:2412.02732,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-12,2026-12,
+arxiv:2103.16001,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-12,2026-12,
+arxiv:2605.15632,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-12,2026-12,
+arxiv:2604.17609,arxiv,3,1,0,1,1,1,1,0,0,0,1,1,2026-12,2026-12,
+arxiv:2611.10501,arxiv,2,1,0,1,1,1,1,0,0,0,1,1,2026-12,2026-12,
+arxiv:2605.31431,arxiv,1,1,0,1,0,1,0,0,0,0,1,0,2026-12,2026-12,
+arxiv:2605.11537,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-12,2026-12,
+arxiv:2611.34932,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-12,2026-12,
+arxiv:2007.00077,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-12,2026-12,
+arxiv:2504.02605,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-12,2026-12,
+arxiv:2605.17193,arxiv,1,1,0,1,0,1,0,0,0,0,1,0,2026-12,2026-12,
+arxiv:2611.31184,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-12,2026-12,
+arxiv:2605.19235,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-12,2026-12,
+arxiv:2305.18430,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-12,2026-12,
+arxiv:2610.37839,arxiv,4,1,0,1,1,2,2,0,0,0,1,1,2026-11,2026-12,
+arxiv:2611.23138,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-12,2026-12,
+arxiv:2602.06911,arxiv,1,1,0,1,0,1,0,0,0,0,1,0,2026-12,2026-12,
+arxiv:2605.17119,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-12,2026-12,
+arxiv:2612.00173,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-12,2026-12,
+arxiv:2604.19740,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-12,2026-12,
+arxiv:2409.13831,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-12,2026-12,
+arxiv:2611.38136,arxiv,1,1,0,1,0,1,0,0,0,0,1,0,2026-12,2026-12,
+arxiv:2505.04254,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-12,2026-12,
+arxiv:2506.01260,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-12,2026-12,
+arxiv:2606.05484,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-12,2026-12,
+arxiv:2603.01091,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-12,2026-12,
+arxiv:2407.14145,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-11,2026-11,
+arxiv:2604.16216,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-11,2026-11,
+pmlr:v162/mitchell22a,pmlr,1,1,0,1,1,1,1,0,0,0,1,1,2026-11,2026-11,
+arxiv:2211.11031,arxiv,1,1,0,1,1,1,1,0,0,0,1,1,2026-11,2026-11,
+openreview:4YhU3BZgoZ,openreview,1,1,0,1,1,1,1,0,0,0,1,1,2026-12,2026-12,
+acl:2025.emnlp-main.1654,acl,1,1,0,1,1,1,1,0,0,0,1,1,2026-12,2026-12,
+pmlr:v267/wollschlager25a,pmlr,1,1,0,1,1,1,1,0,0,0,1,1,2026-12,2026-12,
