@@ -1,39 +1,39 @@
 {
-  "hits_stories": 27100,
-  "hits_comments": 35275,
-  "hits_thread_comments": 1775,
-  "mentions": 51968,
+  "hits_stories": 27191,
+  "hits_comments": 35350,
+  "hits_thread_comments": 2182,
+  "mentions": 52128,
   "mentions_by_kind": {
-    "submission": 24694,
-    "story_text": 464,
-    "comment": 26810
+    "submission": 24778,
+    "story_text": 475,
+    "comment": 26875
   },
-  "substantive_comment_mentions": 21680,
-  "unique_papers": 29962,
+  "substantive_comment_mentions": 21747,
+  "unique_papers": 30064,
   "unique_papers_by_source": {
-    "arxiv": 28908,
-    "openreview": 388,
-    "acl": 315,
-    "neurips": 224,
-    "pmlr": 127
+    "arxiv": 29004,
+    "openreview": 389,
+    "acl": 318,
+    "neurips": 225,
+    "pmlr": 128
   },
-  "papers_ge2_users": 6817,
+  "papers_ge2_users": 6835,
   "papers_ge2_users_by_source": {
-    "arxiv": 6683,
+    "arxiv": 6701,
     "openreview": 58,
     "neurips": 35,
     "acl": 28,
     "pmlr": 13
   },
-  "papers_ge2_substantive_users": 2657,
+  "papers_ge2_substantive_users": 2662,
   "papers_ge2_substantive_users_by_source": {
-    "arxiv": 2581,
+    "arxiv": 2586,
     "openreview": 29,
     "neurips": 25,
     "acl": 15,
     "pmlr": 7
   },
-  "papers_hackertube_bar_3users_3months": 979,
-  "papers_ge2_users_incl_threads": 6864,
-  "papers_ge2_substantive_incl_threads": 2698
+  "papers_hackertube_bar_3users_3months": 985,
+  "papers_ge2_users_incl_threads": 6889,
+  "papers_ge2_substantive_incl_threads": 2709
 }

@@ -2,43 +2,43 @@
 
 ```json
 {
-  "hits_stories": 27100,
-  "hits_comments": 35275,
-  "hits_thread_comments": 1775,
-  "mentions": 51968,
+  "hits_stories": 27191,
+  "hits_comments": 35350,
+  "hits_thread_comments": 2182,
+  "mentions": 52128,
   "mentions_by_kind": {
-    "submission": 24694,
-    "story_text": 464,
-    "comment": 26810
+    "submission": 24778,
+    "story_text": 475,
+    "comment": 26875
   },
-  "substantive_comment_mentions": 21680,
-  "unique_papers": 29962,
+  "substantive_comment_mentions": 21747,
+  "unique_papers": 30064,
   "unique_papers_by_source": {
-    "arxiv": 28908,
-    "openreview": 388,
-    "acl": 315,
-    "neurips": 224,
-    "pmlr": 127
+    "arxiv": 29004,
+    "openreview": 389,
+    "acl": 318,
+    "neurips": 225,
+    "pmlr": 128
   },
-  "papers_ge2_users": 6817,
+  "papers_ge2_users": 6835,
   "papers_ge2_users_by_source": {
-    "arxiv": 6683,
+    "arxiv": 6701,
     "openreview": 58,
     "neurips": 35,
     "acl": 28,
     "pmlr": 13
   },
-  "papers_ge2_substantive_users": 2657,
+  "papers_ge2_substantive_users": 2662,
   "papers_ge2_substantive_users_by_source": {
-    "arxiv": 2581,
+    "arxiv": 2586,
     "openreview": 29,
     "neurips": 25,
     "acl": 15,
     "pmlr": 7
   },
-  "papers_hackertube_bar_3users_3months": 979,
-  "papers_ge2_users_incl_threads": 6864,
-  "papers_ge2_substantive_incl_threads": 2698
+  "papers_hackertube_bar_3users_3months": 985,
+  "papers_ge2_users_incl_threads": 6889,
+  "papers_ge2_substantive_incl_threads": 2709
 }
 ```
 
@@ -46,7 +46,7 @@
 
 | paper | users | substantive users | months | max points | title |
 |---|---|---|---|---|---|
-| arxiv:1706.03762 | 117 | 79 | 57 | 173 | The paper that made ChatGPT possible |
+| arxiv:1706.03762 | 120 | 81 | 58 | 173 | The paper that made ChatGPT possible |
 | arxiv:2005.14165 | 80 | 71 | 41 | 431 | GPT-3: Language Models Are Few-Shot Learners |
 | arxiv:2303.12712 | 68 | 49 | 16 | 180 | Sparks of Artificial General Intelligence: Early Experiments with GPT-4 |
 | arxiv:1806.02404 | 49 | 26 | 38 | 113 | Dissolving the Fermi Paradox |
