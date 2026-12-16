@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HackerPapers — Interactive AI Paper Machines & 4K Visual Courses</title>
+<style>
+  :root {
+    --bg: #0b0f17;
+    --panel: #111827;
+    --panel-border: #253045;
+    --ink: #ecf0f6;
+    --muted: #93a1b8;
+    --amber: #f4b942;
+    --emerald: #67d98a;
+    --cyan: #58c4dd;
+    --coral: #fc6255;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+    line-height: 1.55;
+  }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 36px 20px 64px; }
+  header {
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end;
+    gap: 16px; border-bottom: 1px solid var(--panel-border); padding-bottom: 24px; margin-bottom: 28px;
+  }
+  .kicker {
+    display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: 0.08em;
+    text-transform: uppercase; color: var(--amber); background: #262013;
+    border: 1px solid #6b5320; padding: 4px 10px; border-radius: 999px; margin-bottom: 10px;
+  }
+  h1 { margin: 0; font-size: clamp(26px, 4vw, 40px); line-height: 1.15; letter-spacing: -0.02em; }
+  .sub { margin: 8px 0 0; color: var(--muted); max-width: 680px; font-size: 16px; }
+  .cta-row { display: flex; gap: 10px; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 10px;
+    font-weight: 700; font-size: 14px; text-decoration: none; cursor: pointer; border: 1px solid transparent;
+  }
+  .btn-primary { background: var(--emerald); color: #09130d; }
+  .btn-ghost { background: var(--panel); color: var(--ink); border-color: var(--panel-border); }
+  .tabs { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px; }
+  .tab {
+    background: var(--panel); color: var(--muted); border: 1px solid var(--panel-border);
+    padding: 10px 16px; border-radius: 10px; font-weight: 600; font-size: 14px; cursor: pointer;
+  }
+  .tab.active { color: var(--ink); border-color: var(--cyan); background: #142233; }
+  .grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 20px; align-items: start; }
+  @media (max-width: 900px) { .grid { grid-template-columns: 1fr; } }
+  .card {
+    background: var(--panel); border: 1px solid var(--panel-border); border-radius: 14px; padding: 18px;
+  }
+  .card h2 { margin: 0 0 6px; font-size: 20px; }
+  .card p { margin: 0 0 14px; color: var(--muted); font-size: 14px; }
+  .rig-frame {
+    width: 100%; height: 590px; border: 1px solid var(--panel-border); border-radius: 10px; background: #0e1117;
+  }
+  .yt-box {
+    position: relative; width: 100%; padding-top: 56.25%; border-radius: 10px; overflow: hidden;
+    border: 1px solid var(--panel-border); background: #000; margin-bottom: 14px;
+  }
+  .yt-box iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .facts { list-style: none; padding: 0; margin: 0 0 16px; }
+  .facts li {
+    padding: 8px 0; border-bottom: 1px solid #1d2738; font-size: 14px; color: var(--ink);
+  }
+  .facts li strong { color: var(--amber); }
+  .links { display: flex; flex-wrap: wrap; gap: 8px; }
+  .links a {
+    font-size: 13px; color: var(--cyan); text-decoration: none; border: 1px solid #264259;
+    padding: 6px 10px; border-radius: 8px; background: #0f1b29;
+  }
+  footer {
+    margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--panel-border);
+    color: var(--muted); font-size: 13px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>HackerPapers — Interactive AI Paper Machines</h1>
+      <p class="sub">Drag the isometric hardware rigs below to inspect how FlashAttention, LLM inference engines, and normalization actually work—paired with our 4K visual deep-dive courses.</p>
+    </div>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://www.youtube.com/@hackerpapers?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a>
+      <a class="btn btn-ghost" href="https://www.youtube.com/playlist?list=PLfsIRpf6AUP8" target="_blank" rel="noopener">20-Min 4K Courses</a>
+    </div>
+  </header>
+
+  <div class="tabs" role="tablist">
+    <button class="tab active" onclick="showTab(0)">1. FlashAttention HBM ↔ SRAM Engine</button>
+    <button class="tab" onclick="showTab(1)">2. Six-Stage LLM Inference Console</button>
+    <button class="tab" onclick="showTab(2)">3. BatchNorm Calibration Rig</button>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h2 id="rig-title">FlashAttention HBM ↔ SRAM Tile Engine</h2>
+      <p id="rig-sub">Drag across the rig to step (K_j, V_j × Q_i) tiles into 19 TB/s SRAM and compare 40.3 GB vs. 4.4 GB HBM traffic.</p>
+      <iframe id="rig-frame" class="rig-frame" src="flashattention-anatomy.html" title="Interactive Anatomy Rig"></iframe>
+    </div>
+
+    <div class="card">
+      <h2 id="vid-title">4K Visual Course: FlashAttention 1 → 2 → 3 (19 min)</h2>
+      <p id="vid-sub">Exact paper numbers, online softmax math, warp partitioning, and Hopper H100 TMA / FP8.</p>
+      <div class="yt-box">
+        <iframe id="yt-frame" src="https://www.youtube.com/embed/ogI-exP3qrk" allowfullscreen title="HackerPapers 4K Visual Deep Dive"></iframe>
+      </div>
+      <ul class="facts" id="facts-list">
+        <li><strong>+13% FLOPs, 5.7× Faster:</strong> 75.2 vs 66.6 GFLOPs yet 7.3 vs 41.7 ms (A100 GPT-2 medium attention, Fig. 2).</li>
+        <li><strong>9× Less HBM Traffic:</strong> 40.3 GB → 4.4 GB by never writing N×N scores back to HBM.</li>
+        <li><strong>End-to-End Honesty:</strong> 6.9 days vs 21.0 days (HF) and 11.5 days (Megatron-LM, ≈1.7×).</li>
+      </ul>
+      <div class="links" id="paper-links">
+        <a href="https://youtu.be/oGdRhRQN1t0" target="_blank" rel="noopener">19-Min Complete Course</a>
+        <a href="https://www.youtube.com/playlist?list=PLezYssJMxUVo" target="_blank" rel="noopener">FA 1-2-3 Trilogy Playlist</a>
+        <a href="https://arxiv.org/abs/2205.14135" target="_blank" rel="noopener">arXiv:2205.14135</a>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <span>Built by HackerPapers · Independent technical explainer project (not affiliated with HN or YC).</span>
+    <span><a href="https://github.com/agilealpha1/HackerPapers" style="color:var(--cyan);text-decoration:none;">GitHub &amp; Open Data</a></span>
+  </footer>
+</div>
+
+<script>
+const ITEMS = [
+  {
+    rigTitle: "FlashAttention HBM ↔ SRAM Tile Engine",
+    rigSub: "Drag across the rig to step (Kj, Vj × Qi) tiles into 19 TB/s SRAM and compare 40.3 GB vs. 4.4 GB HBM traffic.",
+    rigSrc: "flashattention-anatomy.html",
+    vidTitle: "4K Visual Deep Dive: FlashAttention 1 → 2 → 3",
+    vidSub: "Exact paper numbers, online softmax math (1.2034 = 1.2034), warp partitioning, and Hopper H100 TMA / FP8.",
+    ytId: "ogI-exP3qrk",
+    facts: [
+      "<strong>+13% FLOPs, 5.7× Faster:</strong> 75.2 vs 66.6 GFLOPs yet 7.3 vs 41.7 ms (A100 GPT-2 medium attention, Fig. 2).",
+      "<strong>9× Less HBM Traffic:</strong> 40.3 GB → 4.4 GB by keeping N×N score tiles strictly in 19 TB/s SRAM.",
+      "<strong>End-to-End Honesty:</strong> 6.9 days vs 21.0 days (HF) and 11.5 days (Megatron-LM, ≈1.7×)."
+    ],
+    links: [
+      ["19-Min Complete Course", "https://youtu.be/oGdRhRQN1t0"],
+      ["FA 1-2-3 Trilogy Playlist", "https://www.youtube.com/playlist?list=PLezYssJMxUVo"],
+      ["arXiv:2205.14135", "https://arxiv.org/abs/2205.14135"]
+    ]
+  },
+  {
+    rigTitle: "Six-Stage LLM Inference Engine Console",
+    rigSub: "Drag or click across Orca, vLLM, SGLang, Sarathi-Serve, Speculative Decoding & AWQ—with exact baseline caveats.",
+    rigSrc: "inference-engine-anatomy.html",
+    vidTitle: "4K Visual Deep Dive: Inside an LLM Inference Engine",
+    vidSub: "Six landmark serving papers explained—and why you can never multiply their headline speedups.",
+    ytId: "34UKG1f_v6s",
+    facts: [
+      "<strong>Root Memory Wall:</strong> 1 decode token ≈ 128 prefill tokens in linear-layer time on A100 (Sarathi-Serve Fig. 4).",
+      "<strong>Paged KV Cache:</strong> vLLM raises real KV memory utilization from 20.4% to 96.3% (2–4× throughput).",
+      "<strong>Full 25-Min Course:</strong> Combines PagedAttention, Orca, SGLang, Sarathi, SpecDec, AWQ, GQA & DistServe."
+    ],
+    links: [
+      ["25-Min Full Course", "https://youtu.be/Rl-ETBcBS34"],
+      ["Inference Engine Series", "https://www.youtube.com/playlist?list=PLJ4nWa5GGZow"],
+      ["vLLM Paper", "https://arxiv.org/abs/2309.06180"]
+    ]
+  },
+  {
+    rigTitle: "Batch Normalization Calibration Rig",
+    rigSub: "Drag across the rig to sweep γ (scale) and β (shift) and test 10× batch invariance [20,40,60,80] → identical x̂.",
+    rigSrc: "batchnorm-anatomy.html",
+    vidTitle: "4K Visual Deep Dive: 10 Years of Normalization",
+    vidSub: "From BatchNorm (2015) and Pre-LN vs Post-LN (2020) to Deleting LayerNorm from LLaMA-70B with DyT (2025).",
+    ytId: "20VUBspHa2o",
+    facts: [
+      "<strong>14× Fewer Training Steps:</strong> 31M → 2.1M steps on ImageNet Inception (Ioffe & Szegedy, 2015).",
+      "<strong>The Real Mechanism:</strong> Loss-landscape Lipschitz smoothing (Santurkar et al., NeurIPS 2018), not covariate shift.",
+      "<strong>2025 Twist (DyT):</strong> Deleting LayerNorm and replacing it with tanh(αx) matches LLaMA-70B quality."
+    ],
+    links: [
+      ["19-Min Complete Course", "https://youtu.be/ShLVXNVLuls"],
+      ["Normalization Playlist", "https://www.youtube.com/playlist?list=PLGpgCU8sP708"],
+      ["DyT Paper (2025)", "https://arxiv.org/abs/2503.10622"]
+    ]
+  }
+];
+
+function showTab(i) {
+  const it = ITEMS[i];
+  document.querySelectorAll('.tab').forEach((b, idx) => b.classList.toggle('active', idx === i));
+  document.getElementById('rig-title').textContent = it.rigTitle;
+  document.getElementById('rig-sub').textContent = it.rigSub;
+  document.getElementById('rig-frame').src = it.rigSrc;
+  document.getElementById('vid-title').textContent = it.vidTitle;
+  document.getElementById('vid-sub').textContent = it.vidSub;
+  document.getElementById('yt-frame').src = "https://www.youtube.com/embed/" + it.ytId;
+  document.getElementById('facts-list').innerHTML = it.facts.map(f => "<li>" + f + "</li>").join("");
+  document.getElementById('paper-links').innerHTML = it.links.map(([t, u]) => `<a href="${u}" target="_blank" rel="noopener">${t}</a>`).join("");
+}
+</script>
+</body>
+</html>
