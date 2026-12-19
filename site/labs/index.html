@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HackerPapers — Interactive AI Paper Machines & 4K Visual Courses</title>
+<title>HackerPapers Labs — Interactive AI Paper Machines &amp; 4K Video Library</title>
 <style>
   :root {
     --bg: #0b0f17;
@@ -14,7 +14,6 @@
     --amber: #f4b942;
     --emerald: #67d98a;
     --cyan: #58c4dd;
-    --coral: #fc6255;
   }
   * { box-sizing: border-box; }
   body {
@@ -24,38 +23,33 @@
     font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
     line-height: 1.55;
   }
-  .wrap { max-width: 1120px; margin: 0 auto; padding: 36px 20px 64px; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 32px 20px 64px; }
   header {
     display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end;
-    gap: 16px; border-bottom: 1px solid var(--panel-border); padding-bottom: 24px; margin-bottom: 28px;
+    gap: 16px; border-bottom: 1px solid var(--panel-border); padding-bottom: 22px; margin-bottom: 24px;
   }
-  .kicker {
-    display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: 0.08em;
-    text-transform: uppercase; color: var(--amber); background: #262013;
-    border: 1px solid #6b5320; padding: 4px 10px; border-radius: 999px; margin-bottom: 10px;
-  }
-  h1 { margin: 0; font-size: clamp(26px, 4vw, 40px); line-height: 1.15; letter-spacing: -0.02em; }
-  .sub { margin: 8px 0 0; color: var(--muted); max-width: 680px; font-size: 16px; }
+  h1 { margin: 0; font-size: clamp(24px, 3.6vw, 38px); line-height: 1.15; letter-spacing: -0.02em; }
+  .sub { margin: 8px 0 0; color: var(--muted); max-width: 680px; font-size: 15px; }
   .cta-row { display: flex; gap: 10px; flex-wrap: wrap; }
   .btn {
-    display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 10px;
+    display: inline-flex; align-items: center; gap: 8px; padding: 9px 15px; border-radius: 10px;
     font-weight: 700; font-size: 14px; text-decoration: none; cursor: pointer; border: 1px solid transparent;
   }
   .btn-primary { background: var(--emerald); color: #09130d; }
   .btn-ghost { background: var(--panel); color: var(--ink); border-color: var(--panel-border); }
-  .tabs { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px; }
+  .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 18px; }
   .tab {
     background: var(--panel); color: var(--muted); border: 1px solid var(--panel-border);
-    padding: 10px 16px; border-radius: 10px; font-weight: 600; font-size: 14px; cursor: pointer;
+    padding: 8px 13px; border-radius: 9px; font-weight: 600; font-size: 13px; cursor: pointer;
   }
   .tab.active { color: var(--ink); border-color: var(--cyan); background: #142233; }
   .grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 20px; align-items: start; }
-  @media (max-width: 900px) { .grid { grid-template-columns: 1fr; } }
+  @media (max-width: 920px) { .grid { grid-template-columns: 1fr; } }
   .card {
     background: var(--panel); border: 1px solid var(--panel-border); border-radius: 14px; padding: 18px;
   }
-  .card h2 { margin: 0 0 6px; font-size: 20px; }
-  .card p { margin: 0 0 14px; color: var(--muted); font-size: 14px; }
+  .card h2 { margin: 0 0 6px; font-size: 19px; }
+  .card p { margin: 0 0 12px; color: var(--muted); font-size: 14px; }
   .rig-frame {
     width: 100%; height: 590px; border: 1px solid var(--panel-border); border-radius: 10px; background: #0e1117;
   }
@@ -64,16 +58,39 @@
     border: 1px solid var(--panel-border); background: #000; margin-bottom: 14px;
   }
   .yt-box iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-  .facts { list-style: none; padding: 0; margin: 0 0 16px; }
-  .facts li {
-    padding: 8px 0; border-bottom: 1px solid #1d2738; font-size: 14px; color: var(--ink);
-  }
+  .facts { list-style: none; padding: 0; margin: 0 0 14px; }
+  .facts li { padding: 7px 0; border-bottom: 1px solid #1d2738; font-size: 14px; }
   .facts li strong { color: var(--amber); }
   .links { display: flex; flex-wrap: wrap; gap: 8px; }
   .links a {
     font-size: 13px; color: var(--cyan); text-decoration: none; border: 1px solid #264259;
     padding: 6px 10px; border-radius: 8px; background: #0f1b29;
   }
+  .sec-head {
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+    gap: 12px; margin: 40px 0 16px; border-top: 1px solid var(--panel-border); padding-top: 26px;
+  }
+  .sec-head h2 { margin: 0; font-size: 22px; }
+  .search {
+    background: var(--panel); color: var(--ink); border: 1px solid var(--panel-border);
+    border-radius: 9px; padding: 8px 14px; font-size: 14px; width: min(340px, 100%);
+  }
+  .lib-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 14px;
+  }
+  .vid-card {
+    background: var(--panel); border: 1px solid var(--panel-border); border-radius: 12px;
+    padding: 14px; display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
+  }
+  .vid-card.highlight { border-color: var(--cyan); box-shadow: 0 0 0 1px var(--cyan); }
+  .vid-card h3 { margin: 0; font-size: 15px; line-height: 1.35; }
+  .vid-meta { font-size: 12px; color: var(--muted); font-family: ui-monospace, Consolas, monospace; }
+  .vid-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+  .vid-actions a, .vid-actions button {
+    font-size: 12px; color: var(--cyan); background: #0f1b29; border: 1px solid #264259;
+    padding: 5px 9px; border-radius: 7px; text-decoration: none; cursor: pointer;
+  }
+  .vid-actions .watch-btn { background: #143022; border-color: #2c6a48; color: var(--emerald); font-weight: 600; }
   footer {
     margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--panel-border);
     color: var(--muted); font-size: 13px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;
@@ -84,46 +101,40 @@
 <div class="wrap">
   <header>
     <div>
-      <h1>HackerPapers — Interactive AI Paper Machines</h1>
-      <p class="sub">Drag the isometric hardware rigs below to inspect how FlashAttention, LLM inference engines, and normalization actually work—paired with our 4K visual deep-dive courses.</p>
+      <h1>HackerPapers Labs &amp; 4K Video Library</h1>
+      <p class="sub">Interactive isometric paper machines paired with our 4K visual deep-dives and HackerPapers HN paper notes.</p>
     </div>
     <div class="cta-row">
+      <a class="btn btn-ghost" href="../">← All HN Papers</a>
       <a class="btn btn-primary" href="https://www.youtube.com/@hackerpapers?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a>
-      <a class="btn btn-ghost" href="https://www.youtube.com/playlist?list=PLfsIRpf6AUP8" target="_blank" rel="noopener">20-Min 4K Courses</a>
     </div>
   </header>
 
-  <div class="tabs" role="tablist">
-    <button class="tab active" onclick="showTab(0)">1. FlashAttention HBM ↔ SRAM Engine</button>
-    <button class="tab" onclick="showTab(1)">2. Six-Stage LLM Inference Console</button>
-    <button class="tab" onclick="showTab(2)">3. BatchNorm Calibration Rig</button>
-  </div>
+  <div class="tabs" id="rig-tabs" role="tablist"></div>
 
   <div class="grid">
     <div class="card">
-      <h2 id="rig-title">FlashAttention HBM ↔ SRAM Tile Engine</h2>
-      <p id="rig-sub">Drag across the rig to step (K_j, V_j × Q_i) tiles into 19 TB/s SRAM and compare 40.3 GB vs. 4.4 GB HBM traffic.</p>
-      <iframe id="rig-frame" class="rig-frame" src="flashattention-anatomy.html" title="Interactive Anatomy Rig"></iframe>
+      <h2 id="rig-title"></h2>
+      <p id="rig-sub"></p>
+      <iframe id="rig-frame" class="rig-frame" title="Interactive Anatomy Rig"></iframe>
     </div>
 
     <div class="card">
-      <h2 id="vid-title">4K Visual Course: FlashAttention 1 → 2 → 3 (19 min)</h2>
-      <p id="vid-sub">Exact paper numbers, online softmax math, warp partitioning, and Hopper H100 TMA / FP8.</p>
+      <h2 id="vid-title"></h2>
+      <p id="vid-sub"></p>
       <div class="yt-box">
-        <iframe id="yt-frame" src="https://www.youtube.com/embed/ogI-exP3qrk" allowfullscreen title="HackerPapers 4K Visual Deep Dive"></iframe>
+        <iframe id="yt-frame" allowfullscreen title="HackerPapers 4K Visual Deep Dive"></iframe>
       </div>
-      <ul class="facts" id="facts-list">
-        <li><strong>+13% FLOPs, 5.7× Faster:</strong> 75.2 vs 66.6 GFLOPs yet 7.3 vs 41.7 ms (A100 GPT-2 medium attention, Fig. 2).</li>
-        <li><strong>9× Less HBM Traffic:</strong> 40.3 GB → 4.4 GB by never writing N×N scores back to HBM.</li>
-        <li><strong>End-to-End Honesty:</strong> 6.9 days vs 21.0 days (HF) and 11.5 days (Megatron-LM, ≈1.7×).</li>
-      </ul>
-      <div class="links" id="paper-links">
-        <a href="https://youtu.be/oGdRhRQN1t0" target="_blank" rel="noopener">19-Min Complete Course</a>
-        <a href="https://www.youtube.com/playlist?list=PLezYssJMxUVo" target="_blank" rel="noopener">FA 1-2-3 Trilogy Playlist</a>
-        <a href="https://arxiv.org/abs/2205.14135" target="_blank" rel="noopener">arXiv:2205.14135</a>
-      </div>
+      <ul class="facts" id="facts-list"></ul>
+      <div class="links" id="paper-links"></div>
     </div>
   </div>
+
+  <div class="sec-head">
+    <h2>Connected 4K Paper Videos (<span id="lib-count">0</span>)</h2>
+    <input id="lib-search" class="search" type="search" placeholder="Filter by title or arXiv ID (e.g. FlashAttention, AWQ, 2309)...">
+  </div>
+  <div class="lib-grid" id="lib-grid"></div>
 
   <footer>
     <span>Built by HackerPapers · Independent technical explainer project (not affiliated with HN or YC).</span>
@@ -132,13 +143,15 @@
 </div>
 
 <script>
-const ITEMS = [
+const RIGS = [
   {
+    slug: "flashattention-deep",
+    label: "1. FlashAttention",
     rigTitle: "FlashAttention HBM ↔ SRAM Tile Engine",
     rigSub: "Drag across the rig to step (Kj, Vj × Qi) tiles into 19 TB/s SRAM and compare 40.3 GB vs. 4.4 GB HBM traffic.",
     rigSrc: "flashattention-anatomy.html",
-    vidTitle: "4K Visual Deep Dive: FlashAttention 1 → 2 → 3",
-    vidSub: "Exact paper numbers, online softmax math (1.2034 = 1.2034), warp partitioning, and Hopper H100 TMA / FP8.",
+    vidTitle: "4K Deep Dive: FlashAttention 1 → 2 → 3",
+    vidSub: "Exact paper numbers, online softmax math, warp partitioning, and Hopper H100 TMA / FP8.",
     ytId: "ogI-exP3qrk",
     facts: [
       "<strong>+13% FLOPs, 5.7× Faster:</strong> 75.2 vs 66.6 GFLOPs yet 7.3 vs 41.7 ms (A100 GPT-2 medium attention, Fig. 2).",
@@ -146,61 +159,219 @@ const ITEMS = [
       "<strong>End-to-End Honesty:</strong> 6.9 days vs 21.0 days (HF) and 11.5 days (Megatron-LM, ≈1.7×)."
     ],
     links: [
+      ["Paper Notes on HackerPapers", "../p/arxiv-2205-14135/"],
       ["19-Min Complete Course", "https://youtu.be/oGdRhRQN1t0"],
-      ["FA 1-2-3 Trilogy Playlist", "https://www.youtube.com/playlist?list=PLezYssJMxUVo"],
       ["arXiv:2205.14135", "https://arxiv.org/abs/2205.14135"]
     ]
   },
   {
+    slug: "pagedattention",
+    label: "2. PagedAttention (vLLM)",
+    rigTitle: "PagedAttention Virtual KV-Cache Block Table",
+    rigSub: "Inspect how logical KV blocks map into non-contiguous physical GPU pages—lifting real KV utilization from 20.4% to 96.3%.",
+    rigSrc: "pagedattention-anatomy.html",
+    vidTitle: "4K Deep Dive: PagedAttention & vLLM",
+    vidSub: "OS virtual memory applied to LLM KV caches, copy-on-write beam sharing, and batch size scaling.",
+    ytId: "Z49dFIYJMMM",
+    facts: [
+      "<strong>20.4% → 96.3% Real KV Use:</strong> Eliminates internal & external contiguous-buffer fragmentation (Fig. 2).",
+      "<strong>Kernel Trade-Off:</strong> PagedAttention kernel is 20–26% slower, but 4× larger batches yield 2–4× throughput.",
+      "<strong>Copy-on-Write:</strong> Shared prompt prefixes & beam search branches share physical pages with zero duplication."
+    ],
+    links: [
+      ["Paper Notes on HackerPapers", "../p/arxiv-2309-06180/"],
+      ["arXiv:2309.06180", "https://arxiv.org/abs/2309.06180"]
+    ]
+  },
+  {
+    slug: "inference-engine",
+    label: "3. LLM Inference Engine",
     rigTitle: "Six-Stage LLM Inference Engine Console",
-    rigSub: "Drag or click across Orca, vLLM, SGLang, Sarathi-Serve, Speculative Decoding & AWQ—with exact baseline caveats.",
+    rigSub: "Toggle across Orca, vLLM, SGLang, Sarathi-Serve, Speculative Decoding & AWQ—with exact baseline caveats.",
     rigSrc: "inference-engine-anatomy.html",
-    vidTitle: "4K Visual Deep Dive: Inside an LLM Inference Engine",
+    vidTitle: "4K Deep Dive: Inside an LLM Inference Engine",
     vidSub: "Six landmark serving papers explained—and why you can never multiply their headline speedups.",
-    ytId: "34UKG1f_v6s",
+    ytId: "rrXquuIsNyo",
     facts: [
       "<strong>Root Memory Wall:</strong> 1 decode token ≈ 128 prefill tokens in linear-layer time on A100 (Sarathi-Serve Fig. 4).",
-      "<strong>Paged KV Cache:</strong> vLLM raises real KV memory utilization from 20.4% to 96.3% (2–4× throughput).",
+      "<strong>Paged KV Cache:</strong> vLLM raises real KV memory utilization from 20.4% to 96.3%.",
       "<strong>Full 25-Min Course:</strong> Combines PagedAttention, Orca, SGLang, Sarathi, SpecDec, AWQ, GQA & DistServe."
     ],
     links: [
       ["25-Min Full Course", "https://youtu.be/Rl-ETBcBS34"],
-      ["Inference Engine Series", "https://www.youtube.com/playlist?list=PLJ4nWa5GGZow"],
-      ["vLLM Paper", "https://arxiv.org/abs/2309.06180"]
+      ["vLLM Paper Notes", "../p/arxiv-2309-06180/"]
     ]
   },
   {
+    slug: "batchnorm",
+    label: "4. BatchNorm",
     rigTitle: "Batch Normalization Calibration Rig",
-    rigSub: "Drag across the rig to sweep γ (scale) and β (shift) and test 10× batch invariance [20,40,60,80] → identical x̂.",
+    rigSub: "Sweep γ (scale) and β (shift) and test 10× batch scaling invariance [20,40,60,80] → identical x̂.",
     rigSrc: "batchnorm-anatomy.html",
-    vidTitle: "4K Visual Deep Dive: 10 Years of Normalization",
-    vidSub: "From BatchNorm (2015) and Pre-LN vs Post-LN (2020) to Deleting LayerNorm from LLaMA-70B with DyT (2025).",
+    vidTitle: "4K Deep Dive: BatchNorm (31M → 2.1M Steps)",
+    vidSub: "From BatchNorm (2015) and Santurkar's 2018 Lipschitz smoothing to DyT (2025).",
     ytId: "20VUBspHa2o",
     facts: [
       "<strong>14× Fewer Training Steps:</strong> 31M → 2.1M steps on ImageNet Inception (Ioffe & Szegedy, 2015).",
-      "<strong>The Real Mechanism:</strong> Loss-landscape Lipschitz smoothing (Santurkar et al., NeurIPS 2018), not covariate shift.",
-      "<strong>2025 Twist (DyT):</strong> Deleting LayerNorm and replacing it with tanh(αx) matches LLaMA-70B quality."
+      "<strong>The Real Mechanism:</strong> Loss-landscape Lipschitz smoothing (Santurkar et al., NeurIPS 2018).",
+      "<strong>2025 Twist (DyT):</strong> Replacing LayerNorm with tanh(αx) matches LLaMA-70B quality."
     ],
     links: [
+      ["Paper Notes on HackerPapers", "../p/arxiv-1502-03167/"],
       ["19-Min Complete Course", "https://youtu.be/ShLVXNVLuls"],
-      ["Normalization Playlist", "https://www.youtube.com/playlist?list=PLGpgCU8sP708"],
-      ["DyT Paper (2025)", "https://arxiv.org/abs/2503.10622"]
+      ["arXiv:1502.03167", "https://arxiv.org/abs/1502.03167"]
+    ]
+  },
+  {
+    slug: "prenorm-transformer",
+    label: "5. Pre-LN vs Post-LN",
+    rigTitle: "Pre-LN vs Post-LN Gradient Flow Rig",
+    rigSub: "Compare Post-LN gradient explosion near the output vs Pre-LN 1/√L stability without warm-up.",
+    rigSrc: "prenorm-anatomy.html",
+    vidTitle: "4K Deep Dive: Why Transformers Needed Warm-Up",
+    vidSub: "Moving one LayerNorm inside the residual branch changes training stability completely.",
+    ytId: "JXB67IbzaWs",
+    facts: [
+      "<strong>BLEU Collapse Without Warm-Up:</strong> Post-LN drops from 34 to 8.45 without LR warm-up.",
+      "<strong>Exact Theorem:</strong> Pre-LN gradients stay bounded independent of depth L.",
+      "<strong>Modern Standard:</strong> Adopted by GPT-2, GPT-3, LLaMA, and DeepSeek."
+    ],
+    links: [
+      ["arXiv:2002.04745", "https://arxiv.org/abs/2002.04745"]
+    ]
+  },
+  {
+    slug: "sglang",
+    label: "6. SGLang / RadixAttention",
+    rigTitle: "RadixAttention Prefix Tree & LRU Eviction Rig",
+    rigSub: "Explore how SGLang shares KV-cache prefixes across multi-turn chats and few-shot branches in a radix tree.",
+    rigSrc: "sglang-anatomy.html",
+    vidTitle: "4K Deep Dive: SGLang & RadixAttention",
+    vidSub: "74.1% of Chatbot Arena prompt tokens were already computed—RadixAttention reuses them automatically.",
+    ytId: "wmudde4kYqU",
+    facts: [
+      "<strong>74.1% Production Cache Hit:</strong> Real Vicuna-33B traffic on Chatbot Arena (1.7× faster TTFT).",
+      "<strong>Up to 6.4× Throughput:</strong> Best-case benchmark across 11 structured-generation & multi-turn workloads.",
+      "<strong>Zero-Overhead Fallback:</strong> Only 0.2s / 74.3s overhead when no prefixes overlap."
+    ],
+    links: [
+      ["arXiv:2312.07104", "https://arxiv.org/abs/2312.07104"]
+    ]
+  },
+  {
+    slug: "intact",
+    label: "7. INTACT World Model",
+    rigTitle: "INTACT Direct Intent-to-Action Rig",
+    rigSub: "Compare 9,000 CEM trajectory rollouts (1.48 s) against direct latent action decoding (4.8 ms, 300× faster).",
+    rigSrc: "intact-anatomy.html",
+    vidTitle: "4K Deep Dive: INTACT (9,000 Guesses to 0)",
+    vidSub: "Skip planning-time search in world models with shared local + goal intent decoding.",
+    ytId: "ED7ijrSU7EI",
+    facts: [
+      "<strong>300× Faster Planning:</strong> 1.48 s (9,000 CEM candidates) → 4.8 ms direct decoding on PushT.",
+      "<strong>Higher Same-Checkpoint Success:</strong> 95.61% direct vs 94.61% search.",
+      "<strong>Real-Robot Test:</strong> 24/40 (60%) on physical ClickBell manipulation."
+    ],
+    links: [
+      ["arXiv:2607.26056", "https://arxiv.org/abs/2607.26056"]
     ]
   }
 ];
 
-function showTab(i) {
-  const it = ITEMS[i];
-  document.querySelectorAll('.tab').forEach((b, idx) => b.classList.toggle('active', idx === i));
-  document.getElementById('rig-title').textContent = it.rigTitle;
-  document.getElementById('rig-sub').textContent = it.rigSub;
-  document.getElementById('rig-frame').src = it.rigSrc;
-  document.getElementById('vid-title').textContent = it.vidTitle;
-  document.getElementById('vid-sub').textContent = it.vidSub;
-  document.getElementById('yt-frame').src = "https://www.youtube.com/embed/" + it.ytId;
-  document.getElementById('facts-list').innerHTML = it.facts.map(f => "<li>" + f + "</li>").join("");
-  document.getElementById('paper-links').innerHTML = it.links.map(([t, u]) => `<a href="${u}" target="_blank" rel="noopener">${t}</a>`).join("");
+let CATALOG = [];
+
+function renderTabs(activeIdx) {
+  const host = document.getElementById("rig-tabs");
+  host.innerHTML = RIGS.map((r, i) =>
+    `<button class="tab${i === activeIdx ? ' active' : ''}" onclick="showRig(${i}, true)">${r.label}</button>`
+  ).join("");
 }
+
+function showRig(i, updateHash = false) {
+  const it = RIGS[i] || RIGS[0];
+  renderTabs(i);
+  document.getElementById("rig-title").textContent = it.rigTitle;
+  document.getElementById("rig-sub").textContent = it.rigSub;
+  document.getElementById("rig-frame").src = it.rigSrc;
+  document.getElementById("vid-title").textContent = it.vidTitle;
+  document.getElementById("vid-sub").textContent = it.vidSub;
+  document.getElementById("yt-frame").src = "https://www.youtube.com/embed/" + it.ytId;
+  document.getElementById("facts-list").innerHTML = it.facts.map(f => "<li>" + f + "</li>").join("");
+  document.getElementById("paper-links").innerHTML = it.links.map(([t, u]) =>
+    `<a href="${u}" ${u.startsWith("http") ? 'target="_blank" rel="noopener"' : ''}>${t}</a>`
+  ).join("");
+  if (updateHash) history.replaceState(null, "", "#" + it.slug);
+}
+
+function playCatalogVideo(ytId, title, arxivId, paperUrl, slug) {
+  document.getElementById("vid-title").textContent = title;
+  document.getElementById("vid-sub").textContent = "arXiv:" + arxivId + " · HackerPapers 4K Visual Explainer";
+  document.getElementById("yt-frame").src = "https://www.youtube.com/embed/" + ytId + "?autoplay=1";
+  document.getElementById("facts-list").innerHTML = `<li><strong>Direct Link:</strong> <a href="https://www.youtube.com/watch?v=${ytId}" target="_blank" rel="noopener" style="color:var(--cyan)">youtube.com/watch?v=${ytId}</a></li>`;
+  const links = [];
+  if (paperUrl && paperUrl.startsWith("../p/")) links.push(["Paper Notes on HackerPapers", paperUrl]);
+  links.push(["arXiv:" + arxivId, "https://arxiv.org/abs/" + arxivId]);
+  document.getElementById("paper-links").innerHTML = links.map(([t, u]) =>
+    `<a href="${u}" ${u.startsWith("http") ? 'target="_blank" rel="noopener"' : ''}>${t}</a>`
+  ).join("");
+  if (slug) history.replaceState(null, "", "#" + slug);
+  document.getElementById("yt-frame").scrollIntoView({ behavior: "smooth", block: "center" });
+}
+
+function renderCatalog(q = "", activeSlug = "") {
+  const needle = q.trim().toLowerCase();
+  const rows = CATALOG.filter(c =>
+    !needle ||
+    c.title.toLowerCase().includes(needle) ||
+    c.arxiv_id.toLowerCase().includes(needle) ||
+    c.slug.toLowerCase().includes(needle)
+  );
+  document.getElementById("lib-count").textContent = rows.length;
+  const grid = document.getElementById("lib-grid");
+  grid.innerHTML = rows.map(c => {
+    const safeTitle = c.title.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    return `<div class="vid-card${c.slug === activeSlug ? ' highlight' : ''}" id="card-${c.slug}">
+      <div>
+        <div class="vid-meta">arXiv:${c.arxiv_id}${c.rig_file ? ' · Interactive Rig' : ''}</div>
+        <h3>${safeTitle}</h3>
+      </div>
+      <div class="vid-actions">
+        <button class="watch-btn" onclick='playCatalogVideo(${JSON.stringify(c.yt_id)}, ${JSON.stringify(c.title)}, ${JSON.stringify(c.arxiv_id)}, ${JSON.stringify(c.paper_url)}, ${JSON.stringify(c.slug)})'>▶ Watch Here</button>
+        <a href="https://www.youtube.com/watch?v=${c.yt_id}" target="_blank" rel="noopener">YouTube</a>
+        ${c.in_site ? `<a href="${c.paper_url}">HN Notes</a>` : `<a href="https://arxiv.org/abs/${c.arxiv_id}" target="_blank" rel="noopener">arXiv</a>`}
+      </div>
+    </div>`;
+  }).join("");
+}
+
+function applyHash() {
+  const slug = (location.hash || "").replace(/^#/, "").trim();
+  const rigIdx = RIGS.findIndex(r => r.slug === slug);
+  if (rigIdx >= 0) {
+    showRig(rigIdx, false);
+    return;
+  }
+  showRig(0, false);
+  if (slug && CATALOG.length) {
+    const item = CATALOG.find(c => c.slug === slug || c.arxiv_id === slug || ("arxiv-" + c.arxiv_id.replace(".", "-")) === slug);
+    if (item) {
+      playCatalogVideo(item.yt_id, item.title, item.arxiv_id, item.paper_url, item.slug);
+      renderCatalog("", item.slug);
+    }
+  }
+}
+
+document.getElementById("lib-search").addEventListener("input", e => renderCatalog(e.target.value));
+window.addEventListener("hashchange", applyHash);
+
+fetch("catalog.json")
+  .then(r => r.ok ? r.json() : [])
+  .then(data => {
+    CATALOG = data;
+    renderCatalog("", (location.hash || "").replace(/^#/, ""));
+    applyHash();
+  })
+  .catch(() => showRig(0, false));
 </script>
 </body>
 </html>

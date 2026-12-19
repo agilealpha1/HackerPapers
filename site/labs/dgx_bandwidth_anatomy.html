@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Anatomy · NVIDIA DGX Spark 273 GB/s Bandwidth &amp; 128 GB Unified Memory Gauge</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    min-height: 100vh; background: #0c0f0d; color: #eceae4;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
+    display: flex; align-items: center; justify-content: center; padding: 32px;
+  }
+  .card {
+    width: 100%; max-width: 1040px; background: #121613;
+    border: 1px solid rgba(255,255,255,0.12); border-radius: 16px;
+    padding: 28px 32px; box-shadow: 0 30px 80px rgba(0,0,0,0.6);
+  }
+  .bar {
+    display: flex; justify-content: space-between; align-items: center;
+    font-family: ui-monospace, "SF Mono", Consolas, monospace;
+    font-size: 13px; letter-spacing: 0.1em; color: rgba(236,234,228,0.58);
+    text-transform: uppercase; margin-bottom: 18px;
+  }
+  .bar strong { color: #eceae4; }
+  .stage {
+    position: relative; background: radial-gradient(circle at 50% 45%, #182019 0%, #0d110e 100%);
+    border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; overflow: hidden;
+  }
+  svg { width: 100%; height: auto; display: block; }
+  .controls {
+    margin-top: 20px; display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 18px; align-items: center;
+  }
+  .ctrl {
+    background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.10);
+    border-radius: 10px; padding: 14px 18px;
+  }
+  .ctrl label {
+    display: flex; justify-content: space-between; font-size: 13px;
+    letter-spacing: 0.08em; text-transform: uppercase; color: rgba(236,234,228,0.68); margin-bottom: 8px;
+  }
+  .ctrl label b { color: #9be81a; }
+  input[type=range] { width: 100%; accent-color: #9be81a; cursor: pointer; }
+  .btns { display: flex; gap: 8px; }
+  button {
+    flex: 1; padding: 9px 10px; border-radius: 7px; border: 1px solid rgba(255,255,255,0.16);
+    background: #1a201b; color: #eceae4; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  button.active { background: #9be81a; color: #0c0f0d; border-color: #9be81a; }
+  .readout {
+    text-align: right; font-family: ui-monospace, "SF Mono", Consolas, monospace;
+  }
+  .readout .big { font-size: 28px; font-weight: 800; color: #f3c85c; }
+  .readout .sub { font-size: 13px; color: rgba(236,234,228,0.70); margin-top: 3px; }
+  .caption {
+    margin-top: 16px; font-size: 13px; color: rgba(236,234,228,0.56); line-height: 1.5;
+    display: flex; justify-content: space-between; gap: 20px;
+  }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="bar">
+    <span><strong>Fig 2</strong> · Isometric Mechanical Explainer</span>
+    <span>NVIDIA DGX Spark · 128 GB Unified · 273 GB/s Valve</span>
+  </div>
+
+  <div class="stage">
+    <!-- Hand-crafted isometric precision instrument: 128 GB Unified Tank + 273 GB/s Throttle Valve + Live Dial Indicator + 32 GB RTX Overflow Gate -->
+    <svg id="rig" viewBox="0 0 960 480">
+      <defs>
+        <linearGradient id="goldFill" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#f3c85c"/>
+          <stop offset="100%" stop-color="#9e7418"/>
+        </linearGradient>
+        <linearGradient id="grnFill" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#9be81a"/>
+          <stop offset="100%" stop-color="#487c00"/>
+        </linearGradient>
+      </defs>
+
+      <!-- Base Instrument Plinth (Isometric Slab) -->
+      <polygon points="480,455 110,270 480,85 850,270" fill="#181e1a" stroke="#364239" stroke-width="1.5"/>
+      <polygon points="110,270 480,455 480,472 110,287" fill="#101411" stroke="#2a332c" stroke-width="1"/>
+      <polygon points="480,455 850,270 850,287 480,472" fill="#0b0e0c" stroke="#222a24" stroke-width="1"/>
+
+      <!-- LEFT COLUMN: 128 GB Unified Memory Glass Cylinder (with live fluid fill level!) -->
+      <g transform="translate(260, 145)">
+        <ellipse cx="0" cy="180" rx="68" ry="34" fill="#1c231e" stroke="#48574c" stroke-width="1.5"/>
+        <!-- Dynamic fluid level group -->
+        <g id="tankFluid">
+          <rect id="fluidBody" x="-60" y="90" width="120" height="90" fill="url(#goldFill)" opacity="0.82"/>
+          <ellipse id="fluidTop" cx="0" cy="90" rx="60" ry="30" fill="#fae094" stroke="#f3c85c" stroke-width="1.2"/>
+          <ellipse cx="0" cy="180" rx="60" ry="30" fill="#8f6814" opacity="0.9"/>
+        </g>
+        <!-- Outer glass jacket & calibration ticks -->
+        <path d="M-64,20 L-64,180 A64,32 0 0,0 64,180 L64,20" fill="none" stroke="rgba(255,255,255,0.32)" stroke-width="2"/>
+        <ellipse cx="0" cy="20" rx="64" ry="32" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.38)" stroke-width="1.5"/>
+        <!-- 32 GB RTX 5090 threshold ring -->
+        <ellipse cx="0" cy="140" rx="65" ry="32" fill="none" stroke="#ff5c5c" stroke-width="2" stroke-dasharray="6 4"/>
+        <text x="-82" y="144" fill="#ff8080" font-size="12" font-weight="700" text-anchor="end">32 GB</text>
+        <text x="-82" y="24"  fill="#9be81a" font-size="12" font-weight="700" text-anchor="end">128 GB</text>
+        <text x="0"   y="232" fill="#eceae4" font-size="14" font-weight="700" text-anchor="middle">UNIFIED POOL</text>
+        <text id="memLabel" x="0" y="250" fill="#f3c85c" font-size="13" font-weight="700" text-anchor="middle">35.0 GB ACTIVE</text>
+      </g>
+
+      <!-- CENTER: 273 GB/s Isometric Bandwidth Pipe + Throttle Valve -->
+      <g>
+        <path d="M324,295 L495,295" stroke="#2d362f" stroke-width="26" stroke-linecap="round"/>
+        <path id="flowPipe" d="M324,295 L495,295" stroke="#f3c85c" stroke-width="10" stroke-linecap="round" stroke-dasharray="14 10"/>
+        <!-- Valve housing -->
+        <rect x="382" y="266" width="56" height="58" rx="8" fill="#212923" stroke="#7a8c7e" stroke-width="1.5"/>
+        <circle cx="410" cy="295" r="16" fill="#121714" stroke="#f3c85c" stroke-width="2"/>
+        <text x="410" y="346" fill="#f3c85c" font-size="12" font-weight="800" text-anchor="middle">273 GB/s BUS</text>
+      </g>
+
+      <!-- RIGHT: Precision Mechanical Dial Indicator (Reads Live Bandwidth-Bound tok/s!) -->
+      <g transform="translate(650, 210)">
+        <!-- Brass/steel machined bezel -->
+        <circle cx="0" cy="0" r="112" fill="#181f1a" stroke="#5b6b5e" stroke-width="3"/>
+        <circle cx="0" cy="0" r="98"  fill="#0d110e" stroke="#2c372e" stroke-width="1.5"/>
+        <!-- Dial scale ticks (0 -> 80 tok/s) -->
+        <g id="dialTicks"></g>
+        <!-- Moving needle -->
+        <g id="needle" transform="rotate(-120)">
+          <line x1="0" y1="16" x2="0" y2="-82" stroke="#9be81a" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="0" cy="0" r="9" fill="#f3c85c" stroke="#0c0f0d" stroke-width="2"/>
+        </g>
+        <text id="dialVal" x="0" y="54" fill="#ffffff" font-size="26" font-weight="800" text-anchor="middle">7.8 tok/s</text>
+        <text x="0" y="74" fill="rgba(236,234,228,0.60)" font-size="11" letter-spacing="1.5" text-anchor="middle">BANDWIDTH ESTIMATE</text>
+        <text id="rtxStatus" x="0" y="144" fill="#ff8080" font-size="13" font-weight="700" text-anchor="middle">RTX 5090 (32 GB): OOM OVERFLOW</text>
+      </g>
+    </svg>
+  </div>
+
+  <div class="controls">
+    <div class="ctrl">
+      <label>Model Parameters <b id="paramOut">70B</b></label>
+      <input id="paramSlider" type="range" min="7" max="200" step="1" value="70">
+    </div>
+    <div class="ctrl">
+      <label>Quantization</label>
+      <div class="btns">
+        <button data-q="0.5" class="active">FP4 (0.5 B)</button>
+        <button data-q="1.0">FP8 (1.0 B)</button>
+        <button data-q="2.0">FP16 (2.0 B)</button>
+      </div>
+    </div>
+    <div class="ctrl readout">
+      <div class="big" id="tokOut">7.8 tok/s</div>
+      <div class="sub" id="fitOut">Fits 128 GB · 35.0 GB weights</div>
+    </div>
+  </div>
+
+  <div class="caption">
+    <span>Physics model: Decode tok/s ≈ 273 GB/s ÷ active model weights (excluding KV-cache &amp; overhead).</span>
+    <span>Interactive Anatomy Companion · HackerPapers</span>
+  </div>
+</div>
+
+<script>
+const ticksG = document.getElementById("dialTicks");
+for (let i = 0; i <= 16; i++) {
+  const ang = (-120 + i * 15) * Math.PI / 180;
+  const r1 = i % 2 === 0 ? 78 : 84, r2 = 92;
+  const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+  line.setAttribute("x1", (Math.sin(ang) * r1).toFixed(1));
+  line.setAttribute("y1", (-Math.cos(ang) * r1).toFixed(1));
+  line.setAttribute("x2", (Math.sin(ang) * r2).toFixed(1));
+  line.setAttribute("y2", (-Math.cos(ang) * r2).toFixed(1));
+  line.setAttribute("stroke", i % 2 === 0 ? "#8da391" : "#3a473d");
+  line.setAttribute("stroke-width", i % 2 === 0 ? "2" : "1.2");
+  ticksG.appendChild(line);
+}
+
+let bytesPerParam = 0.5;
+const slider = document.getElementById("paramSlider");
+const buttons = document.querySelectorAll("button[data-q]");
+
+function update() {
+  const B = Number(slider.value);
+  const activeGB = B * bytesPerParam;
+  const fitsSpark = activeGB <= 120; // leave ~8 GB OS/KV headroom
+  const fits5090  = activeGB <= 30;
+  const tokPerSec = 273 / Math.max(1, activeGB);
+
+  document.getElementById("paramOut").textContent = B + "B";
+  document.getElementById("memLabel").textContent = activeGB.toFixed(1) + " GB ACTIVE";
+  document.getElementById("dialVal").textContent  = fitsSpark ? tokPerSec.toFixed(1) + " tok/s" : "OOM";
+  document.getElementById("tokOut").textContent   = fitsSpark ? tokPerSec.toFixed(1) + " tok/s" : "Exceeds 128 GB";
+  document.getElementById("fitOut").textContent   = fitsSpark
+    ? `Fits 128 GB · ${activeGB.toFixed(1)} GB weights`
+    : `Needs dual Spark (256 GB aggregate)`;
+
+  const rtxEl = document.getElementById("rtxStatus");
+  if (fits5090) {
+    rtxEl.textContent = `RTX 5090 (32 GB): FITS · ~${(1792 / activeGB).toFixed(0)} tok/s`;
+    rtxEl.setAttribute("fill", "#9be81a");
+  } else {
+    rtxEl.textContent = "RTX 5090 (32 GB): OOM OVERFLOW";
+    rtxEl.setAttribute("fill", "#ff8080");
+  }
+
+  // Update 128 GB tank fluid height (y=180 empty -> y=20 full)
+  const frac = Math.min(1.0, activeGB / 128);
+  const topY = 180 - frac * 160;
+  document.getElementById("fluidBody").setAttribute("y", topY.toFixed(1));
+  document.getElementById("fluidBody").setAttribute("height", (180 - topY).toFixed(1));
+  document.getElementById("fluidTop").setAttribute("cy", topY.toFixed(1));
+
+  // Rotate dial needle (-120° = 0 tok/s -> +120° = 80+ tok/s)
+  const deg = fitsSpark ? -120 + Math.min(1, tokPerSec / 80) * 240 : -125;
+  document.getElementById("needle").setAttribute("transform", `rotate(${deg.toFixed(1)})`);
+}
+
+slider.addEventListener("input", update);
+buttons.forEach(btn => btn.addEventListener("click", () => {
+  buttons.forEach(b => b.classList.remove("active"));
+  btn.classList.add("active");
+  bytesPerParam = Number(btn.dataset.q);
+  update();
+}));
+update();
+</script>
+</body>
+</html>

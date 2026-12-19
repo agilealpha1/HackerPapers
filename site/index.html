@@ -201,6 +201,8 @@ ol.steps .done { color: var(--good); font-size: 12px; }
 .mini a:hover { text-decoration: underline; }
 .mini small { display: block; color: var(--ink-3); font-size: 12px; margin-top: 2px; }
 .abs { color: var(--ink-2); max-width: 72ch; margin: 0; }
+.yt-embed { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden; border: 1px solid var(--rule); background: #000; }
+.yt-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 details summary { cursor: pointer; color: var(--accent); }
 .disc { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; font-size: var(--s0); }
 
@@ -621,6 +623,7 @@ async function paperPage(slug) {
     </div>
     <div class="pgrid">
       <div>
+        ${ytUrl(d) ? `<section class="sec"><h2>Video explainer <span class="muted" style="text-transform:none;letter-spacing:0">· <a href="${esc(ytUrl(d))}" target="_blank" rel="noopener">Watch on YouTube</a> · <a href="labs/">Interactive Labs</a></span></h2><div class="yt-embed"><iframe src="https://www.youtube.com/embed/${esc(d.yt)}" title="${esc(d.title)} video explainer" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div></section>` : ''}
         ${d.tldr ? `<section class="sec"><h2>TL;DR <span class="muted" style="text-transform:none;letter-spacing:0">(first lines of the abstract)</span></h2><p class="lede">${esc(d.tldr)}</p></section>` : ''}
         ${d.xp ? `<section class="sec"><h2>${d.pick ? 'Editor’s pick' : 'On HN'}</h2><p class="why">${d.pick ? 'HN hasn’t linked this paper yet.' : `HN linked it ${d.n_hn} time${d.n_hn === 1 ? '' : 's'}, below the two-recommender bar for the main feeds.`} It’s here because it’s part of ${(d.paths || []).map(x => `the <a href="#path-${esc(x.id)}">${esc(x.name)}</a> reading path`).join(' and ') || 'a curated reading path'}.</p></section>` : `<section class="sec"><h2>Why HN recommends it</h2>
           <p class="why">${d.pos} HN people recommended it${d.strong ? `, ${d.strong} of them strongly` : ''}, across ${d.months} month${d.months === 1 ? '' : 's'} (${esc(d.first)} to ${esc(d.last)})${topicNames.length ? `. Usually comes up in threads on ${esc(topicNames.slice(0, 2).join(' and ').toLowerCase())}` : ''}.</p>
