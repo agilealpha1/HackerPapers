@@ -2,43 +2,43 @@
 
 ```json
 {
-  "hits_stories": 27191,
-  "hits_comments": 35350,
-  "hits_thread_comments": 2182,
-  "mentions": 52128,
+  "hits_stories": 27276,
+  "hits_comments": 35427,
+  "hits_thread_comments": 2445,
+  "mentions": 52263,
   "mentions_by_kind": {
-    "submission": 24778,
-    "story_text": 475,
-    "comment": 26875
+    "submission": 24857,
+    "story_text": 476,
+    "comment": 26930
   },
-  "substantive_comment_mentions": 21747,
-  "unique_papers": 30064,
+  "substantive_comment_mentions": 21787,
+  "unique_papers": 30146,
   "unique_papers_by_source": {
-    "arxiv": 29004,
+    "arxiv": 29080,
     "openreview": 389,
-    "acl": 318,
+    "acl": 324,
     "neurips": 225,
     "pmlr": 128
   },
-  "papers_ge2_users": 6835,
+  "papers_ge2_users": 6852,
   "papers_ge2_users_by_source": {
-    "arxiv": 6701,
-    "openreview": 58,
+    "arxiv": 6717,
+    "openreview": 59,
     "neurips": 35,
     "acl": 28,
     "pmlr": 13
   },
-  "papers_ge2_substantive_users": 2662,
+  "papers_ge2_substantive_users": 2665,
   "papers_ge2_substantive_users_by_source": {
-    "arxiv": 2586,
+    "arxiv": 2589,
     "openreview": 29,
     "neurips": 25,
     "acl": 15,
     "pmlr": 7
   },
-  "papers_hackertube_bar_3users_3months": 985,
-  "papers_ge2_users_incl_threads": 6889,
-  "papers_ge2_substantive_incl_threads": 2709
+  "papers_hackertube_bar_3users_3months": 989,
+  "papers_ge2_users_incl_threads": 6919,
+  "papers_ge2_substantive_incl_threads": 2722
 }
 ```
 
@@ -65,14 +65,14 @@
 | arxiv:1410.5401 | 34 | 22 | 27 | 75 | Neural Turing Machines [pdf] |
 | arxiv:quant-ph/9908043 | 32 | 14 | 31 | 40 | Physical Limits to Computation (2000) [pdf] |
 | arxiv:2309.10668 | 32 | 25 | 20 | 5 | Language Modeling Is Compression |
+| arxiv:2507.09089 | 32 | 21 | 10 | 4 | Measuring the Impact of Early-2025 AI on Experienced Developer Productivity |
 | arxiv:2302.13971 | 32 | 27 | 10 | 2 | LLaMA: Open and Efficient Foundation Language Models (2023) |
-| arxiv:2507.09089 | 31 | 21 | 9 | 4 | Measuring the Impact of Early-2025 AI on Experienced Developer Productivity |
 | arxiv:2306.11644 | 30 | 23 | 13 | 256 | Textbooks are all you need |
 | arxiv:1810.04805 | 30 | 24 | 22 | 78 | BERT: Pre-Training of Deep Bidirectional Transformers for Language Understanding |
 | arxiv:2304.03442 | 29 | 17 | 15 | 391 | Generative Agents: Interactive Simulacra of Human Behavior |
+| arxiv:2305.07759 | 29 | 24 | 18 | 218 | TinyStories: How Small Can Language Models Be and Still Speak Coherent English? (2023) |
 | arxiv:1508.06576 | 29 | 19 | 21 | 56 | A Neural Algorithm of Artistic Style [pdf] |
 | arxiv:1803.05316 | 28 | 17 | 23 | 294 | Seven Sketches in Compositionality: An Invitation to Applied Category Theory |
-| arxiv:2305.07759 | 28 | 23 | 17 | 218 | TinyStories: How Small Can Language Models Be and Still Speak Coherent English? (2023) |
 | arxiv:2412.19437 | 28 | 23 | 12 | 132 | DeepSeek-V3 Technical Report |
 | arxiv:2506.08872 | 27 | 19 | 10 | 391 | Accumulation of cognitive debt when using an AI assistant for essay writing task |
 | arxiv:2106.09685 | 27 | 21 | 13 | 42 | LORA: Low-Rank Adaptation of Large Language Models |

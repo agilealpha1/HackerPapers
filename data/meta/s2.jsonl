@@ -3991,3 +3991,49 @@
 {"paper_id": "openreview:TXqemS7XEH", "s2_id": null}
 {"paper_id": "neurips:n5347", "s2_id": null}
 {"paper_id": "pmlr:v80/balestriero18b", "s2_id": "2f0004a9abd4cbb0c1b406415a735ab8f4e7ab1c", "title": "A Spline Theory of Deep Learning", "year": 2018, "venue": "International Conference on Machine Learning", "citations": 128, "influential": 4, "arxiv_id": null, "doi": null, "url": "https://www.semanticscholar.org/paper/2f0004a9abd4cbb0c1b406415a735ab8f4e7ab1c"}
+{"paper_id": "arxiv:2603.01092", "s2_id": "65173ace48dec50cde10a5d532f8ed241751d7b5", "title": "The Alien Space of Science: Sampling Coherent but Cognitively Unavailable Research Directions", "year": 2026, "venue": "", "citations": 10, "influential": 0, "arxiv_id": "2603.01092", "doi": null, "url": "https://www.semanticscholar.org/paper/65173ace48dec50cde10a5d532f8ed241751d7b5"}
+{"paper_id": "arxiv:2605.12460", "s2_id": "dd1c01f8c550921e78389c1f2c4e227db4c95562", "title": "Multi-Stream LLMs: Unblocking Language Models with Parallel Streams of Thoughts, Inputs and Outputs", "year": 2026, "venue": "arXiv.org", "citations": 6, "influential": 0, "arxiv_id": "2605.12460", "doi": "10.48550/arXiv.2605.12460", "url": "https://www.semanticscholar.org/paper/dd1c01f8c550921e78389c1f2c4e227db4c95562"}
+{"paper_id": "arxiv:2607.25333", "s2_id": "374006c6bf6792bfd988b7dafe7e9a97ae77c73e", "title": "Specular: Push-Button Model Checking of Real-World Systems", "year": 2026, "venue": "", "citations": 10, "influential": 0, "arxiv_id": "2607.25333", "doi": null, "url": "https://www.semanticscholar.org/paper/374006c6bf6792bfd988b7dafe7e9a97ae77c73e"}
+{"paper_id": "arxiv:2610.37364", "s2_id": "f08b3e7b308884efa2722b9cfcaf92d01dc970d0", "title": "EmbeddingGemma 2: Unified and Efficient Multimodal Representations", "year": 2026, "venue": "arXiv.org", "citations": 14, "influential": 5, "arxiv_id": "2610.37364", "doi": "10.48550/arXiv.2610.37364", "url": "https://www.semanticscholar.org/paper/f08b3e7b308884efa2722b9cfcaf92d01dc970d0"}
+{"paper_id": "arxiv:2611.09822", "s2_id": "2dacd3d1c17301d270aafa0eac8d7b3154cada1e", "title": "Discovering formally verified quantum programs with AI", "year": 2026, "venue": "", "citations": 12, "influential": 2, "arxiv_id": "2611.09822", "doi": null, "url": "https://www.semanticscholar.org/paper/2dacd3d1c17301d270aafa0eac8d7b3154cada1e"}
+{"paper_id": "arxiv:2607.07707", "s2_id": "0cb5d368d2d39cbdd4056986074d7a9ef3d2395d", "title": "Co-LMLM: Continuous-Query Limited Memory Language Models", "year": 2026, "venue": "arXiv.org", "citations": 2, "influential": 1, "arxiv_id": "2607.07707", "doi": "10.48550/arXiv.2607.07707", "url": "https://www.semanticscholar.org/paper/0cb5d368d2d39cbdd4056986074d7a9ef3d2395d"}
+{"paper_id": "arxiv:2209.11895", "s2_id": "c90a99eeb57019732a6cc996bb9eaf13faedf00f", "title": "In-context Learning and Induction Heads", "year": 2022, "venue": "arXiv.org", "citations": 1200, "influential": 91, "arxiv_id": "2209.11895", "doi": "10.48550/arXiv.2209.11895", "url": "https://www.semanticscholar.org/paper/c90a99eeb57019732a6cc996bb9eaf13faedf00f"}
+{"paper_id": "arxiv:2605.26087", "s2_id": "dcf9be3813866e97915b2201c2cf1a9ad869227c", "title": "DiscoverPhysics: Benchmarking LLMs for Out-of-the-Box Scientific Thinking", "year": 2026, "venue": "arXiv.org", "citations": 22, "influential": 4, "arxiv_id": "2605.26087", "doi": "10.48550/arXiv.2605.26087", "url": "https://www.semanticscholar.org/paper/dcf9be3813866e97915b2201c2cf1a9ad869227c"}
+{"paper_id": "openreview:Sv7DazuCn8", "s2_id": null}
+{"paper_id": "openreview:1ikK0kHjvj", "s2_id": null}
+{"paper_id": "neurips:n5949", "s2_id": null}
+{"paper_id": "openreview:ry_WPG-A-", "s2_id": null}
+{"paper_id": "openreview:B17JTOe0-", "s2_id": null}
+{"paper_id": "neurips:n4443", "s2_id": null}
+{"paper_id": "pmlr:v48/taylor16", "s2_id": null}
+{"paper_id": "pmlr:v37/sohl-dickstein15", "s2_id": null}
+{"paper_id": "openreview:5i7lJLuhTm", "s2_id": null}
+{"paper_id": "openreview:9XFSbDPmdW", "s2_id": null}
+{"paper_id": "neurips:b1efde53be364a73914f58805a001731", "s2_id": null}
+{"paper_id": "openreview:Hkxzx0NtDB", "s2_id": null}
+{"paper_id": "neurips:218a0aefd1d1a4be65601cc6ddc1520e", "s2_id": null}
+{"paper_id": "openreview:DFybOGeGDS", "s2_id": null}
+{"paper_id": "openreview:IiEtQPGVyV", "s2_id": null}
+{"paper_id": "openreview:pc7fqaOcAH", "s2_id": null}
+{"paper_id": "openreview:4OsgYD7em5", "s2_id": null}
+{"paper_id": "pmlr:v235/villalobos24a", "s2_id": null}
+{"paper_id": "openreview:rk8wKk-R-", "s2_id": null}
+{"paper_id": "openreview:pwIGnH2LHJ", "s2_id": null}
+{"paper_id": "openreview:ITw9edRDlD", "s2_id": null}
+{"paper_id": "openreview:RQUl8gZnN7O", "s2_id": null}
+{"paper_id": "openreview:zNQBIBKJRkd", "s2_id": null}
+{"paper_id": "openreview:HJlnC1rKPB", "s2_id": null}
+{"paper_id": "openreview:H1A5ztj3b", "s2_id": null}
+{"paper_id": "neurips:n5027", "s2_id": null}
+{"paper_id": "neurips:n3323", "s2_id": null}
+{"paper_id": "neurips:n4390", "s2_id": null}
+{"paper_id": "neurips:n8233", "s2_id": null}
+{"paper_id": "neurips:n6802", "s2_id": null}
+{"paper_id": "neurips:n893", "s2_id": null}
+{"paper_id": "neurips:n3548", "s2_id": null}
+{"paper_id": "neurips:69386f6bb1dfed68692a24c8686939b9", "s2_id": null}
+{"paper_id": "pmlr:v267/kang25g", "s2_id": null}
+{"paper_id": "pmlr:v37/jozefowicz15", "s2_id": null}
+{"paper_id": "pmlr:v80/zhang18i", "s2_id": null}
+{"paper_id": "pmlr:v28/sutskever13", "s2_id": null}
+{"paper_id": "pmlr:v70/gupta17a", "s2_id": null}

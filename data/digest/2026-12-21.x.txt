@@ -1,0 +1,2 @@
+This week on HN: 1 AI papers people recommended 🧵 https://agilealpha1.github.io/HackerPapers/#trending
+1. Emergent World Representations: Exploring a Sequence Model Trained on a Synthetic Task — Othello model's board state can be read from its activations https://agilealpha1.github.io/HackerPapers/#paper-arxiv-2210-13382
