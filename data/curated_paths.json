@@ -1,5 +1,204 @@
 [
  {
+  "id": "flashattention-masterclass",
+  "name": "FlashAttention 1, 2 & 3 (IO-Aware Attention)",
+  "blurb": "How GPU memory hierarchy (HBM vs SRAM), warp partitioning, and Hopper TMA/WGMMA FP8 asynchrony made exact attention 5-10x faster.",
+  "topic": "FlashAttention: IO-aware exact attention from A100 SRAM tiling to Hopper H100 asynchronous FP8 kernels",
+  "seeds": [
+   "2205.14135",
+   "2307.08691",
+   "2407.08608"
+  ],
+  "keywords": [
+   "FlashAttention",
+   "HBM",
+   "SRAM",
+   "online softmax",
+   "TMA",
+   "WGMMA",
+   "FP8"
+  ],
+  "updated": "2026-12-23",
+  "steps": [
+   {
+    "id": "arxiv:2205.14135",
+    "core": true,
+    "stage": 0,
+    "why": "FlashAttention-1: SRAM tiling, Online Softmax & O(N^2 d^2 / M) HBM IO bound"
+   },
+   {
+    "id": "arxiv:2307.08691",
+    "core": true,
+    "stage": 1,
+    "why": "FlashAttention-2: sequence-length parallelism & split-Q warp partitioning (2.4x faster)"
+   },
+   {
+    "id": "arxiv:2407.08608",
+    "core": true,
+    "stage": 2,
+    "why": "FlashAttention-3: Hopper H100 TMA/WGMMA producer-consumer overlap & incoherent FP8"
+   }
+  ]
+ },
+ {
+  "id": "deepseek-architecture",
+  "name": "DeepSeek Complete Architecture (MoE, MLA, V3 & NSA)",
+  "blurb": "The four architectural breakthroughs behind DeepSeek: fine-grained shared experts, 57x KV compression via MLA, 2.8M GPU-hour V3 training, and Native Sparse Attention.",
+  "topic": "DeepSeek architecture evolution from DeepSeekMoE and Multi-Head Latent Attention to DeepSeek-V3 and NSA",
+  "seeds": [
+   "2401.06066",
+   "2405.04434",
+   "2412.19437",
+   "2502.11089"
+  ],
+  "keywords": [
+   "DeepSeek",
+   "DeepSeekMoE",
+   "MLA",
+   "DualPipe",
+   "FP8",
+   "NSA",
+   "sparse attention"
+  ],
+  "updated": "2026-12-23",
+  "steps": [
+   {
+    "id": "arxiv:2401.06066",
+    "core": true,
+    "stage": 0,
+    "why": "DeepSeekMoE: fine-grained & always-on shared experts (~40% compute for same quality)"
+   },
+   {
+    "id": "arxiv:2405.04434",
+    "core": true,
+    "stage": 1,
+    "why": "DeepSeek-V2 MLA: low-rank KV compression & weight absorption (57x smaller KV cache)"
+   },
+   {
+    "id": "arxiv:2412.19437",
+    "core": true,
+    "stage": 2,
+    "why": "DeepSeek-V3: tile FP8, DualPipe overlap, Aux-Loss-Free balancing & Multi-Token Prediction"
+   },
+   {
+    "id": "arxiv:2502.11089",
+    "core": true,
+    "stage": 3,
+    "why": "Native Sparse Attention (NSA): hardware-aligned 3-branch sparse attention (11.6x less KV read)"
+   }
+  ]
+ },
+ {
+  "id": "llm-inference-systems",
+  "name": "LLM Inference Systems (vLLM, SGLang, GQA, AWQ & DistServe)",
+  "blurb": "How modern LLM serving engines squeeze maximum throughput and minimum latency out of GPUs: paging, prefix caching, chunked prefill, GQA, quantization & disaggregation.",
+  "topic": "LLM inference serving systems: PagedAttention, RadixAttention, Sarathi-Serve, Speculative Decoding, AWQ, GQA and DistServe",
+  "seeds": [
+   "2309.06180",
+   "2312.07104",
+   "2403.02310",
+   "2211.17192",
+   "2306.00978",
+   "2305.13245",
+   "2401.09670"
+  ],
+  "keywords": [
+   "vLLM",
+   "PagedAttention",
+   "SGLang",
+   "RadixAttention",
+   "Sarathi-Serve",
+   "GQA",
+   "AWQ",
+   "DistServe"
+  ],
+  "updated": "2026-12-23",
+  "steps": [
+   {
+    "id": "arxiv:2309.06180",
+    "core": true,
+    "stage": 0,
+    "why": "PagedAttention (vLLM): OS virtual memory paging raises KV cache utilization from 20.4% to 96.3%"
+   },
+   {
+    "id": "arxiv:2312.07104",
+    "core": true,
+    "stage": 1,
+    "why": "SGLang RadixAttention: tree-based KV prefix caching across prompts (50-99% hit rate)"
+   },
+   {
+    "id": "arxiv:2403.02310",
+    "core": true,
+    "stage": 1,
+    "why": "Sarathi-Serve: chunked prefill eliminates decode stalls during long-prompt arrivals"
+   },
+   {
+    "id": "arxiv:2211.17192",
+    "core": true,
+    "stage": 2,
+    "why": "Speculative Decoding: draft-and-verify rejection sampling for lossless decode speedups"
+   },
+   {
+    "id": "arxiv:2306.00978",
+    "core": true,
+    "stage": 2,
+    "why": "AWQ: activation-aware 4-bit quantization protecting the top 1% salient weight channels"
+   },
+   {
+    "id": "arxiv:2305.13245",
+    "core": true,
+    "stage": 2,
+    "why": "Grouped-Query Attention (GQA): sharing KV heads across query groups to slash decode bandwidth"
+   },
+   {
+    "id": "arxiv:2401.09670",
+    "core": true,
+    "stage": 3,
+    "why": "DistServe: disaggregating prefill and decode onto separate GPU pools for ~2x goodput"
+   }
+  ]
+ },
+ {
+  "id": "normalization-stability",
+  "name": "10 Years of Normalization (BatchNorm, Pre-LN & DyT)",
+  "blurb": "From BatchNorm's loss-landscape smoothing (2015), to Pre-LN eliminating Transformer warm-up (2020), to Dynamic Tanh deleting LayerNorm completely (2025).",
+  "topic": "Neural network normalization from Batch Normalization and Pre-LN Transformers to Dynamic Tanh (DyT)",
+  "seeds": [
+   "1502.03167",
+   "2002.04745",
+   "2503.10622"
+  ],
+  "keywords": [
+   "BatchNorm",
+   "LayerNorm",
+   "Pre-LN",
+   "Post-LN",
+   "DyT",
+   "Dynamic Tanh"
+  ],
+  "updated": "2026-12-23",
+  "steps": [
+   {
+    "id": "arxiv:1502.03167",
+    "core": true,
+    "stage": 0,
+    "why": "Batch Normalization: 14x faster training via smoother optimization landscapes"
+   },
+   {
+    "id": "arxiv:2002.04745",
+    "core": true,
+    "stage": 1,
+    "why": "Pre-LN vs Post-LN Transformers: why moving one LayerNorm eliminated learning-rate warm-up"
+   },
+   {
+    "id": "arxiv:2503.10622",
+    "core": true,
+    "stage": 2,
+    "why": "Dynamic Tanh (DyT): replacing LayerNorm with a single tanh(alpha * x) curve up to LLaMA-70B"
+   }
+  ]
+ },
+ {
   "id": "weight-space-learning",
   "name": "Weight-space learning",
   "blurb": "LLMs and networks that read, write or generate neural network weights",
