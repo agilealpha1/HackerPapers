@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EVIDENCE: On the Measure of Intelligence (Chollet 2019) · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">measure-intelligence</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>EVIDENCE: On the Measure of Intelligence (Chollet 2019)</h1>
+    </div>
+    <article class="content">
+      <p>Paper: François Chollet, &quot;On the Measure of Intelligence&quot;, arXiv 1911.01547 (v2), Google, 2019. Local copy: <code>source/paper/1911.01547.pdf</code>, text in <code>source/paper/p.txt</code>, page images in <code>references/</code>. ARC data: <a href="https://github.com/fchollet/ARC-AGI" target="_blank" rel="noopener">https://github.com/fchollet/ARC-AGI</a> (<code>source/arc/ARC-AGI-master/data/{training,evaluation}</code>, 400 + 400 JSON).</p>
+<h2>Claims from the paper</h2>
+<div class="table-wrap"><table><thead><tr>
+<th>On screen / narration</th>
+<th>Where in the paper</th>
+</tr></thead><tbody>
+<tr>
+<td>Definition: &quot;The intelligence of a system is a measure of its skill-acquisition efficiency over a scope of tasks, with respect to priors, experience, and generalization difficulty.&quot;</td>
+<td>Sec. II.2.1, p. 27 (quoted word for word in ch4)</td>
+</tr>
+<tr>
+<td>Two systems with similar priors and experience: the more intelligent one ends up with greater skill on tasks not known in advance</td>
+<td>Sec. II.2.1, p. 27, the sentence after the definition</td>
+</tr>
+<tr>
+<td>Skill can be bought with priors or experience; measuring skill alone hides how much was learned</td>
+<td>Sec. II.1.1</td>
+</tr>
+<tr>
+<td>Chess program: its intelligence was in its developers</td>
+<td>Sec. I.3.1 (process of intelligence vs. the chess program it produces) and II.1.1 (DeepBlue, 1997, taught little about cognition)</td>
+</tr>
+<tr>
+<td>Four levels: absence of generalization, local (robustness), broad (flexibility), extreme</td>
+<td>Sec. I.3.2</td>
+</tr>
+<tr>
+<td>Core Knowledge: objectness, goal-directedness, numbers and counting, basic geometry and topology; no language or acquired knowledge</td>
+<td>Sec. II.1.3, III.1.2</td>
+</tr>
+<tr>
+<td>ARC: 400 training, 600 evaluation (400 public + 200 private), about 3.3 demonstrations per task, 3 tries, exact match</td>
+<td>Sec. III.1.1</td>
+</tr>
+<tr>
+<td>&quot;ARC does not appear to be approachable by any existing machine learning technique (including Deep Learning)&quot; (narration: &quot;the author believed that no existing machine learning method could solve puzzles like this one&quot;)</td>
+<td>Sec. III.1.1</td>
+</tr>
+<tr>
+<td>Five weaknesses: generalization not quantified, validity not established, only 1,000 tasks, binary format, Core Knowledge not well understood</td>
+<td>Sec. III.2 (five bullets)</td>
+</tr>
+</tbody></table></div>
+<p>Measured from the public data ourselves: mean demonstrations per task = 3.33 over the 800 public tasks (matches the paper&#x27;s 3.3).</p>
+<h2>Outside facts</h2>
+<div class="table-wrap"><table><thead><tr>
+<th>On screen</th>
+<th>Source</th>
+</tr></thead><tbody>
+<tr>
+<td>1997 Deep Blue beats Kasparov; 2016 AlphaGo beats Lee Sedol; 2019 AlphaStar reaches StarCraft II Grandmaster</td>
+<td>public match results (IBM 1997; DeepMind 2016; Vinyals et al., Nature 2019)</td>
+</tr>
+<tr>
+<td>OpenAI o3: 75.7% on the ARC-AGI-1 semi-private set (100 tasks), about $26 of compute per task in that setting; trained on 75% of the public training set</td>
+<td><a href="https://arcprize.org/blog/oai-o3-pub-breakthrough" target="_blank" rel="noopener">https://arcprize.org/blog/oai-o3-pub-breakthrough</a> (published 20 Dec 2024). The high-compute setting (87.5%, about 172x the compute) is not shown.</td>
+</tr>
+</tbody></table></div>
+<h2>Our own tests (labelled &quot;our own test, not from the paper&quot; on screen)</h2>
+<h3>Brute-force search (<code>scripts/dsl_search.py</code> → <code>sim/dsl.json</code>)</h3>
+<ul>
+<li>23 hand-written grid operations plus a colour swap learned from the demonstrations; every chain of up to 3; the first 3 distinct chains that fit all demonstrations are the 3 tries; solved = every test output exactly right.</li>
+<li>Training: 42 / 400 solved (310,475 programs tried, about 776 per task).</li>
+<li>Evaluation: 6 / 400 solved (267,784 programs tried, about 669 per task). Solved: 0c786b71, 59341089, 60c09cac, 73182012, 833dafe3, 84db8fc4.</li>
+<li>On screen &quot;≈ 723 different programs tried per task&quot; = (310,475 + 267,784) / 800.</li>
+<li>Caveat: the evaluation set may also simply be harder than the training set; the gap is consistent with Chollet&#x27;s point about developer-aware generalization but does not prove that this is its only cause.</li>
+<li>The ch6 chain (0c786b71: rotate 180 → mirror 4 ways) was replayed and checked against the real test output; <code>web/make_chains.py</code> replays and asserts all 6.</li>
+<li>The hook task (training 3bd67248) is not solved by our search.</li>
+</ul>
+<h3>Language models (<code>scripts/_colab_llm.py</code> → <code>sim/llm.json</code>)</h3>
+<ul>
+<li>Models: Qwen/Qwen2.5-7B-Instruct and Qwen/Qwen2.5-1.5B-Instruct (released 2024), loaded in bfloat16 on one NVIDIA L4 (Colab), Hugging Face transformers.</li>
+<li>Prompt: the demonstration pairs plus the test input, each grid written as rows of digits; the model answers with digit rows. Greedy decoding, ONE try per test input (our search had 3 tries: an advantage to the search).</li>
+<li>A task counts as solved only if every test output matches exactly.</li>
+<li>Context limit 8,000 tokens: tasks whose prompt is longer were not asked and count as unsolved (training 1, evaluation 4, for both models). No out-of-memory skips.</li>
+<li>Results (out of 400 tasks each):</li>
+<li>Qwen2.5 7B: training 16, evaluation 5 (332efdb3, 642d658d, 66e6c45b, ca8de6ea, ea959feb).</li>
+<li>Qwen2.5 1.5B: training 5, evaluation 2 (358ba94e, 642d658d).</li>
+<li>The 7B solved the hook task 3bd67248 (a training task). The public tasks have been online since 2019 and may be in the models&#x27; training data; we cannot check this, so training-set scores are not evidence of reasoning.</li>
+<li>An earlier partial run on a T4 (7B in 4-bit) was interrupted by a lost connection; its answers are not used in these numbers.</li>
+<li>Our own test, not from the paper. Small open models, simple prompt, no prompt tuning: this is a floor, not the best these models can do.</li>
+</ul>
+<h2>Illustrations (not data)</h2>
+<ul>
+<li>ch2 bars &quot;System A / System B&quot;: made-up proportions to show that equal skill can come from different sources (labelled on screen).</li>
+<li>ch4 squares &quot;fewer / more tasks learned&quot;: illustration of &quot;covers more ground&quot; (labelled on screen).</li>
+</ul>
+    </article>
+  </div>
+</body>
+</html>

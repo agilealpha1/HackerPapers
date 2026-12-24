@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence ledger: DeepSeek-V3 Technical Report (arXiv 2412.19437v2) · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">dsv3</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Evidence ledger: DeepSeek-V3 Technical Report (arXiv 2412.19437v2)</h1>
+    </div>
+    <article class="content">
+      <p>Source: DeepSeek-AI, &quot;DeepSeek-V3 Technical Report&quot;, <a href="https://arxiv.org/abs/2412.19437" target="_blank" rel="noopener">https://arxiv.org/abs/2412.19437</a> (local copy <code>source/dsv3.pdf</code>, text <code>source/flat.txt</code>).</p>
+<div class="table-wrap"><table><thead><tr>
+<th>#</th>
+<th>Claim on screen / in narration</th>
+<th>Source</th>
+<th>Kind</th>
+</tr></thead><tbody>
+<tr>
+<td>E1</td>
+<td>2,788K H800 GPU-hours = 2,664K pre-training + 119K context extension + 5K post-training</td>
+<td>Table 1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>$5.576M at an assumed $2 per H800 GPU-hour</td>
+<td>Table 1 caption</td>
+<td>paper (rental assumption)</td>
+</tr>
+<tr>
+<td>E3</td>
+<td>Costs cover only the official training run, excluding prior research and ablations</td>
+<td>Sec. 1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E4</td>
+<td>671B total, 37B active (5.5%, our arithmetic), 14.8T tokens, 2,048 H800 GPUs</td>
+<td>Abstract, Sec. 3.1, 4.2</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E5</td>
+<td>No irrecoverable loss spikes, no rollbacks</td>
+<td>Abstract, Sec. 1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E6</td>
+<td>MLA: d_c = 512, rotary 64, 128 heads × 128 dims; 61 layers, hidden 7168</td>
+<td>Sec. 4.2</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E7</td>
+<td>1 shared + 256 routed experts (hidden 2048), 8 active, at most 4 nodes per token; first 3 layers dense</td>
+<td>Sec. 4.2</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E8</td>
+<td>Aux loss too large impairs performance</td>
+<td>Sec. 2.1.2</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E9</td>
+<td>Bias b_i added for top-K selection only; gate uses original s_i; b_i −γ if overloaded, +γ if underloaded</td>
+<td>Sec. 2.1.2, Eq. 16</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E10</td>
+<td>γ = 0.001 (first 14.3T tokens), complementary sequence-wise loss α = 0.0001</td>
+<td>Sec. 4.2</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E11</td>
+<td>Table 5 large (228.7B, 578B tokens): HumanEval 40.2 → 46.3, GSM8K 70.7 → 74.5, MATH 37.2 → 39.6, MMLU 68.3 → 67.2</td>
+<td>Table 5</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E12</td>
+<td>MTP depth 1: sequential module with 1 transformer block, shared embedding and output head</td>
+<td>Sec. 2.2, 4.2</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E13</td>
+<td>MTP module discarded at inference; same inference cost</td>
+<td>Sec. 2.2, 4.5.1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E14</td>
+<td>Table 4 large (228.7B, 540B tokens): HumanEval 44.5 → 53.7, GSM8K 72.3 → 74.0, MMLU 67.5 → 66.6</td>
+<td>Table 4</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E15</td>
+<td>Second-token acceptance 85–90%, 1.8× TPS with speculative decoding</td>
+<td>Sec. 5.4.3</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E16</td>
+<td>GEMMs in FP8 (E4M3), theoretically 2× BF16 speed; FP8 activations cut memory</td>
+<td>Sec. 3.3.1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E17</td>
+<td>Scaling per 1×128 activation tile and 128×128 weight block, to handle outliers</td>
+<td>Sec. 3.3.2</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E18</td>
+<td>H800 Tensor Core accumulation ≈ 14 bits; max relative error nearly 2% at K = 4096; promote to FP32 on CUDA cores every N_C = 128 elements</td>
+<td>Sec. 3.3.2</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E19</td>
+<td>FP8 vs BF16 relative loss error below 0.25%</td>
+<td>Sec. 3.3, App. B.1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E20</td>
+<td>Cross-node expert parallelism has compute:communication ≈ 1:1; DualPipe overlaps them; no tensor parallelism</td>
+<td>Sec. 1, 3.2</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E21</td>
+<td>180K H800 GPU-hours per trillion tokens = 3.7 days on 2,048 GPUs</td>
+<td>Sec. 1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E22</td>
+<td>DeepSeek-V2: 172.8K GPU-hours per trillion tokens with 21B active; 37/21 = 1.76× (our arithmetic)</td>
+<td>DeepSeek-V2 paper Sec. 3.2.3</td>
+<td>other paper + our arithmetic</td>
+</tr>
+<tr>
+<td>E23</td>
+<td>Table 6: MATH-500 90.2 vs Qwen 80.0, Claude 78.3, GPT-4o 74.6, LLaMA 73.8; AIME 2024 39.2 / 23.3 / 23.3 / 16.0 / 9.3</td>
+<td>Table 6</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E24</td>
+<td>Codeforces percentile 51.6 vs 35.6 (V2.5), 25.3, 24.8, 23.6 (GPT-4o), 20.3 (Claude); MMLU 88.5 vs 88.6 / 88.3 / 87.2 / 85.3</td>
+<td>Table 6</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E25</td>
+<td>SWE-bench Verified 42.0 vs Claude 50.8; SimpleQA 24.9 vs GPT-4o 38.2; GPQA-Diamond 59.1 vs Claude 65.0</td>
+<td>Table 6</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E26</td>
+<td>All Table 6 models evaluated with outputs capped at 8K tokens, in DeepSeek&#x27;s setup</td>
+<td>Table 6 caption</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E27</td>
+<td>Reasoning distilled from DeepSeek-R1 series in post-training</td>
+<td>Sec. 1, 5.4.1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E28</td>
+<td>Deployment: prefill unit 4 nodes / 32 GPUs; decoding unit 40 nodes / 320 GPUs; may burden small teams</td>
+<td>Sec. 3.4, 6</td>
+<td>paper</td>
+</tr>
+</tbody></table></div>
+<p>Schematic content: expert grids and load bars (ch2, ch3), MTP block diagram and accept/reject marks (ch4), bit squares and tile grids (ch5), DualPipe timelines (ch6, labelled &quot;schematic, not to scale&quot;).</p>
+    </article>
+  </div>
+</body>
+</html>

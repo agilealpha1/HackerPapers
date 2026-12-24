@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EVIDENCE — InstructGPT (Ouyang, Wu, Jiang et al. · OpenAI · arXiv 2203.02155v1, 4 Mar 2022) · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">instructgpt</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>EVIDENCE — InstructGPT (Ouyang, Wu, Jiang et al. · OpenAI · arXiv 2203.02155v1, 4 Mar 2022)</h1>
+    </div>
+    <article class="content">
+      <p>Source: <code>source/paper.pdf</code> (68 pages), text in <code>source/flat.txt</code>. ≈ marks values read off rendered figures (<code>proof/paper_p2.png</code>, Fig. 1).</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Claim</th>
+<th>Source</th>
+<th>Note</th>
+</tr></thead><tbody>
+<tr>
+<td>Win rate vs 175B SFT: GPT-3 175B ≈24%, InstructGPT (PPO-ptx) 1.3B ≈52%</td>
+<td>Fig. 1 (read off chart)</td>
+<td>Abstract: 1.3B preferred to 175B GPT-3, &quot;100x fewer parameters&quot;</td>
+</tr>
+<tr>
+<td>Same GPT-3 architecture; differ only by fine-tuning on human data</td>
+<td>Sec. 1</td>
+<td></td>
+</tr>
+<tr>
+<td>Authors, OpenAI alignment team, March 2022</td>
+<td>p. 1</td>
+<td></td>
+</tr>
+<tr>
+<td>Next-token objective vs &quot;follow the user&#x27;s instructions helpfully and safely&quot; → misaligned</td>
+<td>Sec. 1</td>
+<td></td>
+</tr>
+<tr>
+<td>Socks example, GPT-3 completion</td>
+<td>Fig. 9</td>
+<td>Fig. 9 is a *simple mistakes* figure: InstructGPT also accepts the false premise — stated on screen in ch8</td>
+</tr>
+<tr>
+<td>Helpful, honest, harmless; ≈40 contractors (Upwork, ScaleAI, screening test)</td>
+<td>Sec. 1, 3.4</td>
+<td></td>
+</tr>
+<tr>
+<td>SFT ≈13K prompts, RM ≈33K prompts, PPO ≈31K prompts</td>
+<td>Sec. 3.2</td>
+<td></td>
+</tr>
+<tr>
+<td>Rank K = 4–9 → C(K,2) comparisons; 9 → 36</td>
+<td>Sec. 3.5</td>
+<td>36 is our arithmetic</td>
+</tr>
+<tr>
+<td>6B RM; 175B RM unstable</td>
+<td>Sec. 3.5</td>
+<td></td>
+</tr>
+<tr>
+<td>RM loss Eq. 1; all pairs of a prompt as one batch element to avoid overfitting</td>
+<td>Sec. 3.5</td>
+<td></td>
+</tr>
+<tr>
+<td>Bandit environment, per-token KL from SFT, value function init from RM</td>
+<td>Sec. 3.5</td>
+<td></td>
+</tr>
+<tr>
+<td>β = 0.02, γ = 27.8, 256K episodes, ≈31K prompts</td>
+<td>App. C.4</td>
+<td></td>
+</tr>
+<tr>
+<td>Alignment tax on SQuAD, DROP, HellaSwag, WMT; PPO-ptx fix; InstructGPT = PPO-ptx</td>
+<td>Sec. 1, 3.5, 4.2</td>
+<td></td>
+</tr>
+<tr>
+<td>Use cases: generation 45.6%, open QA 12.4%, brainstorming 11.2%, classification 3.5%</td>
+<td>Table 1</td>
+<td></td>
+</tr>
+<tr>
+<td>FLAN/T0 worse than SFT; InstructGPT preferred 78% / 79%</td>
+<td>Sec. 4.1</td>
+<td></td>
+</tr>
+<tr>
+<td>Labeler agreement 72.6% (training), 77.3% (held-out)</td>
+<td>Sec. 3.4</td>
+<td></td>
+</tr>
+<tr>
+<td>Held-out labelers prefer InstructGPT at about the same rate</td>
+<td>Sec. 1, 4.1, Fig. 3</td>
+<td></td>
+</tr>
+<tr>
+<td>Compute: GPT-3 3,640, 175B SFT 4.9, 175B PPO-ptx 60 PF/s-days</td>
+<td>Sec. 5.1</td>
+<td>&quot;under 2%&quot; = (4.9+60)/3,640 ≈ 1.8%, <strong>our arithmetic</strong></td>
+</tr>
+<tr>
+<td>RLHF more helpful than 100× model size</td>
+<td>Sec. 5.1</td>
+<td>Authors&#x27; conclusion, on their customers&#x27; prompts</td>
+</tr>
+<tr>
+<td>Policies 1.3B / 6B / 175B; same 6B RM and value function</td>
+<td>Sec. 3.5, App. C.4</td>
+<td></td>
+</tr>
+<tr>
+<td>175B InstructGPT preferred 85 ± 3% vs GPT-3, 71 ± 4% vs few-shot GPT-3</td>
+<td>Sec. 1, 4.1</td>
+<td></td>
+</tr>
+<tr>
+<td>Hallucination 21% vs 41%</td>
+<td>Sec. 1</td>
+<td></td>
+</tr>
+<tr>
+<td>TruthfulQA ≈2× truthful and informative</td>
+<td>Sec. 1, Fig. 6</td>
+<td></td>
+</tr>
+<tr>
+<td>≈25% fewer toxic outputs when prompted to be respectful; gone without; no bias improvement</td>
+<td>Sec. 1, 4.2, Fig. 7</td>
+<td></td>
+</tr>
+<tr>
+<td>More toxic when asked to be toxic</td>
+<td>Sec. 4.2</td>
+<td></td>
+</tr>
+<tr>
+<td>Aligned to labelers, researchers, API customers; waitlist seeded by employees; not &quot;human values&quot;</td>
+<td>Sec. 1, 5.2</td>
+<td></td>
+</tr>
+<tr>
+<td>False premises, hedging, follows harmful instructions</td>
+<td>Sec. 4.3, 5.3</td>
+<td></td>
+</tr>
+<tr>
+<td>Alignment tax remains on DROP, SQuADv2, translation</td>
+<td>Sec. 4.2</td>
+<td></td>
+</tr>
+<tr>
+<td>DPO later replaced RM + PPO with one loss</td>
+<td><strong>Our note</strong> (links to the DPO episode)</td>
+<td></td>
+</tr>
+</tbody></table></div>
+    </article>
+  </div>
+</body>
+</html>

@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence ledger: Speculative Decoding · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">specdec</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Evidence ledger: Speculative Decoding</h1>
+    </div>
+    <article class="content">
+      <p>Source: Leviathan, Kalman, Matias, *Fast Inference from Transformers via Speculative Decoding*, ICML 2023 (PMLR 202), <a href="https://arxiv.org/abs/2211.17192" target="_blank" rel="noopener">https://arxiv.org/abs/2211.17192</a> (v2). Local copy: <code>source/specdec.pdf</code>.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>#</th>
+<th>Claim</th>
+<th>Source</th>
+<th>Notes</th>
+</tr></thead><tbody>
+<tr>
+<td>E1</td>
+<td>T5-XXL 11B, EnDe, T5-small draft, temp 0: 3.4×, α 0.75, γ 7</td>
+<td>Table 2</td>
+<td>batch 1, single TPU-v4, vs T5X</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>identical output distribution</td>
+<td>Abstract, Sec. 2.3, App. A.1</td>
+<td>holds for any draft model</td>
+</tr>
+<tr>
+<td>E3</td>
+<td>38 tokens with 9 serial runs of a 97M target, 6M draft</td>
+<td>Fig. 1 caption</td>
+<td>lm1b, 8k tokens; &quot;16× smaller&quot; = 97/6 ≈ 16.2, our division</td>
+</tr>
+<tr>
+<td>E4</td>
+<td>decoding K tokens = K serial runs</td>
+<td>Abstract, Sec. 1</td>
+<td></td>
+</tr>
+<tr>
+<td>E5</td>
+<td>inference often bottlenecked on memory bandwidth, spare compute available</td>
+<td>Sec. 1</td>
+<td></td>
+</tr>
+<tr>
+<td>E6</td>
+<td>γ+1 parallel target evaluations assumed not to increase wall time</td>
+<td>Sec. 3.3</td>
+<td>narration says &quot;about as long&quot;, stated as assumption on screen</td>
+</tr>
+<tr>
+<td>E7</td>
+<td>speculative execution / branch prediction analogy</td>
+<td>Sec. 1</td>
+<td></td>
+</tr>
+<tr>
+<td>E8</td>
+<td>Algorithm 1: γ draft samples, parallel target pass, accept until first rejection, one token from adjusted p′; 1 to γ+1 tokens per run</td>
+<td>Sec. 2.1, Algorithm 1</td>
+<td>example tokens on screen are illustrative</td>
+</tr>
+<tr>
+<td>E9</td>
+<td>accept if q ≤ p, else reject with prob 1 − p/q; resample from norm(max(0, p − q))</td>
+<td>Sec. 2.3</td>
+<td></td>
+</tr>
+<tr>
+<td>E10</td>
+<td>P(x) = min(p, q) + (p − min(p, q)) = p</td>
+<td>Appendix A.1</td>
+<td></td>
+</tr>
+<tr>
+<td>E11</td>
+<td>toy distributions (Haus 0.6/0.3, Gebäude 0.1/0.4, …)</td>
+<td>ours</td>
+<td>illustration only</td>
+</tr>
+<tr>
+<td>E12</td>
+<td>α = E[min(p, q)] = 1 − E[D_LK]</td>
+<td>Thm 3.5, Cor. 3.6</td>
+<td></td>
+</tr>
+<tr>
+<td>E13</td>
+<td>E[tokens] = (1 − α^(γ+1)) / (1 − α), i.i.d. assumption</td>
+<td>Eq. 1</td>
+<td>curves plotted from Eq. 1</td>
+</tr>
+<tr>
+<td>E14</td>
+<td>speedup = (1 − α^(γ+1)) / ((1 − α)(γc + 1))</td>
+<td>Thm 3.8</td>
+<td></td>
+</tr>
+<tr>
+<td>E15</td>
+<td>c &lt; 0.05 in their experiments</td>
+<td>Sec. 3.3</td>
+<td></td>
+</tr>
+<tr>
+<td>E16</td>
+<td>α 0.8, γ 5: speed 3.69×, operations 1.63×</td>
+<td>Table 1</td>
+<td>c = ĉ = 0</td>
+</tr>
+<tr>
+<td>E17</td>
+<td>optimal γ found numerically; oracle γ up to ~60% higher improvement</td>
+<td>Sec. 3.5, Fig. 3</td>
+<td>estimate, &quot;assuming unbounded compute&quot;</td>
+</tr>
+<tr>
+<td>E18</td>
+<td>EnDe temp 1: 2.6× (α 0.62); CNN/DM temp 0: 3.1× (α 0.65); temp 1: 2.3× (α 0.53)</td>
+<td>Table 2</td>
+<td>T5-small draft</td>
+</tr>
+<tr>
+<td>E19</td>
+<td>T5-base 2.8× (α 0.80), T5-large 1.7× (α 0.82), EnDe temp 0</td>
+<td>Table 2</td>
+<td></td>
+</tr>
+<tr>
+<td>E20</td>
+<td>sharper distributions → higher α</td>
+<td>Sec. 4.2</td>
+<td></td>
+</tr>
+<tr>
+<td>E21</td>
+<td>bigram draft, EnDe: α ≈ 0.2, c ≈ 0, γ = 3 → 1.25×</td>
+<td>Sec. 3.6, 4.2</td>
+<td>computed by the paper from α, not a measured wall time</td>
+</tr>
+<tr>
+<td>E22</td>
+<td>more total arithmetic when guesses are rejected; memory reads of weights/KV shrink by E[tokens]</td>
+<td>Sec. 3.4</td>
+<td></td>
+</tr>
+<tr>
+<td>E23</td>
+<td>wall time implemented only for T5; α measured for GPT-like 97M and LaMDA 137B</td>
+<td>Sec. 4.2</td>
+<td></td>
+</tr>
+</tbody></table></div>
+<h2>Not claimed</h2>
+<ul>
+<li>No GPU or batched-serving speed numbers.</li>
+<li>No combination with other techniques.</li>
+<li>The 3.4× is the best Table 2 configuration; other rows shown alongside.</li>
+</ul>
+    </article>
+  </div>
+</body>
+</html>

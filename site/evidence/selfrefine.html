@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EVIDENCE — Self-Refine: Iterative Refinement with Self-Feedback · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">selfrefine</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>EVIDENCE — Self-Refine: Iterative Refinement with Self-Feedback</h1>
+    </div>
+    <article class="content">
+      <p>Madaan, Tandon, Gupta, Hallinan, Gao, Wiegreffe, Alon, Dziri, Prabhumoye, Yang, Gupta, Majumder, Hermann, Welleck, Yazdanbakhsh, Clark (CMU, AI2, UW, NVIDIA, UC San Diego, Google Research). arXiv 2303.17651v2.</p>
+<p>Source: <code>source/paper.pdf</code> (54 pages), text in <code>source/flat.txt</code>.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Claim</th>
+<th>Source</th>
+<th>Note</th>
+</tr></thead><tbody>
+<tr>
+<td>Dialogue response, GPT-4: 25.4 → 74.6 (preference)</td>
+<td>Table 1, Sec. 3.3</td>
+<td>Metric is % preferred in A/B comparisons (human / GPT-4 judge), not accuracy</td>
+</tr>
+<tr>
+<td>No supervised data, no extra training, no RL; one LLM is generator, feedback provider and refiner</td>
+<td>Abstract</td>
+<td></td>
+</tr>
+<tr>
+<td>Three prompts p_gen, p_fb, p_refine; few-shot</td>
+<td>Sec. 2, Alg. 1</td>
+<td></td>
+</tr>
+<tr>
+<td>Feedback is actionable and specific; sum-of-1..N example with the n(n+1)/2 formula</td>
+<td>Sec. 2, Fig. 2(d–f)</td>
+<td>Feedback quote paraphrased</td>
+</tr>
+<tr>
+<td>Refine sees the full history y0, fb0 … yt, fbt</td>
+<td>Eq. 4</td>
+<td></td>
+</tr>
+<tr>
+<td>Stop on a stop indicator, or at most 4 iterations</td>
+<td>Sec. 2, Sec. 3.1</td>
+<td></td>
+</tr>
+<tr>
+<td>7 tasks; constrained generation uses 20–30 keywords</td>
+<td>Sec. 3</td>
+<td></td>
+</tr>
+<tr>
+<td>GPT-4: sentiment 3.8 → 36.2; constrained gen 15.0 → 45.0; code opt 27.3 → 36.0</td>
+<td>Table 1</td>
+<td>Code opt = % of programs optimized</td>
+</tr>
+<tr>
+<td>~20% absolute average improvement</td>
+<td>Abstract</td>
+<td>Stated by the authors; we say &quot;roughly twenty points&quot;</td>
+</tr>
+<tr>
+<td>Biggest gains on preference-based tasks</td>
+<td>Sec. 3.3</td>
+<td></td>
+</tr>
+<tr>
+<td>Math: GPT-4 92.9 → 93.1; GPT-3.5 64.1 → 64.1</td>
+<td>Table 1</td>
+<td></td>
+</tr>
+<tr>
+<td>ChatGPT feedback says &quot;everything looks good&quot; for 94% of math instances</td>
+<td>Sec. 3.3</td>
+<td></td>
+</tr>
+<tr>
+<td>Oracle feedback: GPT-3 +4.8, GPT-4 +0.7 on math</td>
+<td>App. H.1, Table 9</td>
+<td>Sec. 3.3 states &quot;5%+&quot;; we use the appendix figures</td>
+</tr>
+<tr>
+<td>Feedback ablation: sentiment 43.2 / 31.2 / 0 (ChatGPT); acronym 56.4 / 54.0 / 48.0 (GPT-3.5); code opt 27.5 / 26.0 / 24.8 (ChatGPT)</td>
+<td>Table 2</td>
+<td></td>
+</tr>
+<tr>
+<td>Iterations: constrained gen 29.0 / 40.3 / 46.7 / 49.7; code opt 22.0 / 27.0 / 27.9 / 28.8</td>
+<td>Fig. 4</td>
+<td>Averaged over GPT-3.5, ChatGPT, GPT-4</td>
+</tr>
+<tr>
+<td>1 vs k=4 samples: Self-Refine preferred by humans over all 4 (ChatGPT)</td>
+<td>Sec. 4, Fig. 6</td>
+<td></td>
+</tr>
+<tr>
+<td>Failure analysis on 70 samples: 33% wrong location, 61% wrong fix, 6% refiner error</td>
+<td>Sec. 4</td>
+<td></td>
+</tr>
+<tr>
+<td>Vicuna-13B cannot produce feedback in the required format; repeats output or hallucinates</td>
+<td>Sec. 4, App. G</td>
+<td></td>
+</tr>
+<tr>
+<td>Mixed refine: Vicuna-13B 24.18 → 40.5 on math with ChatGPT feedback + refine</td>
+<td>App. G</td>
+<td></td>
+</tr>
+<tr>
+<td>GPT-4 judge vs human correlation: 82% sentiment, 68% acronym, 71% dialogue</td>
+<td>Sec. 3.2</td>
+<td></td>
+</tr>
+<tr>
+<td>Closed models only; English only</td>
+<td>Limitations</td>
+<td></td>
+</tr>
+<tr>
+<td>Extra calls per round; cost not reported in the main table</td>
+<td>—</td>
+<td><strong>Our note</strong></td>
+</tr>
+<tr>
+<td>Self-Refine vs Reflexion (outside check vs own judgment)</td>
+<td>Table 3 places Reflexion among prompted refiners</td>
+<td><strong>Our framing</strong></td>
+</tr>
+<tr>
+<td>Published 2023</td>
+<td>arXiv v2, 25 May 2023</td>
+<td>NeurIPS 2023 is our knowledge, so it is not shown on screen</td>
+</tr>
+</tbody></table></div>
+    </article>
+  </div>
+</body>
+</html>

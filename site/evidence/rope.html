@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RoPE / RoFormer — Evidence ledger · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">rope</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>RoPE / RoFormer — Evidence ledger</h1>
+    </div>
+    <article class="content">
+      <p>Source: Su, Lu, Pan, Murtadha, Wen, Liu. *RoFormer: Enhanced Transformer with Rotary Position Embedding*. arXiv 2104.09864 (v1 April 2021; read v5, 8 Nov 2023). Local copy: <code>source/paper.pdf</code>, text <code>source/flat.txt</code>.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>#</th>
+<th>Claim on screen / in narration</th>
+<th>Source</th>
+<th>Status</th>
+</tr></thead><tbody>
+<tr>
+<td>E1</td>
+<td>Hook: q·k at (5,3) = 0.976 = (105,103); (103,105) = −0.068</td>
+<td><strong>Our own computation</strong>, 2D, θ = 0.5, q = (1, 0.3), k = (0.6, 0.8); labelled &quot;our own 2D example&quot; on screen. Score depends only on m − n by Eq. 12/16</td>
+<td>computed</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>Same invariance holds in d = 128 with random q, k (score 0.2551 at (5,3), (105,103), (1005,1003))</td>
+<td>our numpy check (not shown, supports E1 generality)</td>
+<td>computed</td>
+</tr>
+<tr>
+<td>E3</td>
+<td>RoPE used in GPT-J / GPT-NeoX, PaLM, LLaMA, Mistral, Qwen, DeepSeek</td>
+<td><strong>External</strong>: each model&#x27;s paper / docs; labelled external on screen</td>
+<td>external</td>
+</tr>
+<tr>
+<td>E4</td>
+<td>Authors, Zhuiyi Technology Shenzhen, arXiv 2104.09864, April 2021</td>
+<td>paper title page; arXiv v1 date</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E5</td>
+<td>Self-attention is position-agnostic</td>
+<td>Sec. 1 (citing Yun et al. 2020)</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E6</td>
+<td>Original Transformer adds sinusoidal p (Eq. 3–4); BERT/GPT learn p_1..p_L, L = max length</td>
+<td>Sec. 2.2</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E7</td>
+<td>Relative methods expand q·k into terms / bias b (Eq. 5–10); &quot;all add position information&quot;; unsuitable for linear attention</td>
+<td>Sec. 1, 2.3</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E8</td>
+<td>Goal Eq. 11: ⟨f_q(x_m,m), f_k(x_n,n)⟩ = g(x_m, x_n, m−n)</td>
+<td>Sec. 3.1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E9</td>
+<td>Derivation: radial part position-independent (Eq. 27); angle arithmetic progression φ(m) = mθ + γ (Eq. 30)</td>
+<td>Sec. 3.4.1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E10</td>
+<td>2D solution f = (W x)e^{imθ}; score Re[q k* e^{i(m−n)θ}]; rotation matrix form</td>
+<td>Eq. 12–13</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E11</td>
+<td>Rotation orthogonal → norm preserved, &quot;stability&quot;; multiplicative vs additive</td>
+<td>Sec. 3.2.2 after Eq. 16</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E12</td>
+<td>Only q and k rotated (values not)</td>
+<td>Eq. 14/16 apply to f_{q,k}; f_v unchanged</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E13</td>
+<td>d/2 planes, θ_i = 10000^(−2(i−1)/d)</td>
+<td>Eq. 15</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E14</td>
+<td>Head size 128: fastest 1 rad/token; slowest period ≈ 54,000 tokens</td>
+<td><strong>Our arithmetic</strong>: 2π·10000^(126/128) = 54,410; 128 is an example (LLaMA head size), labelled as such</td>
+<td>computed</td>
+</tr>
+<tr>
+<td>E15</td>
+<td>Efficient form x⊙cos + rotate(x)⊙sin</td>
+<td>Eq. 34, Sec. 3.4.2</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E16</td>
+<td>Long-term decay: upper bound ≈ 20 at distance 8 → ≈ 6.5 at 250</td>
+<td>Fig. 2 (paper curve: ~19.8 at start, ~6.5–9.7 near 250). <strong>Recomputed by us</strong> with d = 128 (mean</td>
+<td>S_j</td>
+</tr>
+<tr>
+<td>E17</td>
+<td>Works with linear attention by rotating φ(q), φ(k) (Eq. 19); additive relative schemes incompatible</td>
+<td>Sec. 3.3; Sec. 1 claim</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E18</td>
+<td>No learned position table → no cap in encoding; extrapolation not guaranteed</td>
+<td>&quot;flexibility of sequence length&quot; (abstract); caveat is ours</td>
+<td>paper + caveat</td>
+</tr>
+<tr>
+<td>E19</td>
+<td>WMT14 En-De BLEU 27.3 → 27.5</td>
+<td>Table 1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E20</td>
+<td>BERT-style MLM loss converges faster; Performer + RoPE lower LM loss</td>
+<td>Fig. 3 left/right (qualitative; no numbers quoted)</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E21</td>
+<td>GLUE: MRPC 88.9→89.5, STS-B 85.8→87.0, QQP 71.2→86.4 up; SST-2 93.5→90.7, QNLI 90.5→88.0, MNLI-m 84.6→80.2 down (&quot;more than four points&quot;)</td>
+<td>Table 2 (validation, best-averaged). Paper text: &quot;significantly outperform BERT in three out of six datasets&quot; — we also state the three losses</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E22</td>
+<td>CAIL2019-SCM test: BERT-512 67.77, WoBERT-512 68.10, RoFormer-512 68.29, RoFormer-1024 69.79</td>
+<td>Table 5; validation column not shown. +1.5 vs RoFormer-512 = 69.79 − 68.29</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E23</td>
+<td>Documents mostly &gt; 512 characters</td>
+<td>Sec. 4.5.3</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E24</td>
+<td>Limits: no explanation for faster convergence or long-text gains</td>
+<td>Sec. 4.5.5</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E25</td>
+<td>Context extension (Position Interpolation, NTK-aware, YaRN) rescales RoPE frequencies</td>
+<td><strong>External</strong> (Chen et al. 2023; bloc97 2023; Peng et al. 2023)</td>
+<td>external</td>
+</tr>
+<tr>
+<td>E26</td>
+<td>GPT-J / GPT-NeoX adopted it in 2021</td>
+<td><strong>External</strong> (EleutherAI, 2021)</td>
+<td>external</td>
+</tr>
+</tbody></table></div>
+<h2>Honesty notes</h2>
+<ul>
+<li>The paper&#x27;s benchmark wins are small or mixed (GLUE 3 up / 3 down). The video says so explicitly (ch7 S02) and attributes RoPE&#x27;s importance to later adoption (external, labelled).</li>
+<li>Fig. 2 numbers are read from the curve and confirmed by our recomputation; labelled &quot;recomputed by us&quot;.</li>
+<li>All bar charts use one linear scale starting at 0 (BLEU 0–30, accuracy 0–80%).</li>
+</ul>
+    </article>
+  </div>
+</body>
+</html>

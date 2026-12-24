@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence ledger: FlashAttention-3 (Shah, Bikshandi, Zhang, Thakkar, Ramani, Dao 2024, arXiv 2407.08608v2) · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">flashattention3</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Evidence ledger: FlashAttention-3 (Shah, Bikshandi, Zhang, Thakkar, Ramani, Dao 2024, arXiv 2407.08608v2)</h1>
+    </div>
+    <article class="content">
+      <p>Source: <code>source/fa3_2407.08608.pdf</code>, text <code>source/fa3.txt</code>, crops <code>source/z5cd.png</code> (Fig. 5c/d), <code>source/f7a.png</code> (Fig. 7a), <code>source/p12.png</code> (Table 3).</p>
+<div class="table-wrap"><table><thead><tr>
+<th>ID</th>
+<th>Claim on screen</th>
+<th>Source</th>
+<th>Value</th>
+</tr></thead><tbody>
+<tr>
+<td>E1</td>
+<td>FA-2 370 → FA-3 648 TFLOPs/s at 16k</td>
+<td>Fig. 5c (fwd, FP16, no causal, d=128, H100 80GB SXM5)</td>
+<td>PyTorch 74/100/119/133/139/OOM · FA-2 309/350/362/368/370/370 · Triton 323/372/389/389/392/395 · cuDNN 497/574/617/609/600/595 · FA-3 467/565/625/638/646/648 (512→16k)</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>648/370 = 1.75×</td>
+<td>Derived from E1</td>
+<td></td>
+</tr>
+<tr>
+<td>E3</td>
+<td>FP8 1,171 TFLOPs/s (&quot;past 1.1 PF&quot;)</td>
+<td>Fig. 7a (FP8 fwd, d=256, no causal, 16k)</td>
+<td>FA-3 510/744/931/966/1151/1171</td>
+</tr>
+<tr>
+<td>E4</td>
+<td>H100 989 TFLOPs/s FP16 matmul; 3.9 TFLOPs/s special functions</td>
+<td>§3.1 + fn 5 (16 ops/SM/clk × 132 SMs × 1830 MHz)</td>
+<td>verbatim</td>
+</tr>
+<tr>
+<td>E5</td>
+<td>d=128: 512× more matmul FLOPs than exp; exp 256× lower throughput; exp ≈ 50% of matmul cycles</td>
+<td>§3.1</td>
+<td>verbatim</td>
+</tr>
+<tr>
+<td>E6</td>
+<td>FP8: matmul throughput doubles, exp unchanged</td>
+<td>§3.1, §2.2</td>
+<td>verbatim</td>
+</tr>
+<tr>
+<td>E7</td>
+<td>FA-2 ≈ 35% utilization on H100 vs GEMM 80–90%</td>
+<td>Abstract, §1</td>
+<td>verbatim</td>
+</tr>
+<tr>
+<td>E8</td>
+<td>Part of FA-2&#x27;s gap is non-Hopper instructions</td>
+<td>§1 &quot;Partially ... not using Hopper-specific instructions&quot;</td>
+<td></td>
+</tr>
+<tr>
+<td>E9</td>
+<td>TMA async copy; WGMMA async, sources from SMEM</td>
+<td>§2.2</td>
+<td></td>
+</tr>
+<tr>
+<td>E10</td>
+<td>Producer warpgroup only issues loads into s-stage circular SMEM buffer; consumers compute; setmaxnreg register reallocation</td>
+<td>§3.1, Alg. 1</td>
+<td></td>
+</tr>
+<tr>
+<td>E11</td>
+<td>Pingpong: 570 → 620–640 TFLOPs/s (FP16 fwd, d=128, seqlen 8192)</td>
+<td>§3.1</td>
+<td>verbatim</td>
+</tr>
+<tr>
+<td>E12</td>
+<td>2-stage intra-warpgroup pipelining; extra registers for S_next</td>
+<td>§3.2, Alg. 2</td>
+<td></td>
+</tr>
+<tr>
+<td>E13</td>
+<td>Ablation 661 (both) / 582 (no GEMM-softmax pipelining) / 570 (no warp specialization); batch 4, seqlen 8448, 16 heads, d=128</td>
+<td>Table 2, §4.2</td>
+<td>verbatim</td>
+</tr>
+<tr>
+<td>E14</td>
+<td>FP8 2× throughput per SM vs FP16</td>
+<td>§2.2</td>
+<td></td>
+</tr>
+<tr>
+<td>E15</td>
+<td>e4m3: 3 mantissa bits; outliers; per-tensor scaling baseline</td>
+<td>§3.3</td>
+<td></td>
+</tr>
+<tr>
+<td>E16</td>
+<td>Block quantization: one scale per block</td>
+<td>§3.3</td>
+<td></td>
+</tr>
+<tr>
+<td>E17</td>
+<td>Incoherent processing: Q, K × random orthogonal M (Hadamard × random ±1 diagonal), (QM)(KM)ᵀ = QKᵀ, O(d log d)</td>
+<td>§3.3</td>
+<td></td>
+</tr>
+<tr>
+<td>E18</td>
+<td>RMSE FP8: baseline 2.4e-2, FA-3 9.1e-3, no block quant 9.3e-3, no incoherent processing 2.4e-2 → 2.6×</td>
+<td>Table 3, §4.3</td>
+<td>verbatim</td>
+</tr>
+<tr>
+<td>E19</td>
+<td>&quot;Rotation does most of the work&quot;</td>
+<td>Derived from E18 (removing rotation returns to 2.4e-2; removing block quant only 9.3e-3)</td>
+<td></td>
+</tr>
+<tr>
+<td>E20</td>
+<td>Test data N(0,1) + N(0,100)·Bernoulli(0.001)</td>
+<td>§4.3</td>
+<td>synthetic</td>
+</tr>
+<tr>
+<td>E21</td>
+<td>FP16 RMSE: baseline 3.2e-4, FA-2 1.9e-4, FA-3 1.9e-4 (1.7× lower)</td>
+<td>Table 3, §4.3</td>
+<td></td>
+</tr>
+<tr>
+<td>E22</td>
+<td>1.5–2.0× fwd, 1.5–1.75× bwd vs FA-2; up to 740 TFLOPs/s, 75%</td>
+<td>§4.1, Abstract</td>
+<td></td>
+</tr>
+<tr>
+<td>E23</td>
+<td>FA-3 beats cuDNN from 1k up; cuDNN faster at 512 (Fig. 5c: 497 vs 467)</td>
+<td>§4.1, Fig. 5c</td>
+<td></td>
+</tr>
+<tr>
+<td>E24</td>
+<td>FP8 kernel not persistent → behind cuDNN FP8 at small seqlen and causal</td>
+<td>fn 2, fn 10</td>
+<td></td>
+</tr>
+<tr>
+<td>E25</td>
+<td>Open: inference optimization, persistent FP8 kernel, low-precision effects in large-scale training</td>
+<td>§5</td>
+<td></td>
+</tr>
+<tr>
+<td>E26</td>
+<td>FP8 measured for forward pass only</td>
+<td>§4.1 &quot;We also measure the runtime for FP8 for the forward pass&quot;</td>
+<td></td>
+</tr>
+</tbody></table></div>
+<h2>Not claimed</h2>
+<ul>
+<li>No claim the 740 TFLOPs/s and 648 TFLOPs/s are the same setting (740 is paper&#x27;s headline across settings; Fig. 5e shows up to 756 at d=256).</li>
+<li>No end-to-end training speedups (the paper reports none).</li>
+<li>&quot;What comes after Hopper&quot; is a channel tease, not a paper claim.</li>
+</ul>
+    </article>
+  </div>
+</body>
+</html>

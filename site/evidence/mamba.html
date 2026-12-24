@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence ledger: Mamba (arXiv 2312.00752v2) · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">mamba</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Evidence ledger: Mamba (arXiv 2312.00752v2)</h1>
+    </div>
+    <article class="content">
+      <p>Source: Albert Gu and Tri Dao, &quot;Mamba: Linear-Time Sequence Modeling with Selective State Spaces&quot;, <a href="https://arxiv.org/abs/2312.00752" target="_blank" rel="noopener">https://arxiv.org/abs/2312.00752</a> (v2, 31 May 2024; local copy <code>source/mamba.pdf</code>, text <code>source/flat.txt</code>).</p>
+<div class="table-wrap"><table><thead><tr>
+<th>#</th>
+<th>Claim on screen / in narration</th>
+<th>Source</th>
+<th>Kind</th>
+</tr></thead><tbody>
+<tr>
+<td>E1</td>
+<td>Throughput, A100 80GB PCIe, prompt 2,048, generate 128, batch 1–128: Mamba-1.4B 140, 247, 441, 744, 1089, 1445, 1688, 1814; Transformer-1.3B 79, 132, 199, 265, 323, 364, OOM, OOM</td>
+<td>Fig. 8 right, App. E.5</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>Mamba-6.9B (untrained) 58 … 515; Transformer-6.7B 46, 66, 91, 109, 120, OOM at 32</td>
+<td>Fig. 8 right, App. E.5</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E3</td>
+<td>1,814 / 364 ≈ 5.0×; batch 1: 140 / 79 ≈ 1.8×; 6.9B: 515 / 120 ≈ 4.3×</td>
+<td>Fig. 8</td>
+<td>our arithmetic</td>
+</tr>
+<tr>
+<td>E4</td>
+<td>Transformer baseline = standard Hugging Face transformers implementation (GPT-3 architecture); 3 runs averaged</td>
+<td>App. E.5</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E5</td>
+<td>Recurrent inference: constant time per step, no cache of previous elements</td>
+<td>Sec. 1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E6</td>
+<td>Sequence modeling as compression; attention does not compress (KV cache); recurrent models have finite state</td>
+<td>Sec. 3.1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E7</td>
+<td>S4: h_t = Ā h_(t−1) + B̄ x_t, y_t = C h_t; LTI → convolution y = x ∗ K</td>
+<td>Sec. 2, Eq. 2–3</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E8</td>
+<td>Prior SSMs successful on audio/vision, less effective on text</td>
+<td>Sec. 1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E9</td>
+<td>Selective copying: random spacing; Table 1: S4 (no gate) 18.3, S6 (no gate) 97.0, H3+S4 57.0, H3+Hyena 30.1, H3+S6 99.7, Mamba+S4 56.4, Mamba+Hyena 28.4, Mamba+S6 99.8</td>
+<td>Sec. 4.1.1, Table 1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E10</td>
+<td>Selection: Δ, B, C functions of input (Linear projections, softplus for Δ); time-varying</td>
+<td>Sec. 3.2, Alg. 2</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E11</td>
+<td>Theorem 1 (N = 1, A = −1, B = 1): g_t = σ(Linear(x_t)), h_t = (1 − g_t) h_(t−1) + g_t x_t</td>
+<td>Sec. 3.5, Theorem 1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E12</td>
+<td>Expanded state (B, L, D, N); fused kernel loads Δ, A, B, C into SRAM, discretizes and scans there, writes (B, L, D) output; parallel scan; recomputation in backward</td>
+<td>Sec. 3.3.2</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E13</td>
+<td>Scan 20–40× faster than standard PyTorch scan; faster than FlashAttention-2 beyond 2K; core op only (excludes projections)</td>
+<td>Sec. 4.5, Fig. 8 left, App. E.5</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E14</td>
+<td>Training memory comparable to Transformer with FlashAttention-2 (e.g. batch 32: 34.5 GB vs 38.2 GB, 125M models)</td>
+<td>Table 15</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E15</td>
+<td>Mamba block: H3 + gated MLP merged, expand E = 2, short conv, SiLU, selective SSM, gate, output projection; two blocks ≈ 12D² ≈ one Transformer layer</td>
+<td>Sec. 3.4, Fig. 3</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E16</td>
+<td>Δ most important selective parameter</td>
+<td>Sec. 4.6.2, Table 7</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E17</td>
+<td>State size N 1 → 16 with selective B, C: perplexity 9.73 → 8.71, params 367.1M → 371.5M (~1.2%); constant B, C: 9.88 → 9.81</td>
+<td>Table 10</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E18</td>
+<td>Induction heads: trained at 256, tested 64 … 1,048,576; Mamba perfect throughout (4,000×); others ≤ 2×</td>
+<td>Sec. 4.1.2, Table 11</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E19</td>
+<td>Table 3, same 300B Pile tokens and tokenizer: average accuracy Pythia-2.8B 59.1, RWKV-3B 59.6, Pythia-6.9B 61.7, Mamba-2.8B 63.3 (6 accuracy tasks)</td>
+<td>Table 3</td>
+<td>paper / our count of columns</td>
+</tr>
+<tr>
+<td>E20</td>
+<td>Scaling laws 125M–1.3B: matches Transformer++</td>
+<td>Sec. 4.2.1, Fig. 4</td>
+<td>paper (not shown numerically)</td>
+</tr>
+<tr>
+<td>E21</td>
+<td>SC09 FID: SaShiMi 1.99, Mamba (6.1M) 0.94</td>
+<td>Table 4</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E22</td>
+<td>DNA Great Apes: improves with context up to 1M</td>
+<td>Fig. 6, Sec. 1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E23</td>
+<td>Limitations: evaluated below 7B; selection may impede continuous modalities; downstream affordances unknown</td>
+<td>Sec. 5</td>
+<td>paper</td>
+</tr>
+</tbody></table></div>
+<h2>Schematic content (labelled or obvious)</h2>
+<ul>
+<li>Ch1 KV-cache vs state cells; Ch2 selective-copy sequence; Ch3 gate panels; Ch4 HBM/SRAM diagram; Ch5 block diagram.</li>
+</ul>
+    </article>
+  </div>
+</body>
+</html>

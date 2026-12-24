@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EVIDENCE — Quiet-STaR: Language Models Can Teach Themselves to Think Before Speaking · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">quietstar</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>EVIDENCE — Quiet-STaR: Language Models Can Teach Themselves to Think Before Speaking</h1>
+    </div>
+    <article class="content">
+      <p>Zelikman, Harik, Shao, Jayasiri, Haber, Goodman (Stanford University; Notbad AI Inc). arXiv 2403.09629v2 (2024).</p>
+<p>Source: <code>source/paper.pdf</code> (26 pages), text in <code>source/flat.txt</code>.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Claim</th>
+<th>Source</th>
+<th>Note</th>
+</tr></thead><tbody>
+<tr>
+<td>Zero-shot GSM8K 5.9% → 10.9%, CommonsenseQA 36.3% → 47.2%, Mistral 7B, continued training on OpenWebMath</td>
+<td>Abstract, Sec. 1, 5.1</td>
+<td>Sec. 5.1 states the same gains as &quot;+5.0%&quot; and &quot;+10.9%&quot;</td>
+</tr>
+<tr>
+<td>No fine-tuning on these tasks</td>
+<td>Abstract, Sec. 5.1</td>
+<td>Narration says &quot;never fine tuned on that benchmark&quot;; we avoid claiming OpenWebMath contains no math problems</td>
+</tr>
+<tr>
+<td>STaR: sample rationales, keep those reaching the right answer, train, repeat</td>
+<td>Sec. 1</td>
+<td></td>
+</tr>
+<tr>
+<td>QA datasets need curation and cover only a subset of reasoning; reasoning implicit in text (proof steps)</td>
+<td>Abstract, Sec. 1</td>
+<td>Proof example on screen is illustrative, labelled</td>
+</tr>
+<tr>
+<td>Objective: thoughts that make future text more likely; think, talk, learn</td>
+<td>Sec. 3, 4.1, Fig. 1</td>
+<td></td>
+</tr>
+<tr>
+<td>Learned start/end-of-thought tokens initialized to the em dash embedding</td>
+<td>Sec. 4.4.1</td>
+<td></td>
+</tr>
+<tr>
+<td>Naive approach needs a separate forward pass per token; diagonal attention mask parallelizes</td>
+<td>Sec. 4.2, Fig. 3</td>
+<td>&quot;256 tokens per sample&quot; from App. A</td>
+</tr>
+<tr>
+<td>Each thought token attends to preceding text, its own earlier thought tokens, itself; not other thoughts</td>
+<td>Sec. 4.2, Fig. 3</td>
+<td></td>
+</tr>
+<tr>
+<td>Thoughts initially out of distribution; mixing head interpolates with/without-thought logits</td>
+<td>Sec. 4.3</td>
+<td></td>
+</tr>
+<tr>
+<td>Mixing head: 3-layer MLP, inputs end-of-thought hidden state and original token hidden state, scalar output</td>
+<td>Sec. 4.3, App. A</td>
+<td></td>
+</tr>
+<tr>
+<td>Multiple thoughts per token; reward = log p of true next tokens minus the average over thoughts</td>
+<td>Sec. 4.4.3</td>
+<td>Example scores on screen are illustrative, labelled</td>
+</tr>
+<tr>
+<td>Negative rewards excluded for stability</td>
+<td>Sec. 4.4.3</td>
+<td></td>
+</tr>
+<tr>
+<td>Teacher forcing for future tokens (non-myopic loss)</td>
+<td>Sec. 4.4.2, Fig. 4</td>
+<td></td>
+</tr>
+<tr>
+<td>Predicting more than one token ahead: +0.3% GSM8K, +3.1% CommonsenseQA</td>
+<td>App. D</td>
+<td>Shown as points</td>
+</tr>
+<tr>
+<td>Training on 8 × H100 80GB</td>
+<td>App. A</td>
+<td></td>
+</tr>
+<tr>
+<td>Gains grow with thought length</td>
+<td>Sec. 5.1, Fig. 2</td>
+<td></td>
+</tr>
+<tr>
+<td>C4: GSM8K 5.9 → 8.1, CQA 36.3 → 42.6 (16 thought tokens, 4 ahead)</td>
+<td>Sec. 5.1</td>
+<td></td>
+</tr>
+<tr>
+<td>Pause tokens (Goyal et al. 2023): CQA 26.9 → 28.8</td>
+<td>Sec. 5.1</td>
+<td>Different model; they also fine-tune on tasks</td>
+</tr>
+<tr>
+<td>Most tokens barely change; hard tokens improve disproportionately</td>
+<td>Sec. 5.2, Fig. 7</td>
+<td></td>
+</tr>
+<tr>
+<td>Helps tokens where recall is useful: theorem names, next proof step</td>
+<td>Sec. 5.2, Fig. 8</td>
+<td></td>
+</tr>
+<tr>
+<td>Magnesium nitride thought example</td>
+<td>Sec. 5.4</td>
+<td>Thought text quoted, shortened</td>
+</tr>
+<tr>
+<td>CoT maj@8 on GSM8K 40.6 → 47.7, 128 items, 8-thought-token model, temperature 0.7</td>
+<td>Sec. 5.3, Fig. 5</td>
+<td></td>
+</tr>
+<tr>
+<td>One 7B model; training from scratch untested; large overhead; no dynamic when-to-think</td>
+<td>Sec. 6</td>
+<td></td>
+</tr>
+<tr>
+<td>Some curves eventually deteriorate</td>
+<td>Sec. 5.1</td>
+<td></td>
+</tr>
+</tbody></table></div>
+    </article>
+  </div>
+</body>
+</html>

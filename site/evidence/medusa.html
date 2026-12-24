@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Medusa — Evidence ledger · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">medusa</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Medusa — Evidence ledger</h1>
+    </div>
+    <article class="content">
+      <p>Source: Cai, Li, Geng, Peng, Lee, Chen, Dao. *Medusa: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads*. ICML 2024 (PMLR 235). arXiv 2401.10774v3. Local: <code>source/paper.pdf</code>, <code>source/flat.txt</code>.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>#</th>
+<th>Claim</th>
+<th>Source</th>
+<th>Status</th>
+</tr></thead><tbody>
+<tr>
+<td>E1</td>
+<td>Vicuna-7B baseline ≈ 45 tok/s, Medusa-2 ≈ 129 tok/s</td>
+<td>Fig. 3a, <strong>read from figure</strong> (bars ≈ 45.5 / ≈ 129); labelled &quot;figure-read&quot;</td>
+<td>figure</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>2.83× (Vicuna-7B Medusa-2); 2.18× Medusa-1; 13B 2.33× / 2.83×</td>
+<td>Fig. 3a printed labels, Sec. 3.1 text</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E3</td>
+<td>MT-Bench quality 6.17 baseline, 5.925 direct fine-tune, 6.23 Medusa-1, 6.18 Medusa-2</td>
+<td>Table 2</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E4</td>
+<td>Medusa-1 ≈ 5 h on one A100 PCIe, 60k ShareGPT samples (Vicuna-7B)</td>
+<td>Sec. 2.2.1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E5</td>
+<td>Authors; Princeton, Together AI, UIUC, CMU, UConn; ICML 2024</td>
+<td>title page</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E6</td>
+<td>Decoding memory-bandwidth bound; each pass moves full weights from HBM for one token</td>
+<td>Abstract, Sec. 1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E7</td>
+<td>Draft model pre-training: 275 A100 GPU-hours (Miao et al.); serving two models is hard (Chen et al.)</td>
+<td>Sec. 2.1.1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E8</td>
+<td>Speculative decoding with open drafts: 1.47× / 1.56× / 1.60× (7B/13B/33B)</td>
+<td>Table 1, App. D</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E9</td>
+<td>Head k predicts t+k+1; one FFN + residual + SiLU; W₂ init = LM head, W₁ = 0</td>
+<td>Sec. 2.1.1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E10</td>
+<td>Loss weights λ_k = 0.8^k; 5 heads sufficient</td>
+<td>Eq. 1, Sec. 2.2.3, App. B.2</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E11</td>
+<td>Fig. 2 example: top-2 × top-3 = 6 candidates; new tokens Σ_k Π s_i = 2 + 6 = 8</td>
+<td>Sec. 2.1.2, Fig. 2</td>
+<td>paper (8 = formula)</td>
+</tr>
+<tr>
+<td>E12</td>
+<td>Tree mask: each token attends only to predecessors; positional indices adjusted; no batch increase</td>
+<td>Sec. 2.1.2</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E13</td>
+<td>Example tokens &quot;It/I&quot;, &quot;is/&#x27;/the&quot;</td>
+<td>Fig. 1 (example prompt)</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E14</td>
+<td>Typical acceptance: p &gt; min(ε, δ·exp(−H)); first token greedy, always accepted; longest accepted prefix</td>
+<td>Sec. 2.3.1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E15</td>
+<td>Optimised tree: greedy by per-head top-i accuracy; 64-node sparse tree beats 256-node dense trees; bigger trees lose speed</td>
+<td>Sec. 2.3.3, Sec. 3.3.1, Fig. 4, App. C</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E16</td>
+<td>Speedup = acceleration rate ÷ overhead; Vicuna-7B 3.47 ÷ 1.22 = 2.84 ≈ 2.83</td>
+<td>App. B.1, Table 1 (division = <strong>our arithmetic</strong>)</td>
+<td>paper + computed</td>
+</tr>
+<tr>
+<td>E17</td>
+<td>Medusa-1: frozen backbone, can be quantized (4-bit in experiments)</td>
+<td>Sec. 2.2.1, App. B.3</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E18</td>
+<td>Medusa-2 recipe: combined loss, differential LR (heads 4×), heads warmup</td>
+<td>Sec. 2.2.2, App. B.2</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E19</td>
+<td>Self-distillation; LoRA-off teacher; used for Zephyr-7B, Vicuna-33B</td>
+<td>Sec. 2.3.2, 3.2</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E20</td>
+<td>Table 1 Medusa-2: 7B 2.83, Zephyr 2.66, 13B 2.83, 33B 2.35; quality Δ +0.01, −0.07, −0.14, +0.05</td>
+<td>Table 1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E21</td>
+<td>Categories: 2.58, 2.58, 2.70, 2.72, 2.77, 3.01, 3.29, 3.62</td>
+<td>Fig. 3b labels</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E22</td>
+<td>Ladder ≈ 1.5× → 1.9× → 2.2× → 2.8×</td>
+<td>Table 3</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E23</td>
+<td>Batch size 1 focus; TensorRT and HF TGI support</td>
+<td>Sec. 1, Sec. 4</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E24</td>
+<td>&quot;Bigger batches leave less spare compute&quot;</td>
+<td><strong>our reasoning</strong> from the memory-bound argument (App. G models batch effects); shown as fine print</td>
+<td>reasoning</td>
+</tr>
+</tbody></table></div>
+<h2>Honesty notes</h2>
+<ul>
+<li>Tokens/s in the hook are read from Fig. 3a and labelled; the 2.83× multiplier is printed in the paper.</li>
+<li>Speculative decoding baseline uses open-source drafts chosen by the authors (App. D), not the original proprietary setups.</li>
+<li>Typical acceptance trades exact distribution matching for speed; stated in ch5/ch8.</li>
+<li>All bar charts use one linear scale starting at 0.</li>
+</ul>
+    </article>
+  </div>
+</body>
+</html>

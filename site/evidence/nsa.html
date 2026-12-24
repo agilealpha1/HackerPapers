@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence ledger: Native Sparse Attention (arXiv 2502.11089v2) · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">nsa</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Evidence ledger: Native Sparse Attention (arXiv 2502.11089v2)</h1>
+    </div>
+    <article class="content">
+      <p>Source: Yuan et al., &quot;Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention&quot;, DeepSeek-AI / Peking University / University of Washington, <a href="https://arxiv.org/abs/2502.11089" target="_blank" rel="noopener">https://arxiv.org/abs/2502.11089</a> (local copy <code>source/nsa.pdf</code>, text <code>source/flat.txt</code>).</p>
+<div class="table-wrap"><table><thead><tr>
+<th>#</th>
+<th>Claim on screen / in narration</th>
+<th>Source</th>
+<th>Kind</th>
+</tr></thead><tbody>
+<tr>
+<td>E1</td>
+<td>Decoding memory access per step at 64K: full attention 65,536 tokens, NSA 5,632 → expected speedup 11.6×</td>
+<td>Table 4</td>
+<td>paper (memory-volume estimate, not timed)</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>Same table: 8K 8,192 vs 2,048 (4×), 16K 16,384 vs 2,560 (6.4×), 32K 32,768 vs 3,584 (9.1×)</td>
+<td>Table 4</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E3</td>
+<td>Attention ≈ 70–80% of total latency when decoding 64K contexts</td>
+<td>Sec. 1</td>
+<td>paper (theoretical estimate)</td>
+</tr>
+<tr>
+<td>E4</td>
+<td>Phase-restricted sparsity (H2O decode-only, MInference prefill-only); with GQA, per-head selection (Quest) loads the union of selections</td>
+<td>Sec. 2.1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E5</td>
+<td>Top 20% of attention covers only 70% of total attention scores</td>
+<td>Sec. 2.2, citing Chen et al. 2024b (MagicPIG)</td>
+<td>cited</td>
+</tr>
+<tr>
+<td>E6</td>
+<td>Clustering (ClusterKV) and SimHash (MagicPIG) selection are non-differentiable; token-granular selection (HashAttention) blocks FlashAttention-style access</td>
+<td>Sec. 2.2</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E7</td>
+<td>Three branches: compression (block l, stride d, learnable MLP φ with intra-block position encoding), selection (top-n blocks of size l′), sliding window w; outputs combined by gates from an MLP + sigmoid</td>
+<td>Sec. 3.2–3.3, Eq. 5, 7</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E8</td>
+<td>Hyperparameters l = 32, d = 16, l′ = 64, n = 16 (incl. 1 initial + 2 local blocks), w = 512</td>
+<td>Sec. 4.1, Sec. 5</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E9</td>
+<td>64K breakdown ≈ 4,096 compressed + 16×64 = 1,024 selected + 512 window = 5,632 (our arithmetic; matches Table 4)</td>
+<td>Sec. 5.2, Table 4</td>
+<td>our arithmetic</td>
+</tr>
+<tr>
+<td>E10</td>
+<td>Independent keys/values per branch to prevent shortcut learning</td>
+<td>Sec. 3.3.3</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E11</td>
+<td>Selection scores derived from compression attention scores; summed over heads in a GQA group so all heads share blocks</td>
+<td>Eq. 8–10</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E12</td>
+<td>Kernel: load all query heads of a GQA group at one position into SRAM, fetch contiguous KV blocks once, query/output loops on Triton grid</td>
+<td>Sec. 3.4, Fig. 3</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E13</td>
+<td>27B total / 3B active MoE, 30 layers, hidden 2560, GQA 4 groups, 64 heads (16 per group), d_q = d_k = 192, d_v = 128, 72 routed + 2 shared experts, top-6</td>
+<td>Sec. 4.1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E14</td>
+<td>270B tokens at 8K, then continued training + SFT at 32K with YaRN; both trained to full convergence</td>
+<td>Sec. 4.1 (Sec. 1 says 260B: inconsistency, shown on screen)</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E15</td>
+<td>NSA training loss consistently below full attention</td>
+<td>Fig. 4</td>
+<td>paper (curve shown schematically)</td>
+</tr>
+<tr>
+<td>E16</td>
+<td>Table 1: average 0.456 vs 0.443; GSM8K 0.520 vs 0.486; MMLU 0.565 vs 0.567; MBPP 0.466 vs 0.482; NSA ahead on 7 of 9 (MMLU-PRO, CMMLU, BBH, GSM8K, MATH, DROP, HumanEval)</td>
+<td>Table 1</td>
+<td>paper / our count</td>
+</tr>
+<tr>
+<td>E17</td>
+<td>Needle-in-a-haystack: perfect retrieval at all positions, 64K context</td>
+<td>Fig. 5, Sec. 4.3</td>
+<td>paper (grid drawn schematically)</td>
+</tr>
+<tr>
+<td>E18</td>
+<td>LongBench average: NSA 0.469, Full 0.437, Exact-Top 0.423, Quest 0.392, InfLLM 0.383, H2O 0.303; HPQ 0.437 vs 0.350</td>
+<td>Table 2</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E19</td>
+<td>AIME 24 after SFT on 10B tokens of 32K R1-distilled math traces, 16 samples, T = 0.7: 8K 0.121 vs 0.046; 16K 0.146 vs 0.092</td>
+<td>Sec. 4.3, Table 3</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E20</td>
+<td>Forward kernel speedup vs Triton FlashAttention-2: 2.1×, 3.8×, 6.3×, 9.0× at 8K–64K</td>
+<td>Fig. 6</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E21</td>
+<td>Backward: 1.1×, 2.0×, 3.4×, 6.0×</td>
+<td>Fig. 6</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E22</td>
+<td>Efficiency measured on 8-GPU A100 system, g = 4, h = 16</td>
+<td>Sec. 5</td>
+<td>paper</td>
+</tr>
+</tbody></table></div>
+<h2>Schematic content (labelled on screen)</h2>
+<ul>
+<li>Ch2 attention-weight bars, per-head block picks; Ch3 one cell ≈ 1K tokens; Ch4 HBM/SRAM diagram; Ch5 loss curve shapes (Fig. 4 schematic); Ch6 needle grid layout.</li>
+</ul>
+<h2>Caveats stated in the video</h2>
+<ul>
+<li>11.6× decode is a memory-traffic estimate; kernel speedups are attention-only, Triton vs Triton FA-2, A100; one model size, one run per arm; low absolute AIME; small gains at 8K; 260B vs 270B tokens.</li>
+</ul>
+    </article>
+  </div>
+</body>
+</html>

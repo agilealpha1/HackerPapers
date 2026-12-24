@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EVIDENCE — ReAct: Synergizing Reasoning and Acting in Language Models · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">react</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>EVIDENCE — ReAct: Synergizing Reasoning and Acting in Language Models</h1>
+    </div>
+    <article class="content">
+      <p>Yao, Zhao, Yu, Du, Shafran, Narasimhan, Cao (Princeton University; Google Research, Brain team), ICLR 2023, arXiv 2210.03629v3.</p>
+<p>Source: <code>source/paper.pdf</code> (33 pages), text in <code>source/flat.txt</code>.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Claim</th>
+<th>Source</th>
+<th>Note</th>
+</tr></thead><tbody>
+<tr>
+<td>ALFWorld success: BUTLER 37 (best of 8), Act 45 (best of 6), ReAct 71 (best of 6), ReAct worst trial 48, ReAct-IM 53</td>
+<td>Table 3, Sec. 4</td>
+<td></td>
+</tr>
+<tr>
+<td>BUTLER trained on 10⁵ expert trajectories per task type; 134 unseen games; prompts permute 2 of 3 annotated trajectories</td>
+<td>Sec. 4</td>
+<td></td>
+</tr>
+<tr>
+<td>Pepper shaker / drawer task</td>
+<td>Fig. 1(2)</td>
+<td></td>
+</tr>
+<tr>
+<td>CoT is a &quot;static black box&quot;; hallucination and error propagation</td>
+<td>Sec. 1</td>
+<td></td>
+</tr>
+<tr>
+<td>Acting agents lack abstract reasoning / working memory</td>
+<td>Sec. 1</td>
+<td></td>
+</tr>
+<tr>
+<td>Reasoning and acting studied as separate topics</td>
+<td>Abstract</td>
+<td></td>
+</tr>
+<tr>
+<td>Â = A ∪ L; thoughts don&#x27;t affect the environment</td>
+<td>Sec. 2</td>
+<td></td>
+</tr>
+<tr>
+<td>Wikipedia API: search (first 5 sentences or 5 similar), lookup (Ctrl+F), finish; deliberately weak</td>
+<td>Sec. 3.1</td>
+<td>Ch3 trace is illustrative (generic X/Y/Z)</td>
+</tr>
+<tr>
+<td>PaLM-540B; 6 (HotpotQA) and 3 (Fever) exemplars; question-only setup</td>
+<td>Sec. 3.1–3.2</td>
+<td></td>
+</tr>
+<tr>
+<td>Table 1: Fever CoT 56.3, Act 58.9, ReAct 60.9; HotpotQA CoT 29.4, Act 25.7, ReAct 27.4; CoT-SC 33.4 / 60.4; ReAct→CoT-SC 35.1; CoT-SC→ReAct 64.6; SoTA 67.5 / 89.5</td>
+<td>Table 1</td>
+<td></td>
+</tr>
+<tr>
+<td>Table 2: 200 trajectories; hallucination CoT 56% vs ReAct 0% of failures; ReAct reasoning error 47%, search error 23%</td>
+<td>Table 2, Sec. 3.3</td>
+<td></td>
+</tr>
+<tr>
+<td>Fallback rules: 7 / 5 steps; majority &lt; n/2</td>
+<td>Sec. 3.2</td>
+<td></td>
+</tr>
+<tr>
+<td>ALFWorld: &gt;50 locations, &gt;50 expert steps; sparse thoughts</td>
+<td>Sec. 4</td>
+<td>Ch6 trace is illustrative</td>
+</tr>
+<tr>
+<td>WebShop: 1.18M products, 12k instructions, 500 test; nightstand example; SR IL 29.1, IL+RL 28.7, Act 30.1, ReAct 40.0, human expert 59.6</td>
+<td>Sec. 4, Table 4</td>
+<td></td>
+</tr>
+<tr>
+<td>Fine-tuning on 3,000 trajectories: 8B ReAct &gt; all 62B prompting; 62B ReAct &gt; all 540B prompting</td>
+<td>Sec. 3.3, Fig. 3</td>
+<td></td>
+</tr>
+<tr>
+<td>Repetitive loops; greedy decoding suspected</td>
+<td>Sec. 3.3, footnote 4</td>
+<td></td>
+</tr>
+<tr>
+<td>&quot;Template for many LLM agents&quot;</td>
+<td>Our framing</td>
+<td></td>
+</tr>
+</tbody></table></div>
+    </article>
+  </div>
+</body>
+</html>

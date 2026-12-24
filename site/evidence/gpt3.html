@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EVIDENCE — Language Models are Few-Shot Learners (GPT-3) · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">gpt3</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>EVIDENCE — Language Models are Few-Shot Learners (GPT-3)</h1>
+    </div>
+    <article class="content">
+      <p>Brown, Mann, Ryder, Subbiah, Kaplan, Dhariwal, Neelakantan, Shyam, Sastry, Askell, Agarwal, Herbert-Voss, Krueger, Henighan, Child, Ramesh, Ziegler, Wu, Winter, Hesse, Chen, Sigler, Litwin, Gray, Chess, Clark, Berner, McCandlish, Radford, Sutskever, Amodei (31 authors, OpenAI). arXiv 2005.14165 (NeurIPS 2020).</p>
+<p>Source: <code>source/paper.pdf</code> (75 pages), text in <code>source/flat.txt</code>.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Claim</th>
+<th>Source</th>
+<th>Note</th>
+</tr></thead><tbody>
+<tr>
+<td>LAMBADA: SOTA 68.0 (Turing-NLG), GPT-3 zero-shot 76.2, one-shot 72.5, few-shot 86.4</td>
+<td>Table 3.2, Fig. 3.2</td>
+<td>&quot;over 18 points&quot; = 86.4 − 68.0</td>
+</tr>
+<tr>
+<td>Fill-in-the-blank example (Alice/Bob, George/baseball)</td>
+<td>Sec. 3.1.2</td>
+<td></td>
+</tr>
+<tr>
+<td>Zero/one/few-shot definitions; K typically 10–100; context 2,048 tokens; no gradient updates</td>
+<td>Sec. 2, Fig. 2.1</td>
+<td>Translation example cards from Fig. 2.1</td>
+</tr>
+<tr>
+<td>&quot;In-context learning&quot; term</td>
+<td>Sec. 1</td>
+<td></td>
+</tr>
+<tr>
+<td>8 sizes 125M–175B; 96 layers, 96 heads, d_model 12,288; GPT-2 architecture with alternating sparse attention</td>
+<td>Table 2.1, Sec. 2.1</td>
+<td></td>
+</tr>
+<tr>
+<td>All models trained on 300B tokens; V100 GPUs</td>
+<td>Table 2.1, Sec. 2.3</td>
+<td></td>
+</tr>
+<tr>
+<td>3.14 × 10²³ FLOPs, 3.64 × 10³ petaflop/s-days for 175B</td>
+<td>Table D.1</td>
+<td></td>
+</tr>
+<tr>
+<td>Data mix: CC 410B / 60% / 0.44 epochs; WebText2 19B / 22% / 2.9; Books1 12B / 8% / 1.9; Books2 55B / 8% / 0.43; Wikipedia 3B / 3% / 3.4</td>
+<td>Table 2.2</td>
+<td>&quot;Books 16%&quot; = 8 + 8</td>
+</tr>
+<tr>
+<td>Filtering bug left some test overlaps; retraining infeasible</td>
+<td>Sec. 2.2</td>
+<td></td>
+</tr>
+<tr>
+<td>TriviaQA 64.3 / 68.0 / 71.2; T5-11B closed-book fine-tuned 50.1; RAG 68.0</td>
+<td>Table 3.3</td>
+<td>Few-shot scored on the wiki-split test server, noted on screen</td>
+</tr>
+<tr>
+<td>Arithmetic few-shot: 2D+ 100.0, 3D+ 80.4, 4D+ 25.5, 5D+ 9.3, 2Dx 29.2; 2,000 problems per task</td>
+<td>Table 3.9, Sec. 3.9.1</td>
+<td></td>
+</tr>
+<tr>
+<td>13B solves 2-digit addition/subtraction only half the time</td>
+<td>Sec. 3.9.1</td>
+<td></td>
+</tr>
+<tr>
+<td>News detection: ~86% on control (deliberately bad), ~52% on GPT-3 175B; ~200-word articles</td>
+<td>Table 3.11</td>
+<td></td>
+</tr>
+<tr>
+<td>SuperGLUE few-shot 71.8; BERT-Large fine-tuned 69.0; fine-tuned SOTA 89.0; 32 examples per task</td>
+<td>Table 3.8, Sec. 3.7</td>
+<td></td>
+</tr>
+<tr>
+<td>WiC few-shot 49.4 (random chance)</td>
+<td>Sec. 3.7</td>
+<td></td>
+</tr>
+<tr>
+<td>ANLI: models smaller than GPT-3 ≈ 33% (chance) even few-shot</td>
+<td>Sec. 3.8</td>
+<td></td>
+</tr>
+<tr>
+<td>Bidirectional models may help comparison tasks (authors&#x27; conjecture)</td>
+<td>Sec. 5</td>
+<td></td>
+</tr>
+<tr>
+<td>Clean-subset re-evaluation: most benchmarks changed negligibly, some flagged</td>
+<td>Sec. 4</td>
+<td></td>
+</tr>
+<tr>
+<td>Repetition, loss of coherence, common-sense physics weakness; expensive to train and serve</td>
+<td>Sec. 5</td>
+<td></td>
+</tr>
+</tbody></table></div>
+    </article>
+  </div>
+</body>
+</html>

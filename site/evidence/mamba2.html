@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mamba-2 explainer: evidence ledger · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">mamba2</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Mamba-2 explainer: evidence ledger</h1>
+    </div>
+    <article class="content">
+      <p>Source: Tri Dao* and Albert Gu* (alphabetical). *Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality.* arXiv 2405.21060v1, 31 May 2024 (<code>source/paper.pdf</code>, <code>source/flat1.txt</code>). Princeton University, Carnegie Mellon University. Venue ICML 2024: not printed in this arXiv PDF; stated from the proceedings listing.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>#</th>
+<th>Claim</th>
+<th>Location</th>
+<th>Value</th>
+</tr></thead><tbody>
+<tr>
+<td>E1</td>
+<td>Mamba-2-2.7B (Pile, 300B tokens) avg 60.2, Pile ppl 6.09; Pythia-6.9B avg 58.3, ppl 6.51</td>
+<td>Table 1, Table 10</td>
+<td>exact; average is over 7 accuracy columns (our check: 60.21, 58.34)</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>&quot;Mamba-2 2.7B … outperforms Mamba-2.8B, Pythia-2.8B and even Pythia-6.9B trained on the same dataset&quot;</td>
+<td>Sec. 1</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E3</td>
+<td>SSD core layer 2–8× faster than Mamba&#x27;s optimized selective scan</td>
+<td>Abstract, Sec. 1, Fig. 10</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E4</td>
+<td>Authors, affiliations</td>
+<td>p.1</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E5</td>
+<td>Attention: quadratic training, cache linear in length; SSM: linear training, constant state</td>
+<td>Sec. 1</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E6</td>
+<td>Recurrence h_t = A_t h_{t−1} + B_t x_t, y_t = C_tᵀ h_t</td>
+<td>Eq. 2</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E7</td>
+<td>Selective scan cannot use matmul units; SSD uses them</td>
+<td>Sec. 1, 2.4, 6</td>
+<td>as stated (paraphrase)</td>
+</tr>
+<tr>
+<td>E8</td>
+<td>M_ji = C_jᵀ A_j ⋯ A_{i+1} B_i; y = Mx; SSS representation</td>
+<td>Eq. 3–4, Def. 3.2</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E9</td>
+<td>N-semiseparable: every submatrix in lower-triangular part has rank ≤ N</td>
+<td>Def. 3.1</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E10</td>
+<td>Computing SSMs = different matrix multiplication algorithms on structured matrices</td>
+<td>Sec. 1</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E11</td>
+<td>Scalar-times-identity A; a_t ∈ [0, 1]</td>
+<td>Sec. 2.4, dual form</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E12</td>
+<td>Dual form (L ∘ QKᵀ)·V, L_ij = a_i × ⋯ × a_{j+1}; softmax dropped</td>
+<td>Sec. 2.4</td>
+<td>as stated; C ↔ Q, B ↔ K, X ↔ V (Fig. 4)</td>
+</tr>
+<tr>
+<td>E13</td>
+<td>Block decomposition into chunks of size Q; diagonal blocks quadratic mode; off-diagonal low-rank → state passing</td>
+<td>Sec. 6</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E14</td>
+<td>O(TN²) training FLOPs, O(TN) inference FLOPs, O(N²) inference memory, dominated by matmul</td>
+<td>Thm. 6.1</td>
+<td>as stated (head dim P = N)</td>
+</tr>
+<tr>
+<td>E15</td>
+<td>Parallel projections of A, B, C at block start; extra normalization (NormFormer)</td>
+<td>Sec. 7.1, Fig. 6</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E16</td>
+<td>Head dim P = 64 or 128</td>
+<td>Sec. 2.4</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E17</td>
+<td>State size: Mamba-1 N = 16; Mamba-2 N = 64, 256 with minimal slowdown; &quot;8× the size of Mamba or even higher&quot;</td>
+<td>Sec. 1, Sec. 9.1, Fig. 10 right</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E18</td>
+<td>Tensor parallel: synchronization points per block halved</td>
+<td>Sec. 1, Sec. 8</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E19</td>
+<td>SSD faster than FlashAttention-2 from seq 2K, 6× faster at 16K; A100 80GB PCIe; Mamba scan comparison at N = 64</td>
+<td>Sec. 1, Fig. 10</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E20</td>
+<td>2.7B avg: Mamba-2 60.2, Mamba-2.8B 59.9, Pythia-2.8B 55.7, Pythia-6.9B 58.3</td>
+<td>Tables 1, 10</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E21</td>
+<td>350M / 48 layers / 7B tokens: 0 attn 8.60, 6 attn 8.26, Transformer++ 8.68</td>
+<td>Table 2</td>
+<td>exact; best ≈ 10% attention</td>
+</tr>
+<tr>
+<td>E22</td>
+<td>2.7B / 64 layers / 300B tokens: Mamba-2-Attention (58 SSD + 6 attn) avg 61.0</td>
+<td>Table 3</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E23</td>
+<td>Scalar A &quot;slightly decreasing the expressive power in return for significant training efficiency&quot;</td>
+<td>Sec. 2.4</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E24</td>
+<td>Title an homage; connections relate to certain flavors of attention</td>
+<td>footnote 1</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E25</td>
+<td>Recall (MQAR) hard for SSMs; unsure which aspect makes Mamba-2 better than Mamba-1</td>
+<td>Sec. 9.1, Fig. 8</td>
+<td>as stated</td>
+</tr>
+</tbody></table></div>
+    </article>
+  </div>
+</body>
+</html>

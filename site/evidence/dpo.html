@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EVIDENCE — DPO (Rafailov, Sharma, Mitchell, Ermon, Manning, Finn · Stanford · NeurIPS 2023 · arXiv 2305.18290v3) · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">dpo</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>EVIDENCE — DPO (Rafailov, Sharma, Mitchell, Ermon, Manning, Finn · Stanford · NeurIPS 2023 · arXiv 2305.18290v3)</h1>
+    </div>
+    <article class="content">
+      <p>Source: <code>source/paper.pdf</code> (27 pages), text in <code>source/flat.txt</code>. ≈ marks values read off rendered figures (<code>proof/paper_p7.png</code> Fig. 2, <code>paper_p8.png</code> Fig. 3).</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Claim</th>
+<th>Source</th>
+<th>Note</th>
+</tr></thead><tbody>
+<tr>
+<td>TL;DR win rate vs reference: DPO ≈61% (temp 0), PPO ≈57% (its best, temp 0)</td>
+<td>Sec. 6.2 text (&quot;approximately 61%&quot;, &quot;57%&quot;), Fig. 2 right</td>
+<td>GPT-4 (C) prompt as judge</td>
+</tr>
+<tr>
+<td>No reward model, no sampling during fine-tuning, no RL</td>
+<td>Abstract, Fig. 1, Sec. 4</td>
+<td></td>
+</tr>
+<tr>
+<td>Authors, Stanford, NeurIPS 2023</td>
+<td>p. 1</td>
+<td>First three equal contribution</td>
+</tr>
+<tr>
+<td>RLHF = SFT → reward modelling → RL (PPO), KL-constrained objective</td>
+<td>Sec. 3, Eq. 3</td>
+<td></td>
+</tr>
+<tr>
+<td>RLHF trains multiple LMs, samples from policy in the loop; unstable</td>
+<td>Sec. 1, Abstract</td>
+<td></td>
+</tr>
+<tr>
+<td>Bradley-Terry p = σ(r₁ − r₂); reward loss −log σ(r_w − r_l)</td>
+<td>Eq. 1, Eq. 2, Sec. 4</td>
+<td></td>
+</tr>
+<tr>
+<td>Prompt-only shift leaves preferences unchanged</td>
+<td>Def. 1, Lemma 1</td>
+<td></td>
+</tr>
+<tr>
+<td>Optimal policy π* = π_ref exp(r/β)/Z(x); Z expensive</td>
+<td>Eq. 4</td>
+<td></td>
+</tr>
+<tr>
+<td>r = β log π*/π_ref + β log Z(x)</td>
+<td>Eq. 5</td>
+<td></td>
+</tr>
+<tr>
+<td>Z cancels in Bradley-Terry → Eq. 6</td>
+<td>Sec. 4, App. A.2</td>
+<td>Ch4 cancellation line is our expansion</td>
+</tr>
+<tr>
+<td>DPO loss</td>
+<td>Eq. 7</td>
+<td></td>
+</tr>
+<tr>
+<td>Gradient weight σ(r̂_l − r̂_w); without weight model degenerates</td>
+<td>Sec. 4, App. Table 3</td>
+<td></td>
+</tr>
+<tr>
+<td>Code ≈10 lines; β 0.1, batch 64, RMSprop, lr 1e-6, 150 warmup steps; TL;DR β 0.5</td>
+<td>App. B</td>
+<td>Code on screen is condensed from App. B</td>
+</tr>
+<tr>
+<td>Implicit reward β log πθ/π_ref</td>
+<td>Sec. 4–5.1</td>
+<td></td>
+</tr>
+<tr>
+<td>Same class ⇒ same preferences and optimal policy; Theorem 1</td>
+<td>Lemmas 1–2, Thm. 1</td>
+<td></td>
+</tr>
+<tr>
+<td>PPO normalizer = soft value function; high variance; DPO no baseline</td>
+<td>Sec. 5.2, Eq. 10</td>
+<td></td>
+</tr>
+<tr>
+<td>IMDb: GPT-2-large, sentiment classifier as true reward, 22 runs, DPO best frontier, beats PPO-GT</td>
+<td>Sec. 6, 6.1, App. C.1, Fig. 2 left</td>
+<td>&quot;≈0.98 reward by KL ≈ 5&quot; read off chart</td>
+</tr>
+<tr>
+<td>TL;DR at temp 1.0: PPO ≈7%, DPO ≈38%</td>
+<td>Fig. 2 right (read off chart)</td>
+<td>Paper text: PPO &quot;can degrade to that of the base GPT-J model&quot;</td>
+</tr>
+<tr>
+<td>HH: DPO only efficient method beating chosen; ≈ Best of 128</td>
+<td>Sec. 6.2, Fig. 3 left</td>
+<td>≈62% vs ≈61% at temp 1.0, read off chart</td>
+</tr>
+<tr>
+<td>CNN/DM: DPO 0.36 vs PPO 0.26 (temp 0)</td>
+<td>Table 1</td>
+<td></td>
+</tr>
+<tr>
+<td>Humans prefer DPO (temp 0.25) over PPO (temp 0) 58%</td>
+<td>Sec. 6.2, Table 2</td>
+<td>N respondents 272</td>
+</tr>
+<tr>
+<td>GPT-4–human agreement 67–86%, human–human 65–87%</td>
+<td>Table 2</td>
+<td>TL;DR only</td>
+</tr>
+<tr>
+<td>GPT-4 (S) prompt favors longer summaries</td>
+<td>Sec. 6.4</td>
+<td></td>
+</tr>
+<tr>
+<td>Up to 6B params; Best of 128 as PPO proxy; public PPO model no better than base</td>
+<td>Sec. 6.2, 7</td>
+<td></td>
+</tr>
+<tr>
+<td>Over-optimization open question; β not meaningfully tuned</td>
+<td>Sec. 6.2, 7</td>
+<td></td>
+</tr>
+<tr>
+<td>&quot;Two models instead of reward model plus RL loop&quot;</td>
+<td><strong>Our summary</strong> of DPO&#x27;s needs (policy + frozen reference)</td>
+<td></td>
+</tr>
+</tbody></table></div>
+    </article>
+  </div>
+</body>
+</html>

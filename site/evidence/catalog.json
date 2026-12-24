@@ -1,0 +1,402 @@
+[
+  {
+    "slug": "aqlm",
+    "title": "AQLM explainer: evidence ledger",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/aqlm.html"
+  },
+  {
+    "slug": "attention",
+    "title": "EVIDENCE.md — Attention Is All You Need (arXiv:1706.03762)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/attention.html"
+  },
+  {
+    "slug": "awq",
+    "title": "Evidence ledger: AWQ (arXiv 2306.00978v6, MLSys 2024 Best Paper)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/awq.html"
+  },
+  {
+    "slug": "batchnorm",
+    "title": "Evidence Ledger — Batch Normalization (2015)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/batchnorm.html"
+  },
+  {
+    "slug": "bitnet158",
+    "title": "BitNet b1.58 explainer: evidence ledger",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/bitnet158.html"
+  },
+  {
+    "slug": "cai",
+    "title": "EVIDENCE — Constitutional AI: Harmlessness from AI Feedback (Bai, Kadavath, … Kaplan · Anthropic · arXiv 2212.08073v1, Dec 2022)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/cai.html"
+  },
+  {
+    "slug": "chinchilla",
+    "title": "Chinchilla explainer: evidence ledger",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/chinchilla.html"
+  },
+  {
+    "slug": "cot",
+    "title": "EVIDENCE — Chain-of-Thought Prompting (Wei, Wang, Schuurmans, Bosma, Ichter, Xia, Chi, Le, Zhou · Google Research, Brain Team · NeurIPS 2022)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/cot.html"
+  },
+  {
+    "slug": "deepnet",
+    "title": "Evidence Ledger — DeepNet / DeepNorm",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/deepnet.html"
+  },
+  {
+    "slug": "deepseekmoe",
+    "title": "Evidence ledger: DeepSeekMoE (arXiv 2401.06066)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/deepseekmoe.html"
+  },
+  {
+    "slug": "distserve",
+    "title": "Evidence ledger: DistServe",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/distserve.html"
+  },
+  {
+    "slug": "dpo",
+    "title": "EVIDENCE — DPO (Rafailov, Sharma, Mitchell, Ermon, Manning, Finn · Stanford · NeurIPS 2023 · arXiv 2305.18290v3)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/dpo.html"
+  },
+  {
+    "slug": "dsv2",
+    "title": "Evidence ledger: DeepSeek-V2 (arXiv 2405.04434v5)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/dsv2.html"
+  },
+  {
+    "slug": "dsv3",
+    "title": "Evidence ledger: DeepSeek-V3 Technical Report (arXiv 2412.19437v2)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/dsv3.html"
+  },
+  {
+    "slug": "dyt",
+    "title": "Evidence Ledger — DyT / Transformers without Normalization",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/dyt.html"
+  },
+  {
+    "slug": "eagle",
+    "title": "EAGLE — Evidence ledger",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/eagle.html"
+  },
+  {
+    "slug": "flashattention-deep",
+    "title": "Evidence ledger: FlashAttention deep dive",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/flashattention-deep.html"
+  },
+  {
+    "slug": "flashattention2",
+    "title": "Evidence ledger: FlashAttention-2 (Dao 2023, arXiv 2307.08691v1)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/flashattention2.html"
+  },
+  {
+    "slug": "flashattention3",
+    "title": "Evidence ledger: FlashAttention-3 (Shah, Bikshandi, Zhang, Thakkar, Ramani, Dao 2024, arXiv 2407.08608v2)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/flashattention3.html"
+  },
+  {
+    "slug": "genagents",
+    "title": "EVIDENCE — Generative Agents: Interactive Simulacra of Human Behavior",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/genagents.html"
+  },
+  {
+    "slug": "gpt3",
+    "title": "EVIDENCE — Language Models are Few-Shot Learners (GPT-3)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/gpt3.html"
+  },
+  {
+    "slug": "gptq",
+    "title": "Evidence ledger: GPTQ (arXiv 2210.17323, ICLR 2023)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/gptq.html"
+  },
+  {
+    "slug": "gqa",
+    "title": "Evidence ledger: GQA",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/gqa.html"
+  },
+  {
+    "slug": "h2o",
+    "title": "H2O explainer: evidence ledger",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/h2o.html"
+  },
+  {
+    "slug": "inference-engine",
+    "title": "Evidence ledger: Inside an LLM inference engine",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/inference-engine.html"
+  },
+  {
+    "slug": "instructgpt",
+    "title": "EVIDENCE — InstructGPT (Ouyang, Wu, Jiang et al. · OpenAI · arXiv 2203.02155v1, 4 Mar 2022)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/instructgpt.html"
+  },
+  {
+    "slug": "intact",
+    "title": "Evidence ledger: INTACT (arXiv 2607.26056)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/intact.html"
+  },
+  {
+    "slug": "jamba",
+    "title": "EVIDENCE — Jamba (Lieber, Lenz et al. · AI21 Labs · arXiv 2403.19887v2, 3 Jul 2024)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/jamba.html"
+  },
+  {
+    "slug": "kivi",
+    "title": "KIVI explainer: evidence ledger",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/kivi.html"
+  },
+  {
+    "slug": "lats",
+    "title": "EVIDENCE — Language Agent Tree Search (LATS)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/lats.html"
+  },
+  {
+    "slug": "learnedindex",
+    "title": "EVIDENCE: The Case for Learned Index Structures",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/learnedindex.html"
+  },
+  {
+    "slug": "lewm",
+    "title": "Evidence ledger: LeWorldModel (arXiv 2603.19312)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/lewm.html"
+  },
+  {
+    "slug": "llmint8",
+    "title": "EVIDENCE — LLM.int8() (Dettmers, Lewis, Belkada, Zettlemoyer · NeurIPS 2022 · arXiv 2208.07339v2)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/llmint8.html"
+  },
+  {
+    "slug": "lora",
+    "title": "Evidence ledger: LoRA (arXiv 2106.09685v2)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/lora.html"
+  },
+  {
+    "slug": "lottery",
+    "title": "EVIDENCE — The Lottery Ticket Hypothesis: Finding Sparse, Trainable Neural Networks",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/lottery.html"
+  },
+  {
+    "slug": "mamba",
+    "title": "Evidence ledger: Mamba (arXiv 2312.00752v2)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/mamba.html"
+  },
+  {
+    "slug": "mamba2",
+    "title": "Mamba-2 explainer: evidence ledger",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/mamba2.html"
+  },
+  {
+    "slug": "measure-intelligence",
+    "title": "EVIDENCE: On the Measure of Intelligence (Chollet 2019)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/measure-intelligence.html"
+  },
+  {
+    "slug": "medusa",
+    "title": "Medusa — Evidence ledger",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/medusa.html"
+  },
+  {
+    "slug": "megatron",
+    "title": "Megatron-LM explainer: evidence ledger",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/megatron.html"
+  },
+  {
+    "slug": "mixtral",
+    "title": "Evidence ledger: Mixtral 8x7B",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/mixtral.html"
+  },
+  {
+    "slug": "nsa",
+    "title": "Evidence ledger: Native Sparse Attention (arXiv 2502.11089v2)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/nsa.html"
+  },
+  {
+    "slug": "omniquant",
+    "title": "OmniQuant explainer: evidence ledger",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/omniquant.html"
+  },
+  {
+    "slug": "orca",
+    "title": "EVIDENCE — Orca (Yu, Jeong, Kim, Kim, Chun · Seoul National University, FriendliAI · OSDI 2022)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/orca.html"
+  },
+  {
+    "slug": "pagedattention",
+    "title": "Evidence ledger: PagedAttention / vLLM",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/pagedattention.html"
+  },
+  {
+    "slug": "prenorm-transformer",
+    "title": "Evidence Ledger — Pre-LN vs Post-LN Transformer",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/prenorm-transformer.html"
+  },
+  {
+    "slug": "prm",
+    "title": "EVIDENCE — Let's Verify Step by Step (Lightman, Kosaraju, Burda, Edwards, Baker, Lee, Leike, Schulman, Sutskever, Cobbe · OpenAI · arXiv 2305.20050, May 2023)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/prm.html"
+  },
+  {
+    "slug": "qlora",
+    "title": "Evidence ledger: QLoRA (arXiv 2305.14314v1)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/qlora.html"
+  },
+  {
+    "slug": "quarot",
+    "title": "QuaRot explainer: evidence ledger",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/quarot.html"
+  },
+  {
+    "slug": "quest",
+    "title": "Quest explainer: evidence ledger",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/quest.html"
+  },
+  {
+    "slug": "quietstar",
+    "title": "EVIDENCE — Quiet-STaR: Language Models Can Teach Themselves to Think Before Speaking",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/quietstar.html"
+  },
+  {
+    "slug": "quipsharp",
+    "title": "QuIP# explainer: evidence ledger",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/quipsharp.html"
+  },
+  {
+    "slug": "react",
+    "title": "EVIDENCE — ReAct: Synergizing Reasoning and Acting in Language Models",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/react.html"
+  },
+  {
+    "slug": "reflexion",
+    "title": "EVIDENCE — Reflexion: Language Agents with Verbal Reinforcement Learning",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/reflexion.html"
+  },
+  {
+    "slug": "resnet",
+    "title": "EVIDENCE: Deep Residual Learning for Image Recognition",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/resnet.html"
+  },
+  {
+    "slug": "ringattn",
+    "title": "EVIDENCE — Ring Attention (Liu, Zaharia, Abbeel · arXiv 2310.01889v4, 27 Nov 2023)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/ringattn.html"
+  },
+  {
+    "slug": "rope",
+    "title": "RoPE / RoFormer — Evidence ledger",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/rope.html"
+  },
+  {
+    "slug": "sarathi",
+    "title": "EVIDENCE — Sarathi-Serve (Agrawal, Kedia, Panwar, Mohan, Kwatra, Gulavani, Tumanov, Ramjee · MSR India, Georgia Tech · OSDI 2024 · arXiv 2403.02310v3)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/sarathi.html"
+  },
+  {
+    "slug": "scaling-laws",
+    "title": "EVIDENCE — Scaling Laws for Neural Language Models (Kaplan, McCandlish et al. · OpenAI, JHU · arXiv 2001.08361, Jan 2020)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/scaling-laws.html"
+  },
+  {
+    "slug": "selfconsistency",
+    "title": "EVIDENCE — Self-Consistency Improves Chain of Thought Reasoning (Wang, Wei, Schuurmans, Le, Chi, Narang, Chowdhery, Zhou · Google Research, Brain Team · ICLR 2023)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/selfconsistency.html"
+  },
+  {
+    "slug": "selfrefine",
+    "title": "EVIDENCE — Self-Refine: Iterative Refinement with Self-Feedback",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/selfrefine.html"
+  },
+  {
+    "slug": "sglang",
+    "title": "Evidence ledger: SGLang (arXiv 2312.07104v2)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/sglang.html"
+  },
+  {
+    "slug": "smoothquant",
+    "title": "EVIDENCE — SmoothQuant (Xiao, Lin, Seznec, Wu, Demouth, Han · ICML 2023 · arXiv 2211.10438v7)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/smoothquant.html"
+  },
+  {
+    "slug": "snapkv",
+    "title": "SnapKV explainer: evidence ledger",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/snapkv.html"
+  },
+  {
+    "slug": "sparks",
+    "title": "EVIDENCE — Sparks of Artificial General Intelligence: Early experiments with GPT-4",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/sparks.html"
+  },
+  {
+    "slug": "specdec",
+    "title": "Evidence ledger: Speculative Decoding",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/specdec.html"
+  },
+  {
+    "slug": "spinquant",
+    "title": "SpinQuant explainer: evidence ledger",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/spinquant.html"
+  },
+  {
+    "slug": "splitwise",
+    "title": "EVIDENCE — Splitwise (Patel, Choukse, Zhang, Shah, Goiri, Maleki, Bianchini · UW, Microsoft · arXiv 2311.18677v2)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/splitwise.html"
+  },
+  {
+    "slug": "star",
+    "title": "EVIDENCE — STaR: Self-Taught Reasoner, Bootstrapping Reasoning With Reasoning",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/star.html"
+  },
+  {
+    "slug": "streamingllm",
+    "title": "StreamingLLM — Evidence ledger",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/streamingllm.html"
+  },
+  {
+    "slug": "switch",
+    "title": "Evidence ledger: Switch Transformer",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/switch.html"
+  },
+  {
+    "slug": "tinystories",
+    "title": "TinyStories episode — evidence",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/tinystories.html"
+  },
+  {
+    "slug": "toolformer",
+    "title": "EVIDENCE — Toolformer: Language Models Can Teach Themselves to Use Tools",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/toolformer.html"
+  },
+  {
+    "slug": "tot",
+    "title": "EVIDENCE — Tree of Thoughts: Deliberate Problem Solving with Large Language Models",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/tot.html"
+  },
+  {
+    "slug": "ulysses",
+    "title": "EVIDENCE — DeepSpeed-Ulysses (Jacobs et al. · arXiv 2309.14509v2, 4 Oct 2023)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/ulysses.html"
+  },
+  {
+    "slug": "voyager",
+    "title": "EVIDENCE — Voyager: An Open-Ended Embodied Agent with Large Language Models",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/voyager.html"
+  },
+  {
+    "slug": "word2vec",
+    "title": "EVIDENCE: Efficient Estimation of Word Representations in Vector Space",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/word2vec.html"
+  },
+  {
+    "slug": "yarn",
+    "title": "YaRN — Evidence ledger",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/yarn.html"
+  },
+  {
+    "slug": "zero",
+    "title": "ZeRO explainer: evidence ledger",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/zero.html"
+  },
+  {
+    "slug": "zeroshotcot",
+    "title": "EVIDENCE — Large Language Models are Zero-Shot Reasoners (Zero-shot-CoT)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/zeroshotcot.html"
+  }
+]

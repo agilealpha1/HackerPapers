@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence Ledger — Pre-LN vs Post-LN Transformer · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">prenorm-transformer</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Evidence Ledger — Pre-LN vs Post-LN Transformer</h1>
+    </div>
+    <article class="content">
+      <p>Primary: Xiong, Yang, He, Zheng, Zheng, Xing, Zhang, Lan, Wang, Liu, *On Layer Normalization in the Transformer Architecture*, ICML 2020, arXiv 2002.04745 <strong>v2</strong> (29 Jun 2020), <a href="https://arxiv.org/abs/2002.04745" target="_blank" rel="noopener">https://arxiv.org/abs/2002.04745</a> — numbers checked against the v2 PDF text.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>#</th>
+<th>Claim used on screen</th>
+<th>Location</th>
+<th>Workload</th>
+<th>Caveat to state</th>
+</tr></thead><tbody>
+<tr>
+<td>E1</td>
+<td>Post-LN, Adam, <strong>no warm-up → BLEU 8.45</strong>; with warm-up &quot;around 34&quot;</td>
+<td>Sec. 3.2, Fig. 2</td>
+<td>IWSLT14 De-En, 6-6 Transformer</td>
+<td>&quot;around 34&quot; is read from text, not an exact figure</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>T_warmup = 500: BLEU <strong>31.16</strong> (lr_max 5e-4) and <strong>2.77</strong> (lr_max 1e-3)</td>
+<td>Sec. 3.2</td>
+<td>same</td>
+<td>warm-up length is a sensitive hyper-parameter</td>
+</tr>
+<tr>
+<td>E3</td>
+<td>Baseline schedule: 4000 warm-up steps, lr_max 5e-4, then inverse-sqrt; Adam β=(0.9, 0.98)</td>
+<td>Sec. 3.2 / 4.1</td>
+<td>IWSLT14</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E4</td>
+<td>Theorem 1: last-layer FFN gradient ‖∂L/∂W^{2,L}‖_F ≤ O(d√(ln d)) Post-LN vs O(d√(ln d / L)) Pre-LN</td>
+<td>Sec. 3.3, Thm 1</td>
+<td>at initialization, (ε,δ)-bounded hidden-state norms, prob ≥ 0.99−δ−ε/(0.9+ε)</td>
+<td>upper bounds at init, not a training-time measurement</td>
+</tr>
+<tr>
+<td>E5</td>
+<td>Measured: last-layer W² gradient norm stays ~1.6 for Post-LN as layers grow; decreases for Pre-LN</td>
+<td>Sec. 3.4, Fig. 3(c)(d)</td>
+<td>at initialization</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E6</td>
+<td>Pre-LN <strong>without warm-up</strong>: BLEU ~34 / val loss ~4, comparable to Post-LN</td>
+<td>Sec. 4.2, Fig. 4</td>
+<td>IWSLT14 (WMT14 only in figure)</td>
+<td>WMT14 BLEU numbers only in Fig. 4(d) — don&#x27;t quote exact values</td>
+</tr>
+<tr>
+<td>E7</td>
+<td>Pre-LN <strong>9th checkpoint ≈ Post-LN 15th checkpoint</strong> (val loss/BLEU)</td>
+<td>Sec. 4.2</td>
+<td>IWSLT14, same lr_max</td>
+<td>per-epoch checkpoints</td>
+</tr>
+<tr>
+<td>E8</td>
+<td>BERT: Post-LN 10k warm-up, lr_max 1e-4; <strong>3e-4 diverged</strong>; Pre-LN linear decay from 3e-4, <strong>no warm-up</strong></td>
+<td>Sec. 4.1</td>
+<td>BERT-base, Wiki+BookCorpus ~3.4B words, 32 P40</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E9</td>
+<td>&quot;40% speed-up&quot; on BERT; text says Post-LN 1.69 val loss @ <strong>500k</strong>, Pre-LN similar @ <strong>700k</strong></td>
+<td>Sec. 4.2, Fig. 5(a)</td>
+<td>BERT-base</td>
+<td><strong>Internal inconsistency</strong>: as printed, Pre-LN would be slower. The 40% / 200k claims only fit if the step counts are swapped. On screen: say so, point to Fig. 5(a); do not use 40% as a hero number.</td>
+</tr>
+<tr>
+<td>E11</td>
+<td>Hidden-state scale at init: Post-LN E‖x‖² = 3d/2 for all l; Pre-LN (1 + l/2)d ≤ E‖x_l‖² ≤ (1 + 3l/2)d — &quot;grows linearly along with the depth&quot;</td>
+<td>Sec. 3.3, Lemma 2</td>
+<td>at initialization</td>
+<td>squared norm grows linearly (norm ~ √l)</td>
+</tr>
+<tr>
+<td>E10</td>
+<td>Pre-LN 35.5 test BLEU on IWSLT14 with tuned schedule (lr 7.5e-4, decay at 8000 updates, dropout 0.3)</td>
+<td>footnote 1, Sec. 4</td>
+<td>IWSLT14</td>
+<td>tuned run, not the main comparison</td>
+</tr>
+</tbody></table></div>
+<p>Supporting quotes (verified verbatim):</p>
+<div class="table-wrap"><table><thead><tr>
+<th>#</th>
+<th>Source</th>
+<th>Quote / location</th>
+</tr></thead><tbody>
+<tr>
+<td>V1</td>
+<td>Vaswani et al. 2017, *Attention Is All You Need*, arXiv 1706.03762, Sec. 3.1</td>
+<td>&quot;the output of each sub-layer is LayerNorm(x+Sublayer(x))&quot; — Post-LN</td>
+</tr>
+<tr>
+<td>V2</td>
+<td>Radford et al. 2019, *Language Models are Unsupervised Multitask Learners* (GPT-2), Sec. 2.3</td>
+<td>&quot;Layer normalization (Ba et al., 2016) was moved to the input of each sub-block … and an additional layer normalization was added after the final self-attention block.&quot; Also: residual weights scaled by 1/√N at init.</td>
+</tr>
+<tr>
+<td>V3</td>
+<td>Touvron et al. 2023, *LLaMA*, arXiv 2302.13971, Sec. 2.2 &quot;Pre-normalization [GPT3]&quot;</td>
+<td>&quot;we normalize the input of each transformer sub-layer, instead of normalizing the output. We use the RMSNorm normalizing function, introduced by Zhang and Sennrich (2019).&quot;</td>
+</tr>
+</tbody></table></div>
+<p>Worked-example arithmetic (ours):</p>
+<ul>
+<li>LayerNorm of one token [2, 4, 6, 8] across features: μ = 5, σ² = 5 → [−1.34, −0.45, 0.45, 1.34] (same numbers as the BatchNorm episode, different axis).</li>
+<li>RMSNorm: RMS = √((4+16+36+64)/4) = √30 ≈ 5.48 → [0.37, 0.73, 1.10, 1.46].</li>
+<li>1/√L: L = 6 → 0.41, L = 24 → 0.20, L = 96 → 0.10 (scaling of the Pre-LN bound relative to Post-LN, constants ignored).</li>
+</ul>
+    </article>
+  </div>
+</body>
+</html>

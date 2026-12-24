@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence Ledger — DyT / Transformers without Normalization · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">dyt</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Evidence Ledger — DyT / Transformers without Normalization</h1>
+    </div>
+    <article class="content">
+      <p>Primary: Zhu, Chen, He, LeCun, Liu, *Transformers without Normalization*, FAIR Meta / NYU / MIT / Princeton, CVPR 2025, arXiv 2503.10622 <strong>v2</strong> (14 Jun 2025), <a href="https://arxiv.org/abs/2503.10622." target="_blank" rel="noopener">https://arxiv.org/abs/2503.10622.</a> Every number was checked against the v2 PDF (<code>source/dyt_2503.10622.pdf</code>, text in <code>source/dyt.txt</code>). Code: <a href="https://jiachenzhu.github.io/DyT" target="_blank" rel="noopener">https://jiachenzhu.github.io/DyT</a></p>
+<div class="table-wrap"><table><thead><tr>
+<th>#</th>
+<th>Claim used on screen</th>
+<th>Location</th>
+<th>Workload</th>
+<th>Caveat to state</th>
+</tr></thead><tbody>
+<tr>
+<td>E1</td>
+<td>LayerNorm: per token, subtract the mean and divide by the std over <strong>C channels</strong>, then apply the affine γ, β. LLaMA uses RMSNorm (no mean).</td>
+<td>Sec. 2, Eq. 1</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>LN input→output plots in trained ViT-B, wav2vec 2.0 Large and DiT-XL: <strong>early layers ≈ linear</strong>; deeper layers show <strong>tanh-like S curves</strong></td>
+<td>Sec. 3, Fig. 2</td>
+<td>one mini-batch, values taken before the affine</td>
+<td>we draw a <strong>schematic</strong> of the shape, not the real points</td>
+</tr>
+<tr>
+<td>E3</td>
+<td><strong>~99%</strong> of points lie in the linear centre; extremes such as <strong>x &gt; 50 or &lt; −50 (ViT)</strong> are squashed</td>
+<td>Sec. 3</td>
+<td>ViT-B</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E4</td>
+<td>The points of one token form a straight line whose slope ∝ 1/σ_token; taken together the lines form an S. A few channels carry the extreme values and are squashed most.</td>
+<td>Sec. 3, Fig. 4</td>
+<td>ViT-B layers</td>
+<td>schematic</td>
+</tr>
+<tr>
+<td>E5</td>
+<td><strong>DyT(x) = γ ∗ tanh(αx) + β</strong>; α is a learnable *scalar*, γ and β are per-channel. Drop-in for every LN (attention, FFN, final). Activations (GELU/ReLU) are unchanged. <strong>α0 = 0.5</strong> by default.</td>
+<td>Sec. 4, Alg. 1</td>
+<td>—</td>
+<td>&quot;not a new type of normalization layer&quot;: it computes no statistics</td>
+</tr>
+<tr>
+<td>E6</td>
+<td>ViT-B width <strong>C = 768</strong>, so LN reduces over 768 numbers per token; DyT does no reduction (element-wise)</td>
+<td>Sec. 2 (LN), App. C (&quot;does not require a reduction&quot;)</td>
+<td>768 = standard ViT-B width (Dosovitskiy et al. 2020), not printed in this paper</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E7</td>
+<td>Table 7, ViT-B: identity <strong>61.0% → failed</strong>, tanh <strong>82.5</strong>, hardtanh 82.2, sigmoid 81.6 (ViT-S: 58.5 → failed / 80.3 / 79.9 / 79.6)</td>
+<td>Sec. 6.1</td>
+<td>ImageNet-1K, LN recipe</td>
+<td>&quot;failed&quot; = diverged after reaching that accuracy</td>
+</tr>
+<tr>
+<td>E8</td>
+<td>Table 8, ViT-B: without α — tanh 81.1 / hardtanh 80.7 / sigmoid 80.7; with α — <strong>82.5</strong> / 82.2 / 81.6</td>
+<td>Sec. 6.1</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E9</td>
+<td>α tracks <strong>1/std</strong> of the activations during and after training (Fig. 8)</td>
+<td>Sec. 6.2</td>
+<td>ViT-B layers 5 and 20; ViT-B and ConvNeXt-B</td>
+<td>read from a plot: we show the shape only. α normalizes the whole tensor collectively, not per token.</td>
+</tr>
+<tr>
+<td>E10</td>
+<td>Table 1 (ImageNet top-1, LN → DyT): ViT-B 82.3 → 82.5, <strong>ViT-L 83.1 → 83.6</strong>, ConvNeXt-B 83.7 = 83.7, ConvNeXt-L 84.3 → 84.4</td>
+<td>Sec. 5</td>
+<td>same hyper-params as LN</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E11</td>
+<td>Table 2: MAE ViT-B 83.2 = 83.2, MAE ViT-L 85.5 → 85.4, DINO B/16 83.2 → 83.4, DINO B/8 84.1 → 84.5</td>
+<td>Sec. 5</td>
+<td>fine-tune accuracy</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E12</td>
+<td>Table 3 (FID, lower is better): DiT-B 64.9 → 63.9, DiT-L 45.9 → 45.7, <strong>DiT-XL 19.9 → 20.8 (worse)</strong></td>
+<td>Sec. 5</td>
+<td>DiT keeps the LN affine for class conditioning; zero-init removed for DyT (App. A)</td>
+<td>the largest DiT gets worse</td>
+</tr>
+<tr>
+<td>E13</td>
+<td>Table 4 (LLaMA, score / loss): 7B 0.513/1.59 vs 0.513/1.60; 13B 0.529/1.53 vs 0.529/1.54; 34B 0.536/1.50 = ; <strong>70B 0.549/1.45 = 0.549/1.45</strong></td>
+<td>Sec. 5</td>
+<td>The Pile, <strong>200B tokens</strong>, 15 zero-shot lm-eval tasks</td>
+<td>α0 was tuned for each size and a learnable scalar was added after the embedding (E17)</td>
+</tr>
+<tr>
+<td>E14</td>
+<td>Table 5 wav2vec 2.0 val loss: Base 1.95 = 1.95, Large 1.92 → 1.91; Table 6 DNA: HyenaDNA 85.2 =, Caduceus 86.9 =</td>
+<td>Sec. 5</td>
+<td>wav2vec keeps its first GroupNorm (App. A)</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E15</td>
+<td>Table 9 (LR tuned for all methods), ViT-B: LN 82.3, Fixup 77.2, SkipInit 74.1, σReparam 82.5, <strong>DyT 82.8</strong></td>
+<td>Sec. 6.3</td>
+<td>differs from Sec. 5 because LRs were tuned</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E16</td>
+<td>Non-LLM: α0 in 0.5–1.2 works; <strong>supervised ViT-L diverges for α0 &gt; 0.6</strong></td>
+<td>Sec. 7.1, Fig. 9</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E17</td>
+<td>LLMs: α0 must be tuned and <strong>depends on width, not depth</strong> (Table 11): width 1024 → 1.0/1.0, 2048 → 1.0/0.5, 4096 → 0.8/0.2, 8192 → <strong>0.2/0.05</strong> (attention/other), the same for depth 8/16/32/64. Plus a <strong>learnable scalar after the embedding, initialised to √d</strong></td>
+<td>Sec. 7.2, App. A</td>
+<td>30B-token tuning runs</td>
+<td>&quot;mostly without hyperparameter tuning&quot;: LLMs are the exception</td>
+</tr>
+<tr>
+<td>E18</td>
+<td>Speed, LLaMA 7B, H100 BF16, 100 passes of 4,096 tokens. <strong>Uncompiled</strong>: layer inference 2.1 s → 1.0 s (−52.4%), training 8.3 → 4.8 s; whole-model inference 14.1 → 13.0 s. <strong>Compiled</strong>: layer <strong>0.3 s = 0.3 s</strong>, training 3.9 = 3.9, model 38.9 = 38.9 s</td>
+<td>App. C, Tables 14–15</td>
+<td>—</td>
+<td>Sec. 9: &quot;no speedup … when properly compiled/optimized&quot;</td>
+</tr>
+<tr>
+<td>E19</td>
+<td>Replacing <strong>BN</strong> in ResNet-50: <strong>76.2 → 68.9</strong>; VGG19: 72.7 → 71.0</td>
+<td>App. D, Table 16</td>
+<td>torchvision recipes</td>
+<td>DyT is not a BatchNorm replacement</td>
+</tr>
+</tbody></table></div>
+<p>Series links: BatchNorm (2015) → Pre-LN vs Post-LN (Xiong et al. 2020) → DeepNorm (Wang et al. 2022) → DyT (Zhu et al. 2025).</p>
+    </article>
+  </div>
+</body>
+</html>

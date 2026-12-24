@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence ledger: INTACT (arXiv 2607.26056) · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">intact</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Evidence ledger: INTACT (arXiv 2607.26056)</h1>
+    </div>
+    <article class="content">
+      <p>Source: Junhan Sun et al., *INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models*, Zhejiang University / RoboParty Lab / Tsinghua AIR / InSpatio, arXiv 2607.26056 (v2, 3 Dec 2026). <a href="https://arxiv.org/abs/2607.26056." target="_blank" rel="noopener">https://arxiv.org/abs/2607.26056.</a> Code: <a href="https://github.com/zju3dv/INTACT-JEPA." target="_blank" rel="noopener">https://github.com/zju3dv/INTACT-JEPA.</a> Local copy: <code>source/intact.pdf</code>, repo results doc <code>source/results_md.txt</code>.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>#</th>
+<th>Claim on screen or in narration</th>
+<th>Source</th>
+<th>Note</th>
+</tr></thead><tbody>
+<tr>
+<td>E1</td>
+<td>Actor-on CEM 300×30 = 9,000 candidates, 1,480 ms; Direct 0 candidates, 3.9–4.8 ms</td>
+<td>Table II</td>
+<td>Planner-side latency from a separate timing benchmark</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>PushT Direct 4.8 ms vs actor-on CEM 1.48 s, about 300×</td>
+<td>Sec. IV-B</td>
+<td>1480 / 4.8 = 308</td>
+</tr>
+<tr>
+<td>E3</td>
+<td>Same checkpoints: actor-on CEM 94.61% vs Direct 95.61% macro</td>
+<td>Table II</td>
+<td>Matched comparison</td>
+</tr>
+<tr>
+<td>E4</td>
+<td>One training epoch; LeWM published 10 epochs</td>
+<td>Table I</td>
+<td>&quot;1/10 of LeWM&#x27;s training epochs&quot;</td>
+</tr>
+<tr>
+<td>E5</td>
+<td>Authors and affiliations, July 2026</td>
+<td>Title page; repo README (project release 2026-07-28)</td>
+<td>v2 is dated 3 Dec 2026</td>
+</tr>
+<tr>
+<td>E6</td>
+<td>Forward world model predicts next latent from state and action; CEM/MPPI invert it by search</td>
+<td>Sec. I, III-A</td>
+<td></td>
+</tr>
+<tr>
+<td>E7</td>
+<td>LeWorldModel by Maes, Le Lidec, Scieur, LeCun, Balestriero</td>
+<td>Ref. [4]</td>
+<td>&quot;Yann LeCun&#x27;s group&quot; = co-author</td>
+</tr>
+<tr>
+<td>E8</td>
+<td>CEM 300 samples × 30 refits</td>
+<td>Table II, Sec. IV-A</td>
+<td></td>
+</tr>
+<tr>
+<td>E9</td>
+<td>Local intent z(t+1) − z(t) attached; goal intent sg(z_g) − z(t), z_g = last frame of 8-frame clip</td>
+<td>Eq. 2, Sec. III-A, III-B</td>
+<td>T = 7, B = 5</td>
+</tr>
+<tr>
+<td>E10</td>
+<td>Doorway example: far-apart goals with the same first action</td>
+<td>Sec. III-B</td>
+<td>Paper&#x27;s own example</td>
+</tr>
+<tr>
+<td>E11</td>
+<td>Four-slot input [z; m; z⊙m; A(a⁻)], diagonal Gaussian, 3-layer width-1024 MLP, 2.91M params</td>
+<td>Eq. 4, Sec. IV-A</td>
+<td></td>
+</tr>
+<tr>
+<td>E12</td>
+<td>Direct: mean action, forward rollout of H = 5 blocks, first block before any forward call</td>
+<td>Sec. III-E, Eq. 7</td>
+<td></td>
+</tr>
+<tr>
+<td>E13</td>
+<td>Sharing: fully shared 87.56, two heads 84.11, independent 85.00, independent 2× 84.56</td>
+<td>Table IV</td>
+<td>One-epoch PushT, separate cohort</td>
+</tr>
+<tr>
+<td>E14</td>
+<td>Direct per task: PushT 87.44, Cube 100.00, Reacher 97.33, TwoRoom 97.67, macro 95.61</td>
+<td>Table I</td>
+<td>3 seeds × 300 episodes</td>
+</tr>
+<tr>
+<td>E15</td>
+<td>Pure CEM 9,000 / 1,650 ms / 80.86%; Guarded A 384 / 203 ms / 96.58%</td>
+<td>Table II</td>
+<td></td>
+</tr>
+<tr>
+<td>E16</td>
+<td>Published: PLDM 79.50 (5 ep), DINO-WM 84.75 (100), LeWM 85.75 (10), Qantara 91.18 (10), Fast-LeWM + SC 92.00 (10), GC-IDM 96.00 (frozen E, 50)</td>
+<td>Table I</td>
+<td>Own protocols; GC-IDM beats Direct, shown on screen</td>
+</tr>
+<tr>
+<td>E17</td>
+<td>Shared encoder 5 epochs: LeWM CEM 66.17, local only 68.19, goal only 84.92, INTACT 91.22</td>
+<td>Table III</td>
+<td></td>
+</tr>
+<tr>
+<td>E18</td>
+<td>Goal-only → INTACT gains: PushT +4.33, Reacher +8.56, TwoRoom +12.33; Cube both 100</td>
+<td>Sec. IV-C</td>
+<td></td>
+</tr>
+<tr>
+<td>E19</td>
+<td>15 checkpoints: r = 0.983 (action R²), 0.988 (CKA), 0.968 (O15), 0.940 (SRS)</td>
+<td>Sec. IV-D, Fig. 5</td>
+<td>Scatter on screen is schematic; macro means per epoch 38.03 / 79.06 / 90.11 / 90.08 / 91.22</td>
+</tr>
+<tr>
+<td>E20</td>
+<td>Guarded: 128 × 3 = 384, 4.27% of 9,000; 95.61 → 96.58 task-specific; 91.22 → 90.53 shared</td>
+<td>Sec. IV-E</td>
+<td></td>
+</tr>
+<tr>
+<td>E21</td>
+<td>Real robot: 16,000 simulated episodes, AgileX Piper, no real fine-tuning; silver 11/20, blue 13/20, 24/40 = 60%; 15–16 ms on RTX 5060</td>
+<td>Sec. IV-F</td>
+<td></td>
+</tr>
+<tr>
+<td>E22</td>
+<td>LeWM &quot;near zero&quot; under the same real-robot protocol</td>
+<td>Sec. IV-F</td>
+<td>No count reported</td>
+</tr>
+<tr>
+<td>E23</td>
+<td>Limitations: known domain index, successful expert trajectories only, Gaussian mean can average modes, forward errors</td>
+<td>Sec. V</td>
+<td></td>
+</tr>
+<tr>
+<td>E24</td>
+<td>Evaluation fix after release (duplicate previous-action insertion); corrected 95.61</td>
+<td>Repo README, news 2026-09-14</td>
+<td>Paper v2 uses corrected numbers</td>
+</tr>
+</tbody></table></div>
+    </article>
+  </div>
+</body>
+</html>

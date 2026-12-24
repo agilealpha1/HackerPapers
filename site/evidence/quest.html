@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quest explainer: evidence ledger · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">quest</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Quest explainer: evidence ledger</h1>
+    </div>
+    <article class="content">
+      <p>Source: Tang*, Zhao*, Zhu, Xiao, Kasikci, Han. *Quest: Query-Aware Sparsity for Efficient Long-Context LLM Inference.* ICML 2024 (PMLR 235). arXiv 2406.10774v2 (<code>source/paper.pdf</code>, text in <code>source/flat.txt</code>). Code: <a href="https://github.com/mit-han-lab/Quest" target="_blank" rel="noopener">https://github.com/mit-han-lab/Quest</a></p>
+<div class="table-wrap"><table><thead><tr>
+<th>#</th>
+<th>Claim</th>
+<th>Paper location</th>
+<th>Value</th>
+</tr></thead><tbody>
+<tr>
+<td>E1</td>
+<td>10K passkey, LongChat-7b-v1.5-32k, budget 64: H2O 1%, TOVA 1%, StreamingLLM 1%, Quest 99%</td>
+<td>Table 1(i)</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>Up to 7.03× self-attention speedup, 2.23× end-to-end latency reduction</td>
+<td>Abstract, Sec. 4.3</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E3</td>
+<td>Quest keeps all of the KV cache; selects pages per query</td>
+<td>Sec. 2.2, 3.4</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E4</td>
+<td>Authors; SJTU, MIT, UW, NVIDIA; ICML 2024</td>
+<td>p.1</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E5</td>
+<td>Llama-7B, 32K: KV cache 16 GB (2·32·32·32K·128·2 B), ≥ 11 ms to read, &gt; 50% (53%) of decode latency on RTX 4090 (FlashInfer FP16)</td>
+<td>Sec. 1, Sec. 3.1 footnote</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E6</td>
+<td>16K prompt, 512 response → over 86% of time in decode</td>
+<td>Sec. 3.1</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E7</td>
+<td>Except first two layers, &lt; 10% of tokens needed (PPL increase &lt; 0.01 on PG19, LongChat-7B); first two layers sparsity &lt; 10%</td>
+<td>Fig. 3, Sec. 3.2</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E8</td>
+<td>Eviction methods: H2O (accumulated attention), TOVA (current query, permanent discard), StreamingLLM (sinks + recent window)</td>
+<td>Sec. 2.2</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E9</td>
+<td>&quot;A is B. C is D. A is&quot;: B unimportant until the final &quot;is&quot; (Llama-2-7b, layer 16, one head)</td>
+<td>Fig. 2, Sec. 3.3</td>
+<td>as stated; on-screen map is a schematic redraw</td>
+</tr>
+<tr>
+<td>E10</td>
+<td>Top-10 recall, 10K passkey, budget 64: Quest ≈ 0.96, H2O ≈ 0.45; budget 1024: ≈ 1.0 vs ≈ 0.5</td>
+<td>Fig. 4</td>
+<td>figure-read, marked ≈</td>
+</tr>
+<tr>
+<td>E11</td>
+<td>Page granularity (PagedAttention); per-page channel-wise min and max key vectors; updated on insert</td>
+<td>Sec. 3.4, Alg. 1</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E12</td>
+<td>Page size 16 in kernels and in the worked example</td>
+<td>Sec. 3.5, 4.3.1</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E13</td>
+<td>Metadata ≈ 2M·L/S bytes vs KV 2M·L → 1/S = 1/16</td>
+<td>Sec. 3.5</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E14</td>
+<td>U_i = max(q_i m_i, q_i M_i); Σ U_i ≥ q·k for every key in the page, regardless of sign of q_i</td>
+<td>Sec. 3.4, Alg. 1</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E15</td>
+<td>Top-K pages by bound; Token Budget = tokens in selected pages</td>
+<td>Sec. 3.4</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E16</td>
+<td>Fraction loaded = 1/PageSize + K/PageNum; 16 per page, 64K context, 4K budget → 8× less</td>
+<td>Sec. 3.5</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E17</td>
+<td>Top-K filtering 5–10 µs (seq &lt; 128K)</td>
+<td>Sec. 3.5 footnote, 4.3.1</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E18</td>
+<td>Quest sparsity closely aligns with oracle</td>
+<td>Fig. 3</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E19</td>
+<td>Quest and baselines not applied to first two layers</td>
+<td>Sec. 3.4, 4.1</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E20</td>
+<td>100K passkey, Yarn-Llama-2-7b-128k, budget 1024: Quest 96%; H2O 2%, TOVA 2%, StreamingLLM 1%; budget 2048 → Quest 100%</td>
+<td>Table 1(ii)</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E21</td>
+<td>LongBench six tasks: Quest beats all baselines at all budgets; comparable to full with ~1K budget on most</td>
+<td>Fig. 7</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E22</td>
+<td>Self-attention 7.03× vs FlashInfer at 32K, budget 2048 (Llama2-7B, RTX 4090)</td>
+<td>Fig. 9, Sec. 4.3.1</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E23</td>
+<td>Decode step latency at 32K, budget 2048 (Ada 6000, batch 1): FP16 FlashInfer 36.8 ms → Quest 21.2 ms (1.74×); 4-bit AWQ 29.6 → 13.3 ms (2.23×)</td>
+<td>Fig. 10 labels</td>
+<td>exact labels; ratios are the paper&#x27;s</td>
+</tr>
+<tr>
+<td>E24</td>
+<td>NarrativeQA ≈ 24K context (24,723): TOVA needs 14K (14,336), Quest 5K (5,120) for lossless</td>
+<td>Fig. 11(a), Sec. 4.3.3</td>
+<td>figure labels</td>
+</tr>
+<tr>
+<td>E25</td>
+<td>GovReport 3.82×, TriviaQA 4.54× faster attention than TOVA at same accuracy</td>
+<td>Fig. 11(b), Sec. 4.3.3</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E26</td>
+<td>Baseline latencies estimated from FlashInfer at their budget, ignoring their own overheads; no kernel existed</td>
+<td>Sec. 4.3.3</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E27</td>
+<td>End-to-end: single-batch, decode stage only</td>
+<td>Sec. 4.3.2</td>
+<td>as stated</td>
+</tr>
+</tbody></table></div>
+<p>Honesty notes</p>
+<ul>
+<li>Quest does not reduce KV cache memory; it adds per-page metadata (our inference from the design: &quot;retains all of the KV cache&quot;).</li>
+<li>Prefill is not accelerated (our reading: all results concern decode; Sec. 4.3.2 measures decode latency).</li>
+<li>Eval decoding of questions is simulated token by token (Sec. 4.2.2–4.2.3).</li>
+<li>Fig. 4 recall values are figure-read.</li>
+</ul>
+    </article>
+  </div>
+</body>
+</html>

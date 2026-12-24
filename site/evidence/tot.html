@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EVIDENCE — Tree of Thoughts: Deliberate Problem Solving with Large Language Models · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">tot</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>EVIDENCE — Tree of Thoughts: Deliberate Problem Solving with Large Language Models</h1>
+    </div>
+    <article class="content">
+      <p>Yao, Yu, Zhao, Shafran, Griffiths, Cao, Narasimhan (Princeton University, Google DeepMind), NeurIPS 2023, arXiv 2305.10601v2.</p>
+<p>Source: <code>source/paper.pdf</code> (14 pages), text in <code>source/flat.txt</code>.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Claim</th>
+<th>Source</th>
+<th>Note</th>
+</tr></thead><tbody>
+<tr>
+<td>Game of 24, GPT-4: CoT 4.0%, ToT 74%</td>
+<td>Abstract, Table 2</td>
+<td></td>
+</tr>
+<tr>
+<td>Example input 4 9 10 13; thought &quot;13 − 9 = 4 (left: 4 4 10)&quot;</td>
+<td>Sec. 4.1</td>
+<td></td>
+</tr>
+<tr>
+<td>LMs decide token by token, left to right</td>
+<td>Sec. 1</td>
+<td></td>
+</tr>
+<tr>
+<td>~60% of CoT samples fail after the first step (e.g. &quot;4 + 9&quot;)</td>
+<td>Sec. 4.1, Fig. 3b</td>
+<td></td>
+</tr>
+<tr>
+<td>System 1 / System 2 dual-process framing</td>
+<td>Sec. 1</td>
+<td></td>
+</tr>
+<tr>
+<td>IO, CoT, CoT-SC, ToT schematic</td>
+<td>Fig. 1</td>
+<td>Ch3 drawing is schematic</td>
+</tr>
+<tr>
+<td>Newell, Shaw and Simon, 1950s</td>
+<td>Sec. 1</td>
+<td></td>
+</tr>
+<tr>
+<td>BFS / DFS search</td>
+<td>Sec. 3</td>
+<td></td>
+</tr>
+<tr>
+<td>Propose prompt; value prompt sure / maybe / impossible; &quot;too big/small&quot;; 3 samples per value; b = 5; 3 steps</td>
+<td>Sec. 4.1, Fig. 2</td>
+<td>Ch4 labels on the four child nodes are illustrative</td>
+</tr>
+<tr>
+<td>Heuristic via LM self-evaluation, not programmed or learned</td>
+<td>Sec. 1</td>
+<td></td>
+</tr>
+<tr>
+<td>Creative writing: 4 random sentences → 4 paragraphs; plans + vote</td>
+<td>Sec. 4.2, Fig. 4</td>
+<td></td>
+</tr>
+<tr>
+<td>GPT-4 coherence scores: IO 6.19, CoT 6.93, ToT 7.56; humans 41 / 21 / 38</td>
+<td>Sec. 4.2, Fig. 5</td>
+<td></td>
+</tr>
+<tr>
+<td>Crosswords: 156 games, 20 test; words CoT 15.6%, ToT 60%; games 1 → 4 of 20</td>
+<td>Sec. 4.3, Table 3</td>
+<td></td>
+</tr>
+<tr>
+<td>Ablations: −prune 41.5%, −backtrack 20% words</td>
+<td>Table 3</td>
+<td></td>
+</tr>
+<tr>
+<td>CoT best of 100 = 49%; CoT-SC 9.0%; IO 7.3%; ToT b = 1 45%</td>
+<td>Table 2, Sec. 4.1</td>
+<td></td>
+</tr>
+<tr>
+<td>1,362 games, test indices 901–1,000, ranked by human solving time</td>
+<td>Sec. 4.1</td>
+<td></td>
+</tr>
+<tr>
+<td>Experiments May 5–16, 2023</td>
+<td>Footnote 1</td>
+<td></td>
+</tr>
+<tr>
+<td>ToT 5.5k completion tokens ≈ 100 CoT trials (6.7k); $0.74 vs $0.47; IO $0.13 / 33%</td>
+<td>App. B.3, Table 7</td>
+<td></td>
+</tr>
+<tr>
+<td>Only 3 relatively simple tasks; ToT may not be needed for many tasks; API cost</td>
+<td>Sec. 6 Limitations</td>
+<td></td>
+</tr>
+<tr>
+<td>GPT-3.5 + ToT: 19% on Game of 24</td>
+<td>App. B.2</td>
+<td></td>
+</tr>
+<tr>
+<td>Legacy: test-time search, reasoning models that backtrack</td>
+<td>Our framing</td>
+<td></td>
+</tr>
+</tbody></table></div>
+    </article>
+  </div>
+</body>
+</html>

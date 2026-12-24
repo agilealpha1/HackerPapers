@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence ledger: Mixtral 8x7B · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">mixtral</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Evidence ledger: Mixtral 8x7B</h1>
+    </div>
+    <article class="content">
+      <p>Source: Jiang et al. (Mistral AI), *Mixtral of Experts*, arXiv 2401.04088 v1 (8 Jan 2024), <a href="https://arxiv.org/abs/2401.04088." target="_blank" rel="noopener">https://arxiv.org/abs/2401.04088.</a> Local copy: <code>source/mixtral.pdf</code>.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>#</th>
+<th>Claim</th>
+<th>Source</th>
+<th>Notes</th>
+</tr></thead><tbody>
+<tr>
+<td>E1</td>
+<td>47B total, 13B active parameters</td>
+<td>Abstract, Sec. 3</td>
+<td></td>
+</tr>
+<tr>
+<td>E2</td>
+<td>Mixtral vs Llama 2 70B: MMLU 70.6 vs 69.9; GSM8K 74.4 vs 69.6; MATH 28.4 vs 13.8; HumanEval 40.2 vs 29.3; MBPP 60.7 vs 49.8</td>
+<td>Table 2</td>
+<td>re-run by Mistral; &quot;about eleven points&quot; on code = 10.9 / 10.9</td>
+</tr>
+<tr>
+<td>E3</td>
+<td>Llama 2 70B ahead: WinoGrande 80.4 vs 77.2; HellaSwag 85.4 vs 84.4; TriviaQA 73.0 vs 71.5; reading comprehension</td>
+<td>Table 2, Fig. 3 caption</td>
+<td></td>
+</tr>
+<tr>
+<td>E4</td>
+<td>&quot;5x fewer active parameters&quot;</td>
+<td>Table 2 caption, Sec. 3</td>
+<td>70/13 ≈ 5.4</td>
+</tr>
+<tr>
+<td>E5</td>
+<td>Apache 2.0, open weights</td>
+<td>Abstract, Sec. 1</td>
+<td></td>
+</tr>
+<tr>
+<td>E6</td>
+<td>Same architecture as Mistral 7B; 32 layers; dim 4096; hidden 14336; 32 heads, 8 KV heads; vocab 32000; 8 experts; top-2; 32k context</td>
+<td>Table 1</td>
+<td></td>
+</tr>
+<tr>
+<td>E7</td>
+<td>G(x) = Softmax(TopK(x·W_g)); y = Σ Softmax(Top2(x·W_g))ᵢ · SwiGLUᵢ(x); non-top gates −∞ → 0</td>
+<td>Sec. 2.1</td>
+<td>router logits and 0.7/0.3 weights on screen are illustrative</td>
+</tr>
+<tr>
+<td>E8</td>
+<td>every FFN replaced by MoE (GShard: every other block)</td>
+<td>Sec. 2.1</td>
+<td>Switch top-1 contrast: Fedus et al. 2022</td>
+</tr>
+<tr>
+<td>E9</td>
+<td>expert = 3 × 4096 × 14336 = 176.2M per layer → 5.64B over 32 layers; 8 experts 45.1B; attention 1.34B + embeddings 0.26B → 46.7B; active 2 × 5.64 + 1.6 = 12.9B</td>
+<td>our arithmetic from Table 1</td>
+<td>ignores norms and router (≈ 1M)</td>
+</tr>
+<tr>
+<td>E10</td>
+<td>memory ∝ 47B sparse params; routing overhead and extra memory loads; better for batched workloads</td>
+<td>Sec. 3, Size and Efficiency</td>
+<td></td>
+</tr>
+<tr>
+<td>E11</td>
+<td>vs GPT-3.5: MMLU 70.6 vs 70.0; MBPP 60.7 vs 52.2; GSM8K 58.4 vs 57.1; WinoGrande 81.2 vs 81.6</td>
+<td>Table 3</td>
+<td>different shot settings than Table 2</td>
+</tr>
+<tr>
+<td>E12</td>
+<td>multilingual MMLU: Fr 70.9/64.3, De 71.5/64.2, Es 72.5/66.0, It 70.9/65.1</td>
+<td>Table 4</td>
+<td></td>
+</tr>
+<tr>
+<td>E13</td>
+<td>passkey 100% regardless of length/position; proof-pile perplexity decreases monotonically</td>
+<td>Sec. 3.2, Fig. 4</td>
+<td>perplexity curve on screen is schematic</td>
+</tr>
+<tr>
+<td>E14</td>
+<td>Instruct: SFT + DPO; MT-Bench 8.30; GPT-3.5-turbo-1106 8.32</td>
+<td>Sec. 4, Table 3</td>
+<td></td>
+</tr>
+<tr>
+<td>E15</td>
+<td>Arena Elo 1121 vs Claude-2.1 1117, GPT-3.5-Turbo best 1117, Gemini Pro 1111, Llama-2-70b-chat 1077, Dec 22 2023</td>
+<td>Fig. 6 caption</td>
+<td></td>
+</tr>
+<tr>
+<td>E16</td>
+<td>BBQ 56.0% vs 51.5%; BOLD more positive sentiment, similar variance</td>
+<td>Sec. 3.3</td>
+<td></td>
+</tr>
+<tr>
+<td>E17</td>
+<td>no obvious topic specialization; DM Mathematics marginally different</td>
+<td>Sec. 5, Fig. 7</td>
+<td></td>
+</tr>
+<tr>
+<td>E18</td>
+<td>&#x27;self&#x27;, indentation, &#x27;Question&#x27; routed to same expert</td>
+<td>Sec. 5, Fig. 8</td>
+<td>code colouring on screen is illustrative</td>
+</tr>
+<tr>
+<td>E19</td>
+<td>ArXiv first-choice repetition: layer 0 14.0%, layer 15 27.9%, layer 31 22.7%; random 12.5%</td>
+<td>Table 5</td>
+<td></td>
+</tr>
+<tr>
+<td>E20</td>
+<td>locality → caching; over-subscription with expert parallelism</td>
+<td>Sec. 5</td>
+<td></td>
+</tr>
+<tr>
+<td>E21</td>
+<td>eval differences: MBPP hand-verified subset; TriviaQA without Wikipedia contexts</td>
+<td>Sec. 3</td>
+<td></td>
+</tr>
+</tbody></table></div>
+<h2>Not claimed</h2>
+<ul>
+<li>No latency or throughput measurements.</li>
+<li>Training data and compute are not described in the paper.</li>
+</ul>
+    </article>
+  </div>
+</body>
+</html>

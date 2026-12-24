@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence Ledger — Batch Normalization (2015) · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">batchnorm</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Evidence Ledger — Batch Normalization (2015)</h1>
+    </div>
+    <article class="content">
+      <p>Primary source: Ioffe &amp; Szegedy, *Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift*, arXiv 1502.03167 <strong>v3</strong> (2 Mar 2015), <a href="https://arxiv.org/abs/1502.03167" target="_blank" rel="noopener">https://arxiv.org/abs/1502.03167</a> — numbers below checked against the v3 PDF text.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>#</th>
+<th>Claim used on screen</th>
+<th>Source location</th>
+<th>Model / workload</th>
+<th>Metric</th>
+<th>Caveat to state</th>
+</tr></thead><tbody>
+<tr>
+<td>E1</td>
+<td>Inception: <strong>31.0·10⁶</strong> steps to 72.2 %; max 72.2 %</td>
+<td>Fig. 3 (table)</td>
+<td>Inception variant, ImageNet LSVRC2012, single-crop val</td>
+<td>steps to 72.2 % / max acc</td>
+<td>training steps, not wall-clock</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>BN-Baseline: <strong>13.3·10⁶</strong> steps; max 72.7 %</td>
+<td>Fig. 3</td>
+<td>BN before each nonlinearity, same training params</td>
+<td>&quot;</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E3</td>
+<td>BN-x5: <strong>2.1·10⁶</strong> steps; max 73.0 % → &quot;14 times fewer steps&quot; (31.0/2.1 ≈ 14.8)</td>
+<td>Fig. 3; Sec. 4.2.2</td>
+<td>BN + Sec. 4.2.1 modifications, LR ×5</td>
+<td>&quot;</td>
+<td>includes 4.2.1 changes (LR, dropout removal, L2, decay, shuffling, LRN removal, less distortion)</td>
+</tr>
+<tr>
+<td>E4</td>
+<td>BN-x30: 2.7·10⁶ steps; max <strong>74.8 %</strong></td>
+<td>Fig. 3</td>
+<td>LR 0.045 (×30)</td>
+<td>&quot;</td>
+<td>best single network in table</td>
+</tr>
+<tr>
+<td>E5</td>
+<td>BN-x5-Sigmoid: max 69.8 % (never reaches 72.2 %)</td>
+<td>Fig. 3</td>
+<td>sigmoid instead of ReLU</td>
+<td>&quot;</td>
+<td>original Inception w/ sigmoid &quot;remained at the accuracy equivalent to chance&quot; (Sec. 4.2.2)</td>
+</tr>
+<tr>
+<td>E6</td>
+<td>Inception LR <strong>0.0015</strong>; ×5 = 0.0075 made original Inception params &quot;reach machine infinity&quot;</td>
+<td>Sec. 4.2.2</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E7</td>
+<td>Scale invariance: BN(Wu) = BN((aW)u); ∂/∂(aW) = (1/a)·∂/∂W</td>
+<td>Sec. 3.3</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E8</td>
+<td>Algorithm 1: μ_B, σ²_B, x̂ = (x−μ)/√(σ²+ε), y = γx̂+β</td>
+<td>Sec. 3, Alg. 1</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E9</td>
+<td>Inference: population stats, Var = m/(m−1)·E_B[σ²_B]; y = γ/√(Var+ε)·x + (β − γE[x]/√(Var+ε))</td>
+<td>Sec. 3.1, Alg. 2</td>
+<td>—</td>
+<td>—</td>
+<td>moving averages mentioned; folding into conv is our derivation from this affine form</td>
+</tr>
+<tr>
+<td>E10</td>
+<td>Ensemble of <strong>6</strong> nets (BN-x30 based): <strong>4.9 %</strong> top-5 val, <strong>4.82 %</strong> test (ILSVRC server); prior best 4.94 % (He et al. 2015)</td>
+<td>Sec. 4.2.3</td>
+<td>multicrop ensemble</td>
+<td>top-5 error</td>
+<td>ensemble + multicrop, not a single network</td>
+</tr>
+<tr>
+<td>E11</td>
+<td>&quot;exceeds the estimated accuracy of human raters&quot;</td>
+<td>Sec. 4.2.3 / abstract</td>
+<td>—</td>
+<td>—</td>
+<td>human figure ≈ 5.1 % comes from Russakovsky et al. 2014 (one trained annotator), not from this paper — label as estimate</td>
+</tr>
+</tbody></table></div>
+<p>Secondary source: Santurkar, Tsipras, Ilyas, Mądry, *How Does Batch Normalization Help Optimization?*, NeurIPS 2018, arXiv 1805.11604 <strong>v5</strong>, <a href="https://arxiv.org/abs/1805.11604" target="_blank" rel="noopener">https://arxiv.org/abs/1805.11604</a></p>
+<div class="table-wrap"><table><thead><tr>
+<th>#</th>
+<th>Claim</th>
+<th>Location</th>
+<th>Caveat</th>
+</tr></thead><tbody>
+<tr>
+<td>S1</td>
+<td>Noise with non-zero mean &amp; non-unit variance injected after each BN layer, changing every step; &quot;noisy BN&quot; trains about as well as standard BN</td>
+<td>Sec. 2.1, Fig. 2</td>
+<td>VGG on CIFAR-10 — not ImageNet Inception</td>
+</tr>
+<tr>
+<td>S2</td>
+<td>BN makes the landscape &quot;significantly smoother&quot;; improved Lipschitzness of loss and gradients (β-smoothness)</td>
+<td>Abstract; Sec. 3.1 Fig. 4; Sec. 4 Thm 4.1–4.2</td>
+<td>theory under stated assumptions</td>
+</tr>
+</tbody></table></div>
+<p>Open item before final: confirm Russakovsky et al. 2014 human top-5 figure (5.1 %) wording against that paper.</p>
+    </article>
+  </div>
+</body>
+</html>

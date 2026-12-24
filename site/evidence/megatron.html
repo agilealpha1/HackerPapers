@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Megatron-LM explainer: evidence ledger · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">megatron</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Megatron-LM explainer: evidence ledger</h1>
+    </div>
+    <article class="content">
+      <p>Source: Mohammad Shoeybi*, Mostofa Patwary*, Raul Puri*, Patrick LeGresley, Jared Casper, Bryan Catanzaro (NVIDIA). *Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism.* arXiv 1909.08053v4, 13 Mar 2020 (<code>source/paper.pdf</code>, <code>source/flat1.txt</code>). No venue printed; cited as an arXiv preprint (2019).</p>
+<div class="table-wrap"><table><thead><tr>
+<th>#</th>
+<th>Claim</th>
+<th>Location</th>
+<th>Value</th>
+</tr></thead><tbody>
+<tr>
+<td>E1</td>
+<td>8.3B on 512 GPUs, 15.1 PFLOPS sustained</td>
+<td>Abstract, Sec. 1</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>WikiText103 zero-shot ppl 10.81 vs previous SOTA 15.79</td>
+<td>Table 3</td>
+<td>exact (abstract rounds 10.8 / 15.8)</td>
+</tr>
+<tr>
+<td>E3</td>
+<td>A few communication ops in native PyTorch, no compiler</td>
+<td>Abstract, Sec. 3</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E4</td>
+<td>Authors, NVIDIA</td>
+<td>p.1</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E5</td>
+<td>1.2B config fits a single GPU; 8.3B requires 8-way MP</td>
+<td>Sec. 5.1, Table 1</td>
+<td>as stated (V100 32GB)</td>
+</tr>
+<tr>
+<td>E6</td>
+<td>GPipe, Mesh-TensorFlow require rewriting model and custom compilers</td>
+<td>Sec. 1</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E7</td>
+<td>Y = GeLU(XA); row split needs sync before GeLU; column split independent</td>
+<td>Sec. 3, Eq. 1–3</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E8</td>
+<td>Second GEMM split by rows; one all-reduce forward (g), one backward (f)</td>
+<td>Sec. 3, Fig. 3a</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E9</td>
+<td>Q, K, V column-parallel per head, output linear row-parallel</td>
+<td>Sec. 3, Fig. 3b</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E10</td>
+<td>2 all-reduces forward + 2 backward per layer</td>
+<td>Sec. 3, Fig. 4</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E11</td>
+<td>f: identity forward / all-reduce backward; g: the conjugate</td>
+<td>Code 1, Fig. 3</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E12</td>
+<td>Vocab 50,257 padded to 51,200 (divisible by 128 × 8 = 1024)</td>
+<td>Sec. 5.1</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E13</td>
+<td>Fuse parallel GEMM with cross-entropy: b × s × v → b × s</td>
+<td>Sec. 3</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E14</td>
+<td>Duplicate LayerNorm params, dropout, residual on each GPU; each worker optimizes its own params</td>
+<td>Sec. 3</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E15</td>
+<td>Baseline 1.2B on 1 GPU: 39 TFLOPS, 30% of peak (DGX-2H)</td>
+<td>Sec. 1, 5.1</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E16</td>
+<td>Table 1: 1.2B/1 GPU, 2.5B/2, 4.2B/4, 8.3B/8; MP+DP 64/128/256/512 GPUs</td>
+<td>Table 1</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E17</td>
+<td>Weak-scaling efficiency MP 100/95/82/77%; MP+DP 96/83/79/74%</td>
+<td>Fig. 5</td>
+<td>figure labels</td>
+</tr>
+<tr>
+<td>E18</td>
+<td>NVSwitch 300 GB/s inside server; 100 GB/s between servers</td>
+<td>Sec. 5</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E19</td>
+<td>GPT-2 WikiText103 ppl 19.31 / 12.76 / 10.81 (355M / 2.5B / 8.3B); LAMBADA 66.51% vs 63.24%</td>
+<td>Table 3</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E20</td>
+<td>Prior work: degradation beyond BERT-large (336M); rearranging LayerNorm/residual order removes instabilities</td>
+<td>Sec. 5.3, Fig. 7</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E21</td>
+<td>RACE test: Megatron-3.9B 89.5, ensemble 90.9; ALBERT ensemble 89.4</td>
+<td>Table 5</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E22</td>
+<td>&gt; 16B params needs more than 16 GPUs of a DGX-2H; hybrid inter-layer/inter-node suggested</td>
+<td>Sec. 7</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E23</td>
+<td>Weak scaling (model grows with GPUs)</td>
+<td>Sec. 5.1</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E24</td>
+<td>Abstract: 76% scaling efficiency; Fig. 5 / Sec. 5.1: 74% at 512 GPUs</td>
+<td>Abstract vs Sec. 5.1</td>
+<td>inconsistency in paper; our check: 39 TF × 512 × 0.76 = 15.2 PF, × 0.74 = 14.8 PF</td>
+</tr>
+</tbody></table></div>
+    </article>
+  </div>
+</body>
+</html>

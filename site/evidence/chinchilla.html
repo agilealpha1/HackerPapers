@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chinchilla explainer: evidence ledger · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">chinchilla</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Chinchilla explainer: evidence ledger</h1>
+    </div>
+    <article class="content">
+      <p>Source: Hoffmann*, Borgeaud*, Mensch*, … Sifre* (DeepMind). *Training Compute-Optimal Large Language Models.* arXiv 2203.15556v1 (<code>source/paper.pdf</code>, <code>source/flat.txt</code>). Venue NeurIPS 2022: not printed in this arXiv PDF; stated from the proceedings listing.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>#</th>
+<th>Claim</th>
+<th>Location</th>
+<th>Value</th>
+</tr></thead><tbody>
+<tr>
+<td>E1</td>
+<td>Gopher 280B / 300B tokens; Chinchilla 70B / 1.4T tokens; same compute</td>
+<td>Table 1, Sec. 4</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>MMLU 5-shot: Gopher 60.0%, Chinchilla 67.6% (abstract says 67.5%)</td>
+<td>Table 6, Abstract</td>
+<td>exact; we use Table 6</td>
+</tr>
+<tr>
+<td>E3</td>
+<td>Scale model size and tokens equally; double size → double tokens</td>
+<td>Abstract</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E4</td>
+<td>Authors, DeepMind</td>
+<td>p.1</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E5</td>
+<td>FLOPs ≈ 6ND</td>
+<td>Sec. 3.3</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E6</td>
+<td>Kaplan et al. 2020: 10× compute → 5.5× size, 1.8× tokens; exponent 0.73 / 0.27</td>
+<td>Sec. 1, Table 2</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E7</td>
+<td>GPT-3 175B/300B, Jurassic 178B/300B, Gopher 280B/300B, MT-NLG 530B/270B</td>
+<td>Table 1</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E8</td>
+<td>Over 400 models, 70M to over 16B params, 5B to 500B tokens</td>
+<td>Abstract, Sec. 1</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E9</td>
+<td>Approach 1: 70M–10B, 4 cosine cycle lengths each; a = 0.50, b = 0.50</td>
+<td>Sec. 3.1, Table 2</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E10</td>
+<td>Kaplan used fixed LR schedule (cosine to 130B tokens) → intermediate losses overestimated; most Kaplan runs small, many &lt; 100M; most runs here &gt; 500M</td>
+<td>Sec. 2</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E11</td>
+<td>Approach 2: 9 budgets 6e18 to 3e21 FLOPs; parabola fit; a = 0.49, b = 0.51</td>
+<td>Sec. 3.2, Table 2</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E12</td>
+<td>Approach 3: L = E + A/N^α + B/D^β; E = 1.69, A = 406.4, B = 410.7, α = 0.34, β = 0.28; a = 0.46, b = 0.54</td>
+<td>Sec. 3.3, App. D.2 Eq. 10, Table 2</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E13</td>
+<td>Approach 3 projects 40B for Gopher budget; optimal size for Gopher budget between 40 and 70B</td>
+<td>Fig. 4, Sec. 4</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E14</td>
+<td>Table 3 (Approach 1): 1B → 20.2B tokens; 10B → 205.1B; 67B → 1.5T at 5.76e23 FLOPs</td>
+<td>Table 3</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E15</td>
+<td>≈ 20 tokens per parameter</td>
+<td>Table 3</td>
+<td>our arithmetic (20.2B / 1B, 205.1B / 10B)</td>
+</tr>
+<tr>
+<td>E16</td>
+<td>175B model should get 4.41e24 FLOPs and over 4.2T tokens</td>
+<td>Sec. 3.4</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E17</td>
+<td>MMLU better on 51/57, same 2, worse 4; forecast June 2023: 63.4%</td>
+<td>Fig. 6, Table 6</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E18</td>
+<td>BIG-bench 65.1% vs 54.4%</td>
+<td>Sec. 4.2.4</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E19</td>
+<td>LAMBADA 77.4 vs Gopher 74.5, MT-NLG 76.6</td>
+<td>Table 7</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E20</td>
+<td>Winogrande 74.9 vs 70.1; TruthfulQA 0-shot 43.6 vs 29.5</td>
+<td>Table 8, Sec. 4.2.5</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E21</td>
+<td>4× smaller → lower memory and inference cost</td>
+<td>Sec. 4</td>
+<td>as stated; &quot;about 4×&quot; our arithmetic</td>
+</tr>
+<tr>
+<td>E22</td>
+<td>Limitations: two large runs; power-law assumption, concavity → may overestimate optimal size; &lt; 1 epoch</td>
+<td>Sec. 5</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E23</td>
+<td>Chinchilla used AdamW, slightly modified tokenizer (94.15% same tokens)</td>
+<td>Sec. 4.1</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E24</td>
+<td>Leakage caution on LM benchmarks (4× more data)</td>
+<td>Sec. 4.2.1</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E25</td>
+<td>Optimization target is training FLOPs (Eq. 1)</td>
+<td>Eq. 1</td>
+<td>as stated; &quot;not serving cost&quot; our framing</td>
+</tr>
+</tbody></table></div>
+    </article>
+  </div>
+</body>
+</html>

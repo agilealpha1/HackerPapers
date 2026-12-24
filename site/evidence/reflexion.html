@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EVIDENCE — Reflexion: Language Agents with Verbal Reinforcement Learning · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">reflexion</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>EVIDENCE — Reflexion: Language Agents with Verbal Reinforcement Learning</h1>
+    </div>
+    <article class="content">
+      <p>Shinn, Cassano, Berman, Gopinath, Narasimhan, Yao (Northeastern University, MIT, Princeton University), arXiv 2303.11366v4.</p>
+<p>Source: <code>source/paper.pdf</code> (19 pages), text in <code>source/flat.txt</code>.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Claim</th>
+<th>Source</th>
+<th>Note</th>
+</tr></thead><tbody>
+<tr>
+<td>HumanEval PY pass@1: GPT-4 80.1, Reflexion 91.0</td>
+<td>Table 1, Abstract</td>
+<td></td>
+</tr>
+<tr>
+<td>Reinforce via linguistic feedback, no weight updates; episodic memory buffer</td>
+<td>Abstract</td>
+<td></td>
+</tr>
+<tr>
+<td>RL needs extensive samples and fine-tuning</td>
+<td>Abstract</td>
+<td></td>
+</tr>
+<tr>
+<td>Actor / Evaluator / Self-Reflection; evaluator variants (EM, heuristic, LLM); unit tests for code</td>
+<td>Sec. 3, 4.3</td>
+<td></td>
+</tr>
+<tr>
+<td>&quot;pan in stove burner&quot; reflection</td>
+<td>Fig. 1</td>
+<td>Paraphrased from figure text</td>
+</tr>
+<tr>
+<td>Short-term = trajectory; long-term = reflections; memory 3 (ALFWorld, HotpotQA), 1 (code)</td>
+<td>Sec. 3, 4</td>
+<td></td>
+</tr>
+<tr>
+<td>ALFWorld: 134 envs, ReAct actor, GPT-3; heuristic: same action/response &gt;3 cycles or &gt;30 actions; 130/134; ReAct-only halts between trials 6 and 7; hallucination ≈22%; +22% absolute in 12 steps</td>
+<td>Sec. 4.1, Sec. 1</td>
+<td>&quot;I now have the pan&quot; thought in ch4 is illustrative</td>
+</tr>
+<tr>
+<td>HotpotQA 100 questions, EM binary signal; baselines don&#x27;t improve on retries</td>
+<td>Sec. 4.2</td>
+<td></td>
+</tr>
+<tr>
+<td>Table 5: ReAct text-davinci-003 0.30 → 0.55; CoT (GT) GPT-4 0.68 → 0.80</td>
+<td>App. A, Table 5</td>
+<td></td>
+</tr>
+<tr>
+<td>Self-reflection +8% absolute over episodic memory</td>
+<td>Sec. 4.2, Fig. 4c</td>
+<td></td>
+</tr>
+<tr>
+<td>Up to 6 self-generated tests; pass@1 eligible</td>
+<td>Sec. 4.3</td>
+<td></td>
+</tr>
+<tr>
+<td>HumanEval RS 60.0 → 68.0; LeetCode Hard 7.5 → 15.0 (40 problems after Oct 8 2022); MBPP PY 80.1 → 77.1</td>
+<td>Table 1</td>
+<td></td>
+</tr>
+<tr>
+<td>False positive rate MBPP 16.3% vs HumanEval 1.4%</td>
+<td>Sec. 4.3</td>
+<td></td>
+</tr>
+<tr>
+<td>Ablation (Rust, 50 hardest): base 60, no tests 52, no reflection 60, full 68</td>
+<td>Table 3</td>
+<td></td>
+</tr>
+<tr>
+<td>StarChat-beta 0.26 → 0.26; self-correction emergent in stronger models</td>
+<td>App. A, Table 4</td>
+<td></td>
+</tr>
+<tr>
+<td>Limitations: local minima, sliding window memory, testing limits</td>
+<td>Sec. 5</td>
+<td></td>
+</tr>
+<tr>
+<td>NeurIPS 2023 venue</td>
+<td>Our knowledge</td>
+<td>Not printed in this arXiv version</td>
+</tr>
+<tr>
+<td>&quot;Needs several attempts and a success signal&quot;</td>
+<td>Our note</td>
+<td></td>
+</tr>
+<tr>
+<td>&quot;Building block for coding agents&quot;</td>
+<td>Our framing</td>
+<td></td>
+</tr>
+</tbody></table></div>
+    </article>
+  </div>
+</body>
+</html>

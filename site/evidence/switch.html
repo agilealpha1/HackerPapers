@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence ledger: Switch Transformer · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">switch</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Evidence ledger: Switch Transformer</h1>
+    </div>
+    <article class="content">
+      <p>Source: Fedus, Zoph, Shazeer, *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity*, JMLR 23 (2022), <a href="https://arxiv.org/abs/2101.03961" target="_blank" rel="noopener">https://arxiv.org/abs/2101.03961</a> (v3). Local copy: <code>source/switch.pdf</code>.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>#</th>
+<th>Claim</th>
+<th>Source</th>
+<th>Notes</th>
+</tr></thead><tbody>
+<tr>
+<td>E1</td>
+<td>Switch-Base 64 experts reaches T5-Base quality in one-seventh the time</td>
+<td>Fig. 5, Sec. 3.2</td>
+<td>32 TPUv3 cores, equal FLOPs per example, pre-training</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>Switch-Base 7B vs T5-Base 0.2B parameters, both 124B FLOPs/seq</td>
+<td>Table 9</td>
+<td></td>
+</tr>
+<tr>
+<td>E3</td>
+<td>Switch-C 1571B (1.6T) parameters, 2048 experts, 890B FLOPs/seq; T5-XXL 11B, 6.3T FLOPs/seq</td>
+<td>Table 9</td>
+<td></td>
+</tr>
+<tr>
+<td>E4</td>
+<td>Switch-C 4× faster to a fixed perplexity than T5-XXL</td>
+<td>Table 9 caption, Abstract</td>
+<td>same compute budget</td>
+</tr>
+<tr>
+<td>E5</td>
+<td>MoE replaces FFN with experts + router; prior MoE hindered by complexity, communication, instability</td>
+<td>Abstract, Sec. 1</td>
+<td></td>
+</tr>
+<tr>
+<td>E6</td>
+<td>router: h = Wr·x, softmax over N experts, top-1, y = pᵢ(x)Eᵢ(x)</td>
+<td>Eq. 1–2, Sec. 2.1</td>
+<td></td>
+</tr>
+<tr>
+<td>E7</td>
+<td>gate value keeps router differentiable</td>
+<td>Sec. 2.1</td>
+<td></td>
+</tr>
+<tr>
+<td>E8</td>
+<td>earlier work conjectured k &gt; 1 needed; k = 1 preserves quality; expert batch at least halved, less routing compute and communication</td>
+<td>Sec. 2.1</td>
+<td></td>
+</tr>
+<tr>
+<td>E9</td>
+<td>Fig. 2 example p = 0.65, p = 0.8</td>
+<td>Fig. 2</td>
+<td>other router probabilities on screen are illustrative</td>
+</tr>
+<tr>
+<td>E10</td>
+<td>expert capacity = tokens/experts × capacity factor; overflow tokens skip via residual; typically &lt; 1% dropped</td>
+<td>Eq. 3, Sec. 2.2, Fig. 3</td>
+<td>12-token example is ours</td>
+</tr>
+<tr>
+<td>E11</td>
+<td>aux loss = α·N·Σ fᵢ·Pᵢ, α = 10⁻², swept 10⁻¹…10⁻⁵</td>
+<td>Eq. 4–6</td>
+<td></td>
+</tr>
+<tr>
+<td>E12</td>
+<td>selective precision: float32 −1.718 @1160; bfloat16 −3.780 diverged @1390; selective −1.716 @1390</td>
+<td>Table 2</td>
+<td>32 experts</td>
+</tr>
+<tr>
+<td>E13</td>
+<td>init scale 0.1: −2.72 ± 0.01; 1.0: −3.60 ± 0.68</td>
+<td>Table 3</td>
+<td>3 seeds, 3.5k steps</td>
+</tr>
+<tr>
+<td>E14</td>
+<td>expert dropout 0.4 / 0.1 elsewhere: GLUE 84.7 → 85.2</td>
+<td>Table 4</td>
+<td></td>
+</tr>
+<tr>
+<td>E15</td>
+<td>Fig. 4: 223M (T5-Base) to 256 experts 14.7B; loss improves</td>
+<td>Fig. 4 caption</td>
+<td>on-screen curve is schematic</td>
+</tr>
+<tr>
+<td>E16</td>
+<td>Switch-Base 64e beats T5-Large (3.5× FLOPs) by 2.5×</td>
+<td>Fig. 6, Sec. 3.3</td>
+<td></td>
+</tr>
+<tr>
+<td>E17</td>
+<td>Table 1 hours to −1.50: Switch-Base cf1.0 62.8; MoE-Base cf1.0 80.1; T5-Large 131.1; T5-Base not achieved</td>
+<td>Table 1</td>
+<td>128 experts; narration rounds 62.8 → 63</td>
+</tr>
+<tr>
+<td>E18</td>
+<td>SuperGLUE: T5-Base 75.1, Switch-Base 79.5; T5-Large 82.7, Switch-Large 84.7</td>
+<td>Table 5</td>
+<td></td>
+</tr>
+<tr>
+<td>E19</td>
+<td>ARC: T5-Base 35.5 vs Switch-Base 32.8 (Challenge); T5-Large 68.8 vs Switch-Large 66.0 (Easy)</td>
+<td>Table 5</td>
+<td></td>
+</tr>
+<tr>
+<td>E20</td>
+<td>all 101 languages improve over mT5-Base; 91% ≥ 4× speedup</td>
+<td>Sec. 4.3, Fig. 7</td>
+<td></td>
+</tr>
+<tr>
+<td>E21</td>
+<td>distillation keeps ~30% of the quality gain; up to 99% compression</td>
+<td>Sec. 1, 4.2, 7</td>
+<td>28% at 99%</td>
+</tr>
+<tr>
+<td>E22</td>
+<td>even 2 experts help; fits common GPUs/TPUs</td>
+<td>Sec. 7, Appendix D</td>
+<td></td>
+</tr>
+<tr>
+<td>E23</td>
+<td>Switch-XXL 395B sometimes unstable</td>
+<td>Sec. 5.6, 8</td>
+<td></td>
+</tr>
+<tr>
+<td>E24</td>
+<td>SQuAD: Switch-C 87.7 vs Switch-XXL 89.6</td>
+<td>Sec. 8</td>
+<td></td>
+</tr>
+</tbody></table></div>
+<h2>Not claimed</h2>
+<ul>
+<li>No inference latency or serving throughput numbers.</li>
+<li>&quot;Work per token stays flat&quot;: FLOPs per token match; router adds O(d_model × experts) and communication.</li>
+</ul>
+    </article>
+  </div>
+</body>
+</html>

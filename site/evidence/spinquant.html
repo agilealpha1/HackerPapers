@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SpinQuant explainer: evidence ledger · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">spinquant</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>SpinQuant explainer: evidence ledger</h1>
+    </div>
+    <article class="content">
+      <p>Source: Liu*, Zhao*, Fedorov, Soran, Choudhary, Krishnamoorthi, Chandra, Tian, Blankevoort (Meta). *SpinQuant: LLM Quantization with Learned Rotations.* ICLR 2025. arXiv 2405.16406v4 (<code>source/paper.pdf</code>, <code>source/flat.txt</code>). Code: <a href="https://github.com/facebookresearch/SpinQuant" target="_blank" rel="noopener">https://github.com/facebookresearch/SpinQuant</a></p>
+<div class="table-wrap"><table><thead><tr>
+<th>#</th>
+<th>Claim</th>
+<th>Location</th>
+<th>Value</th>
+</tr></thead><tbody>
+<tr>
+<td>E1</td>
+<td>Mistral-7B W4A4KV4 8-task zero-shot avg: random Hadamard R1–4 52.4 · SpinQuant_had 68.6 (+16.2) · FP 71.0</td>
+<td>Table 2, Table 1</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>Random rotations differ by up to 13 points (100 trials, Llama-2-7B W4A4); random Hadamard up to 6 points</td>
+<td>Sec. 2.2, Fig. 4</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E3</td>
+<td>Rotations learned with weights frozen; ~25 min for Llama-2-7B</td>
+<td>Sec. 3.2, 4.1</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E4</td>
+<td>Llama-2-7B W4A4KV4: 64.0 vs FP 66.9 (gap 2.9); +19.1 over LLM-QAT (44.9), +25.0 over SmoothQuant (39.0)</td>
+<td>Abstract, Table 1</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E5</td>
+<td>Authors, Meta, ICLR 2025</td>
+<td>p.1</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E6</td>
+<td>Quantizer Eq. 1; symmetric α = max abs / (2^(N−1) − 1) → 15 levels at 4 bits</td>
+<td>Eq. 1</td>
+<td>exact; &quot;15 levels&quot; our arithmetic</td>
+</tr>
+<tr>
+<td>E7</td>
+<td>Kurtosis &gt; 200 in many layers; ≈ 3 after random rotation (Llama-2-7B)</td>
+<td>Sec. 2.1, Fig. 3</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E8</td>
+<td>Rotations in pairs folded into weights; full-precision output unchanged</td>
+<td>Sec. 1, 3.1</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E9</td>
+<td>Toy 3D: max magnitudes [2, 0.5, 0.5] → [1, 1, 1.414] by 45° rotations</td>
+<td>Sec. 4.4, Fig. 6</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E10</td>
+<td>Fig. 4 ranges (figure-read): random ≈ 38–55, Hadamard ≈ 53–61, Cayley ≈ 61–62.5</td>
+<td>Fig. 4</td>
+<td>figure-read, ≈</td>
+</tr>
+<tr>
+<td>E11</td>
+<td>Learned rotation beats best of 100 random / Hadamard seeds; minimal variance across seeds</td>
+<td>Sec. 3.2</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E12</td>
+<td>R1 residual (D×D), R2 head-wise value / out-proj (Dhead×Dhead, per layer), both merged; R3 (Q/K after RoPE, KV cache), R4 (before down-proj) online Hadamard</td>
+<td>Sec. 3.1, Fig. 1</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E13</td>
+<td>SpinQuant_no-had: only weights replaced, no kernel; SpinQuant_had: two online Hadamards per block vs four in QuaRot</td>
+<td>Sec. 4.2, 4.3.4</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E14</td>
+<td>Objective argmin over Stiefel manifold of L_Q(R1, R2 \</td>
+<td>W, X)</td>
+<td>Eq. 2</td>
+</tr>
+<tr>
+<td>E15</td>
+<td>Cayley SGD: Y skew-symmetric from gradient; R′ = (I − α/2 Y)⁻¹(I + α/2 Y) R orthonormal; ~2× SGD cost</td>
+<td>Eq. 3–4</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E16</td>
+<td>800 WikiText-2 samples, 100 iterations, lr 1.5 → 0, init random Hadamard; 25 min (7B), 3.5 h (70B)</td>
+<td>Sec. 4.1</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E17</td>
+<td>Rotation optimized with activations quantized, weights 16-bit; GPTQ after (Table 3: 64.0 vs 60.9 W4A4KV4)</td>
+<td>Sec. 4.3.2, Table 3</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E18</td>
+<td>Table 2 W4A4KV4: Llama-3 8B 63.9 → 65.5; Mistral 52.4 → 68.6</td>
+<td>Table 2</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E19</td>
+<td>Table 4 RTN W4A4KV4 Llama-2-7B: FP rot 48.3 ± 2.7, Hadamard 58.7 ± 1.0, Cayley (either init) 61.5</td>
+<td>Table 4</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E20</td>
+<td>Table 5 Llama-3-70B W4A4KV4 RTN: QuaRot 41.3, SpinQuant 70.1, FP 74.5</td>
+<td>Table 5</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E21</td>
+<td>Table 1 W4A4KV4 gaps 13B 1.4, 70B 1.7</td>
+<td>Table 1</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E22</td>
+<td>Mistral-7B 4-8-8: RTN 58.9 → SpinQuant_no-had 69.4 (FP 71.0)</td>
+<td>Table 1</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E23</td>
+<td>Llama-3 8B on MacBook M1 Pro CPU: 177.15 / 58.88 (no-had W4A8) / 63.90 (had W4A8) ms/token; ~8% Hadamard overhead</td>
+<td>Table 6, Sec. 4.5</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E24</td>
+<td>Llama-3 8B W4A4KV4 65.5 vs FP 69.6 (gap 4.1); Llama-3.2 1B 53.4 vs 56.9 (gap 3.5)</td>
+<td>Table 1</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E25</td>
+<td>SmoothQuant / LLM-QAT / GPTQ run from public code; OmniQuant / AWQ / QuIP# quoted</td>
+<td>Table 1 caption</td>
+<td>as stated</td>
+</tr>
+</tbody></table></div>
+    </article>
+  </div>
+</body>
+</html>

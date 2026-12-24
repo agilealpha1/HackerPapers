@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence ledger: DistServe · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">distserve</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Evidence ledger: DistServe</h1>
+    </div>
+    <article class="content">
+      <p>Source: Zhong, Liu, Chen, Hu, Zhu, Liu, Jin, Zhang, *DistServe: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving*, OSDI 2024, <a href="https://arxiv.org/abs/2401.09670" target="_blank" rel="noopener">https://arxiv.org/abs/2401.09670</a> (v3, 6 Jun 2024). Local copy: <code>source/distserve.pdf</code>.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>#</th>
+<th>Claim</th>
+<th>Source</th>
+<th>Notes</th>
+</tr></thead><tbody>
+<tr>
+<td>E1</td>
+<td>13B model, one A100 80GB, input 512 / output 64: colocated goodput ≈ 1.6 req/s</td>
+<td>Sec. 1, Fig. 1</td>
+<td>existing system = vLLM [32]; 90% SLO attainment</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>prefill-only 5.6 req/s, decode-only 10 req/s</td>
+<td>Sec. 1, Fig. 1</td>
+<td></td>
+</tr>
+<tr>
+<td>E3</td>
+<td>2 prefill + 1 decode GPU → 10 req/s, 3.3 per GPU, 2.1×</td>
+<td>Sec. 1</td>
+<td>the paper says &quot;Ideally&quot;; an idealized calculation, not a measurement</td>
+</tr>
+<tr>
+<td>E4</td>
+<td>TTFT = prefill duration; TPOT = avg time per token after the first</td>
+<td>Sec. 1</td>
+<td></td>
+</tr>
+<tr>
+<td>E5</td>
+<td>goodput = max request rate meeting SLO attainment goal (e.g. 90%) per GPU</td>
+<td>Sec. 1</td>
+<td></td>
+</tr>
+<tr>
+<td>E6</td>
+<td>Chatbot OPT-13B SLOs: TTFT 0.25 s, TPOT 0.1 s</td>
+<td>Table 1</td>
+<td></td>
+</tr>
+<tr>
+<td>E7</td>
+<td>adding one prefill to a decode batch slows both; worse with longer prefill</td>
+<td>Sec. 2.3, Fig. 2</td>
+<td>shown schematically, no values read off</td>
+</tr>
+<tr>
+<td>E8</td>
+<td>chunked prefill with piggyback alleviates but does not eliminate; O(N²) KV chunk loads</td>
+<td>Sec. 2.3</td>
+<td>the authors&#x27; argument against chunking</td>
+</tr>
+<tr>
+<td>E9</td>
+<td>separate scheduling → queueing; priority breaks the other phase</td>
+<td>Sec. 2.3</td>
+<td></td>
+</tr>
+<tr>
+<td>E10</td>
+<td>prefill instance sends first token + KV cache to decoding instance; multiple prefill per decode instance</td>
+<td>Sec. 2.3 Opportunities</td>
+<td></td>
+</tr>
+<tr>
+<td>E11</td>
+<td>M/D/1: Avg_TTFT = D + RD²/(2(1−RD)); inter-op = D + RD²/(4(2−RD)); intra-op = D/K + RD²/(2K(K−RD)), 1 &lt; K &lt; 2</td>
+<td>Sec. 3.1, Eq. 1–3</td>
+<td>curves on screen drawn from these equations with D = 1, K = 1.6 (our plot)</td>
+</tr>
+<tr>
+<td>E12</td>
+<td>intra-op better at low rate, inter-op at high rate</td>
+<td>Sec. 3.1, Fig. 4(a)</td>
+<td>measured 66B on 2 A100s</td>
+</tr>
+<tr>
+<td>E13</td>
+<td>OPT-175B placement: prefill inter-op 3 × intra-op 3; decode inter-op 3 × intra-op 4</td>
+<td>Sec. 6.2</td>
+<td></td>
+</tr>
+<tr>
+<td>E14</td>
+<td>OPT-66B, 512 tokens: KV ≈ 1.13 GB; 10 rps → 11.3 GB/s ≈ 90 Gbps</td>
+<td>Sec. 3.3</td>
+<td></td>
+</tr>
+<tr>
+<td>E15</td>
+<td>testbed 4 nodes × 8 A100-80GB with NVLink; cross-node 25 Gbps; NVLink A100 peak 600 GB/s</td>
+<td>Sec. 6.1, 3.3</td>
+<td></td>
+</tr>
+<tr>
+<td>E16</td>
+<td>KV transfer &lt; 0.1% of total latency (OPT-175B, ShareGPT); &gt; 95% of transfers &lt; 30 ms</td>
+<td>Sec. 6.3, Fig. 10</td>
+<td></td>
+</tr>
+<tr>
+<td>E17</td>
+<td>Chatbot (ShareGPT): 2.0–4.6× rate vs vLLM; 1.6–7.4× vs DeepSpeed-MII; 1.8–3.2× tighter SLO vs vLLM, 1.7–1.8× vs DeepSpeed-MII</td>
+<td>Sec. 6.2, Fig. 8</td>
+<td>OPT-13B/66B/175B; DeepSpeed-MII cannot serve 175B</td>
+</tr>
+<tr>
+<td>E18</td>
+<td>Code completion (HumanEval, OPT-66B): 5.7× rate, 1.4× tighter SLO vs vLLM; 1.6× / 1.4× vs DeepSpeed-MII</td>
+<td>Sec. 6.2, Fig. 9(a)</td>
+<td></td>
+</tr>
+<tr>
+<td>E19</td>
+<td>Summarization (LongBench, OPT-66B): 4.3× rate, 12.6× tighter SLO vs vLLM; 1.8× / 2.6× vs DeepSpeed-MII</td>
+<td>Sec. 6.2, Fig. 9(b)</td>
+<td>inputs capped at 2048 tokens</td>
+</tr>
+<tr>
+<td>E20</td>
+<td>Abstract: &quot;7.4× more requests or 12.6× tighter SLO&quot;</td>
+<td>Abstract</td>
+<td>7.4× is the max vs DeepSpeed-MII (chatbot); 12.6× is vs vLLM (summarization)</td>
+</tr>
+<tr>
+<td>E21</td>
+<td>OPT (classic MHA) chosen to stress transfer; GQA/MQA models transfer less; FP16</td>
+<td>Sec. 6.1</td>
+<td></td>
+</tr>
+<tr>
+<td>E22</td>
+<td>Poisson arrival times (datasets lack timestamps); SLOs set empirically</td>
+<td>Sec. 6.1</td>
+<td></td>
+</tr>
+<tr>
+<td>E23</td>
+<td>no preemption / fault tolerance; one decoding instance failure can affect the prefill instances mapped to it</td>
+<td>Sec. 4.4</td>
+<td></td>
+</tr>
+</tbody></table></div>
+<h2>Not claimed</h2>
+<ul>
+<li>No comparison with Sarathi-Serve numbers; the chunking critique is stated as the authors&#x27; argument.</li>
+<li>The 2.1× opening figure is not presented as a measured result.</li>
+<li>Speedups are not combined across workloads or baselines.</li>
+</ul>
+    </article>
+  </div>
+</body>
+</html>

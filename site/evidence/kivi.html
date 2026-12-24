@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KIVI explainer: evidence ledger · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">kivi</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>KIVI explainer: evidence ledger</h1>
+    </div>
+    <article class="content">
+      <p>Source: Liu*, Yuan*, Jin, Zhong, Xu, Braverman, Chen, Hu. *KIVI: A Tuning-Free Asymmetric 2bit Quantization for KV Cache.* ICML 2024 (PMLR 235). arXiv 2402.02750v2 (<code>source/paper.pdf</code>, text in <code>source/flat.txt</code>).</p>
+<div class="table-wrap"><table><thead><tr>
+<th>#</th>
+<th>Claim on screen / in narration</th>
+<th>Paper location</th>
+<th>Value in paper</th>
+</tr></thead><tbody>
+<tr>
+<td>E1</td>
+<td>Llama-2-13B CoQA: 16-bit 66.37 · 2-bit K-T V-C 2.80 · 2-bit K-C V-T 63.53</td>
+<td>Table 1</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>2.6× less peak memory (incl. weights), up to 4× batch, 2.35–3.47× throughput, no fine-tuning</td>
+<td>Abstract, Sec. 1</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E3</td>
+<td>Authors, Rice / Texas A&amp;M / Stevens / CMU; ICML 2024</td>
+<td>p.1</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E4</td>
+<td>PaLM-540B, batch 512, context 2048 → 3 TB KV cache, 3× params</td>
+<td>Sec. 1 (citing Pope et al. 2023)</td>
+<td>as stated; &quot;≈ 1 TB weights&quot; = 3 TB ÷ 3 (our arithmetic)</td>
+</tr>
+<tr>
+<td>E5</td>
+<td>Every generated token loads the whole KV cache while compute idles</td>
+<td>Sec. 1, Sec. 2</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E6</td>
+<td>Other routes: MQA / GQA (need training), eviction (H2O), offloading / paging (FlexGen, vLLM)</td>
+<td>Sec. 1</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E7</td>
+<td>16 → 4 bits = 4×, 16 → 2 bits = 8× fewer bytes</td>
+<td>our arithmetic (ignores scale / zero-point overhead and the residual)</td>
+<td>labeled</td>
+</tr>
+<tr>
+<td>E8</td>
+<td>Prior KV quantization: 4-bit round-to-nearest, per-token (FlexGen)</td>
+<td>Sec. 1, 3.1, Sec. 5</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E9</td>
+<td>Q(X) = round((X − z)/s), z = min X, s = (max − min)/(2^B − 1)</td>
+<td>Sec. 3.1</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E10</td>
+<td>Per-token vs per-channel groups; group size 32</td>
+<td>Fig. 1, Sec. 3.1, 4.1</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E11</td>
+<td>Table 1 rows: 4-bit T/T 66.48 · 2-bit T/T 52.93 · C/C 2.88 · T/C 2.80 · C/T 63.53</td>
+<td>Table 1</td>
+<td>exact (simulated / fake quantization)</td>
+</tr>
+<tr>
+<td>E12</td>
+<td>Keys: a few fixed channels with very large magnitudes; values: no outlier pattern</td>
+<td>Fig. 2, Sec. 3.2</td>
+<td>as stated (heatmap is a schematic redraw)</td>
+</tr>
+<tr>
+<td>E13</td>
+<td>Attention-score error: K per-token 47.00 vs per-channel 9.60 (≈ 5×)</td>
+<td>Table 2</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E14</td>
+<td>Attention sparsity 84.3%; output error Δ: V per-token 3.55 vs per-channel 49.89 (≈ 15×)</td>
+<td>Table 2, Eq. 2</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E15</td>
+<td>Grouped part (G = 32) quantized, residual (≤ R = 128) full precision; values via queue</td>
+<td>Sec. 3.3, 4.1</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E16</td>
+<td>Attention = Concat(tQ·Q(X_Kg)ᵀ, tQ·X_Krᵀ); dequantization fused into matmul (CUDA), quantization kernel in Triton</td>
+<td>Eq. 3, Sec. 3.3</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E17</td>
+<td>Llama-2-13B GSM8K: 16-bit 22.67 · fake 2-bit K-C V-T 12.21 · KIVI-2 20.77</td>
+<td>Table 3</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E18</td>
+<td>Llama-2-7B CoQA 63.88 → 63.05; Mistral-7B GSM8K 38.36 → 36.01</td>
+<td>Table 3</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E19</td>
+<td>LongBench averages: Llama2-7B 44.52 → 44.27, Mistral-7B 46.58 → 45.85; all six models move &lt; 1 point</td>
+<td>Table 4</td>
+<td>exact; max change 0.76 (Falcon)</td>
+</tr>
+<tr>
+<td>E20</td>
+<td>Throughput (figure-read): 16-bit best ≈ 760 tok/s at batch 32, max batch 96 at ≈ 59 GB; KIVI R=128 batch 256 ≈ 1,780 tok/s ≈ 56 GB; KIVI R=32 batch 384 ≈ 2,630 tok/s ≈ 54 GB</td>
+<td>Fig. 5</td>
+<td>figure-read, marked ≈</td>
+</tr>
+<tr>
+<td>E21</td>
+<td>ShareGPT workload: prompt 161, output 338; Llama-2-7B; one A100 80 GB</td>
+<td>Sec. 4.2.4</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E22</td>
+<td>Falcon-7B (MQA) GSM8K 4.55 / KIVI-2 3.41 / KIVI-4 4.47; CoQA 59.83 / 57.48 / 59.67</td>
+<td>Table 3, Sec. 4.2.2</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E23</td>
+<td>NIAH: Llama-3-8B-Instruct and Mistral-7B-Instruct-v0.2 retain retrieval at 2 bits</td>
+<td>Fig. 4, Sec. 4.2.2</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E24</td>
+<td>At batch 32 KIVI ≈ 620 tok/s vs 16-bit ≈ 760 (not faster at small batch)</td>
+<td>Fig. 5</td>
+<td>figure-read</td>
+</tr>
+<tr>
+<td>E25</td>
+<td>Quantization overhead not yet fully optimized (future work)</td>
+<td>Sec. 4.2.4, Sec. 6</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E26</td>
+<td>Group size 128: GSM8K 17.29 vs 20.77 at 32</td>
+<td>Table 5</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E27</td>
+<td>MMLU-style single-step tasks excluded</td>
+<td>Sec. 4.1 footnote</td>
+<td>as stated</td>
+</tr>
+</tbody></table></div>
+<p>Honesty notes</p>
+<ul>
+<li>Table 1 / Table 3 &quot;2-bit (K-x, V-y)&quot; rows are simulated (fake) quantization of every token; KIVI-2 rows keep a full-precision recent window.</li>
+<li>Throughput numbers come from Fig. 5 (figure-read, ≈); the paper&#x27;s own claims are 4× batch and 2.35–3.47× throughput.</li>
+<li>Gains come from larger batches; at equal small batch KIVI is not faster (ch8).</li>
+</ul>
+    </article>
+  </div>
+</body>
+</html>

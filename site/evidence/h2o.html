@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>H2O explainer: evidence ledger · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">h2o</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>H2O explainer: evidence ledger</h1>
+    </div>
+    <article class="content">
+      <p>Source: Zhang, Sheng, Zhou, Chen, Zheng, Cai, Song, Tian, Ré, Barrett, Wang, Chen. *H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models.* NeurIPS 2023. arXiv 2306.14048v3 (<code>source/paper.pdf</code>, text in <code>source/flat.txt</code>).</p>
+<div class="table-wrap"><table><thead><tr>
+<th>#</th>
+<th>Claim on screen / in narration</th>
+<th>Paper location</th>
+<th>Value in paper</th>
+</tr></thead><tbody>
+<tr>
+<td>E1</td>
+<td>OPT-30B COPA, full cache 85</td>
+<td>Table 2</td>
+<td>Full 85.00</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>20% cache, recent only (&quot;Local&quot;) 48</td>
+<td>Table 2</td>
+<td>Local w.o. H2 48.00</td>
+</tr>
+<tr>
+<td>E3</td>
+<td>20% cache, recent + heavy hitters 84</td>
+<td>Table 2</td>
+<td>Local w. H2 84.00</td>
+</tr>
+<tr>
+<td>E4</td>
+<td>COPA has 2 choices, so chance = 50%</td>
+<td>COPA task definition</td>
+<td>our framing, not stated in paper</td>
+</tr>
+<tr>
+<td>E5</td>
+<td>Up to 29× throughput vs DeepSpeed / Accelerate, 3× vs FlexGen, 20% heavy hitters</td>
+<td>Abstract, Sec. 5.2</td>
+<td>&quot;up to 29×, 29×, and 3×&quot;</td>
+</tr>
+<tr>
+<td>E6</td>
+<td>Venue and authors</td>
+<td>p.1</td>
+<td>NeurIPS 2023; UT Austin, Stanford, UCSD, Berkeley, Adobe, Meta AI, CMU</td>
+</tr>
+<tr>
+<td>E7</td>
+<td>30B model, batch 128, seq 1024 → 180 GB KV cache</td>
+<td>Sec. 1</td>
+<td>&quot;results in 180GB of KV cache&quot;</td>
+</tr>
+<tr>
+<td>E8</td>
+<td>16-bit weights of a 30B model ≈ 60 GB; &quot;three times&quot;</td>
+<td>our arithmetic: 30e9 × 2 bytes</td>
+<td>not in paper</td>
+</tr>
+<tr>
+<td>E9</td>
+<td>Recent-only collapses at 60% budget on LLaMA-13B XSUM</td>
+<td>Sec. 5.1 Analysis</td>
+<td>&quot;the &#x27;Local&#x27; strategy collapses at 60% budgets&quot; ({LLaMA-13B, XSUM}, {LLaMA-7B, CNN/DM})</td>
+</tr>
+<tr>
+<td>E10</td>
+<td>Attention &gt; 95% sparse, threshold 1% of row max, OPT, WikiText-103, almost all layers</td>
+<td>Sec. 3.1, Fig. 2a</td>
+<td>&quot;sparsity over 95% in almost all layers&quot;</td>
+</tr>
+<tr>
+<td>E11</td>
+<td>≈5% of KV suffices → up to 20× reduction (in principle)</td>
+<td>Sec. 1</td>
+<td>&quot;up to a 20× reduction in KV cache size&quot;</td>
+</tr>
+<tr>
+<td>E12</td>
+<td>Belady&#x27;s algorithm optimal for standard cache, not applicable to KV cache</td>
+<td>Sec. 1 footnote, Sec. 3.2</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E13</td>
+<td>Accumulated attention follows a power law; correlates with co-occurrence</td>
+<td>Sec. 3.2, Fig. 2b</td>
+<td>as stated (curve on screen is schematic)</td>
+</tr>
+<tr>
+<td>E14</td>
+<td>Masking heavy hitters drops accuracy drastically, OPT-30B, six tasks</td>
+<td>Sec. 3.2, Fig. 2c</td>
+<td>&quot;the accuracy drops drastically&quot;</td>
+</tr>
+<tr>
+<td>E15</td>
+<td>PiQA OPT-30B: H2 only 67.25 · Local only 55.82 · both 78.45 · full 78.51</td>
+<td>Table 9</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E16</td>
+<td>Budget split evenly between H2 and recent</td>
+<td>Sec. 5.1 Baselines</td>
+<td>&quot;evenly assigns the caching budget&quot;</td>
+</tr>
+<tr>
+<td>E17</td>
+<td>Evict at most one KV per step; lowest accumulated score</td>
+<td>Def. 2.1, Def. 4.3, Alg. 1</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E18</td>
+<td>Example with cache size 3, eviction after step 4</td>
+<td>Fig. 3, Sec. 4.1</td>
+<td>&quot;budget size of KV cache is 3 … after the fourth decoding step&quot; (word scores on screen illustrative)</td>
+</tr>
+<tr>
+<td>E19</td>
+<td>Local statistics as effective as global (future)</td>
+<td>Sec. 1, 4.1, Fig. 2d</td>
+<td>&quot;equally effective&quot;</td>
+</tr>
+<tr>
+<td>E20</td>
+<td>f(S̃) ≥ (1 − α)(1 − 1/e) max f(S) − β under assumptions</td>
+<td>Theorem 4.4 (informal), Lemma 3.1</td>
+<td>submodularity assumption</td>
+</tr>
+<tr>
+<td>E21</td>
+<td>Strided 50 → 83, fixed 61 → 76 with H2 (COPA, OPT-30B, 20%)</td>
+<td>Table 2</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E22</td>
+<td>OPT / LLaMA / GPT-NeoX, 6.7B–175B, ≈ full down to 20% (5× less memory)</td>
+<td>Sec. 5.1, Fig. 4</td>
+<td>&quot;less than 20% KV cache budget (i.e., more than 5× memory reduction)&quot;</td>
+</tr>
+<tr>
+<td>E23</td>
+<td>H2O + 4-bit: 84.00 / 43.20 / 78.80 vs full 85.00 / 43.20 / 78.51</td>
+<td>Table 6</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E24</td>
+<td>T4, OPT-6.7B 512+1024: 5.6 / 10.1 / 16.9 / 52.1 tok/s; batch (16,C)/(16,C)/(1,G)/(4,G)</td>
+<td>Table 3</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E25</td>
+<td>52.1 ÷ 16.9 = 3.1×</td>
+<td>our arithmetic</td>
+<td></td>
+</tr>
+<tr>
+<td>E26</td>
+<td>T4, OPT-30B 512+512: 0.6 / 0.6 / 8.5 (80,C) / 18.83 (416,C)</td>
+<td>Table 3</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E27</td>
+<td>Headline &quot;up to 29×&quot; is the paper&#x27;s own figure across Tables 3–4; we do not show our own ratio for this panel</td>
+<td>Abstract, Sec. 5.2</td>
+<td></td>
+</tr>
+<tr>
+<td>E28</td>
+<td>A100, OPT-6.7B 2048+2048, batch 24: latency 99.5 → 53.5 s; throughput 494.1 → 918.9</td>
+<td>Table 5</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E29</td>
+<td>Batch 64: FlexGen OOM, H2O 1161.0 tok/s</td>
+<td>Table 5</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E30</td>
+<td>Latency reduction 1.1–1.9× at same batch</td>
+<td>Sec. 5.2</td>
+<td>&quot;1.1 − 1.9×&quot;</td>
+</tr>
+<tr>
+<td>E31</td>
+<td>Speedups include prefill and H2O cache construction; synthetic padded prompts</td>
+<td>Sec. 5.2 Setup</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E32</td>
+<td>OPT trained on 2K; long A100 runs show speed potential</td>
+<td>Sec. 5.2 Setup</td>
+<td>&quot;OPT is only trained on 2K sequence length&quot;</td>
+</tr>
+<tr>
+<td>E33</td>
+<td>Accumulated score biases toward older tokens; averaged score degraded</td>
+<td>App. B.2</td>
+<td>as stated</td>
+</tr>
+</tbody></table></div>
+<p>Honesty notes</p>
+<ul>
+<li>29× is end-to-end throughput vs Accelerate / DeepSpeed in offload-heavy settings; much of it comes from the larger batch the smaller cache allows. Against FlexGen it is up to 3×.</li>
+<li>Attention bars, power-law curve, heatmap grids and the Fig. 3-style scores are schematic; every number spoken is from a table or the text.</li>
+<li>All bar charts start at 0 and share one linear scale per panel.</li>
+</ul>
+    </article>
+  </div>
+</body>
+</html>

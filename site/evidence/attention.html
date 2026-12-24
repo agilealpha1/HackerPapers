@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EVIDENCE.md — Attention Is All You Need (arXiv:1706.03762) · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">attention</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>EVIDENCE.md — Attention Is All You Need (arXiv:1706.03762)</h1>
+    </div>
+    <article class="content">
+      <p>Source: Vaswani et al., *Attention Is All You Need*, NeurIPS 2017 (<code><a href="https://arxiv.org/abs/1706.03762" target="_blank" rel="noopener">https://arxiv.org/abs/1706.03762</a></code>).</p>
+<div class="table-wrap"><table><thead><tr>
+<th>ID</th>
+<th>Fact / Number</th>
+<th>Source Section</th>
+<th>Exact Context / Caveat</th>
+</tr></thead><tbody>
+<tr>
+<td>E1</td>
+<td><strong>28.4 BLEU</strong> (WMT14 EN-DE, Transformer Big)</td>
+<td>Table 2</td>
+<td>Beat prior single/ensemble SOTA by &gt;2 BLEU (<code>ConvS2S</code> 25.16, <code>GNMT+RL</code> 24.6, <code>MoE</code> 26.03)</td>
+</tr>
+<tr>
+<td>E2</td>
+<td><strong>27.3 BLEU</strong> (WMT14 EN-DE, Transformer Base)</td>
+<td>Table 2</td>
+<td>Trained 12 hours on 8× NVIDIA P100 (100k steps)</td>
+</tr>
+<tr>
+<td>E3</td>
+<td><strong>41.8 BLEU</strong> (WMT14 EN-FR, Transformer Big)</td>
+<td>Table 2</td>
+<td>Single model, trained 3.5 days on 8× NVIDIA P100 (300k steps)</td>
+</tr>
+<tr>
+<td>E4</td>
+<td><strong>Training FLOPs (EN-DE)</strong>: <code>3.3×10¹⁸</code> (Base) / <code>2.3×10¹⁹</code> (Big)</td>
+<td>Table 2</td>
+<td>vs <code>GNMT+RL</code> <code>1.8×10²⁰</code>, <code>ConvS2S</code> <code>9.6×10¹⁸</code>, <code>MoE</code> <code>1.1×10²¹</code></td>
+</tr>
+<tr>
+<td>E5</td>
+<td><strong>O(1) sequential operations</strong> vs <strong>O(n)</strong> RNN</td>
+<td>Table 1</td>
+<td>Enables full parallelization across sequence positions during training</td>
+</tr>
+<tr>
+<td>E6</td>
+<td><strong>O(n² · d)</strong> per-layer self-attention complexity</td>
+<td>Table 1</td>
+<td>More expensive than RNN <code>O(n · d²)</code> when <code>n &gt; d</code> (long-context caveat)</td>
+</tr>
+<tr>
+<td>E7</td>
+<td><strong>O(1)</strong> max path length between any two tokens</td>
+<td>Table 1</td>
+<td>vs <code>O(n)</code> RNN and <code>O(log_k(n))</code> dilated Conv</td>
+</tr>
+<tr>
+<td>E8</td>
+<td>Base: <code>N=6</code>, <code>d_model=512</code>, <code>d_ff=2048</code>, <code>h=8</code>, <code>d_k=d_v=64</code>, <code>65M</code> params</td>
+<td>Table 3</td>
+<td>Big: <code>N=6</code>, <code>d_model=1024</code>, <code>d_ff=4096</code>, <code>h=16</code>, <code>d_k=d_v=64</code>, <code>213M</code> params</td>
+</tr>
+<tr>
+<td>E9</td>
+<td>Scaling factor <strong><code>1 / √d_k</code></strong> (<code>√64 = 8</code>)</td>
+<td>Sec. 3.2.1</td>
+<td>Prevents dot-product variance from pushing softmax into tiny-gradient saturation</td>
+</tr>
+<tr>
+<td>E10</td>
+<td><strong>Post-LN + 4,000-step LR warm-up</strong></td>
+<td>Sec. 5.3</td>
+<td>Original paper used <code>LayerNorm(x + Sublayer(x))</code>; modern LLMs moved to Pre-LN</td>
+</tr>
+<tr>
+<td>E11</td>
+<td><strong>Sinusoidal Positional Encoding</strong></td>
+<td>Sec. 3.5</td>
+<td>Later superseded in modern LLMs by RoPE (2021) / YaRN (2023)</td>
+</tr>
+</tbody></table></div>
+    </article>
+  </div>
+</body>
+</html>

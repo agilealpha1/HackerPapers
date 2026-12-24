@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence ledger: AWQ (arXiv 2306.00978v6, MLSys 2024 Best Paper) · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">awq</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Evidence ledger: AWQ (arXiv 2306.00978v6, MLSys 2024 Best Paper)</h1>
+    </div>
+    <article class="content">
+      <p>Source: Ji Lin, Jiaming Tang, Haotian Tang, Shang Yang, Wei-Ming Chen, Wei-Chen Wang, Guangxuan Xiao, Xingyu Dang, Chuang Gan, Song Han. &quot;AWQ: Activation-aware Weight Quantization for On-Device LLM Compression and Acceleration&quot;, MLSys 2024, <a href="https://arxiv.org/abs/2306.00978" target="_blank" rel="noopener">https://arxiv.org/abs/2306.00978</a> (local <code>source/awq.pdf</code>, <code>source/flat.txt</code>, <code>source/fig9.png</code>).</p>
+<div class="table-wrap"><table><thead><tr>
+<th>#</th>
+<th>Claim</th>
+<th>Source</th>
+<th>Kind</th>
+</tr></thead><tbody>
+<tr>
+<td>E1</td>
+<td>RTX 4090 Llama-2-7B: HF FP16 52, TinyChat FP16 62, AWQ W4A16 194 tok/s (3.7× = 194/52 ours)</td>
+<td>Fig. 9a (read from bar labels), Sec. 5.4 text &quot;52 to 62&quot;, &quot;3.1× additional&quot;</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>Jetson Orin Llama-2-7B: 11 / 12 / 39 tok/s</td>
+<td>Fig. 9b</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E3</td>
+<td>RTX 4070 laptop 8 GB: FP16 OOM even for 7B; Llama-2-13B 33 tok/s</td>
+<td>Fig. 9c, Sec. 5.4</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E4</td>
+<td>Llama-2-70B on one Jetson Orin 64 GB, TinyChat 3.5 tok/s</td>
+<td>Fig. 10a, Sec. 1</td>
+<td>paper (bar order inferred from 39.1 matching Fig. 9 and 1.7× over llama.cpp)</td>
+</tr>
+<tr>
+<td>E5</td>
+<td>0.1–1% salient weights; Table 1 OPT-6.7B INT3-g128: FP16 10.86, RTN 23.54, 1% by act 11.39, by W 22.37, random 24.23</td>
+<td>Table 1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E6</td>
+<td>Q(w)=Δ·Round(w/Δ), Δ=max</td>
+<td>w</td>
+<td>/2^(N−1); RoundErr ≈ 0.25; Δ&#x27; ≈ Δ; relative error Δ&#x27;/Δ · 1/s</td>
+</tr>
+<tr>
+<td>E7</td>
+<td>Table 2 OPT-6.7B: s=1 23.54, 1.25 12.87, 1.5 12.48, 2 11.92, 4 12.36; Δ changed 0/2.8/4.4/8.2/21.2%</td>
+<td>Table 2</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E8</td>
+<td>s = s_X^α, α grid of 20 over [0,1]; 1/s fused into previous op; no backprop/regression</td>
+<td>Eq. 4–5, Sec. 5.1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E9</td>
+<td>16 vs 192 calibration sequences (10× smaller)</td>
+<td>Fig. 8a, Sec. 5.3</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E10</td>
+<td>Cross-domain: GPTQ +2.33 / +4.89, AWQ +0.60 / +0.50 (OPT-6.7B INT3)</td>
+<td>Fig. 8b</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E11</td>
+<td>Table 4 Llama-2-70B: FP16 3.32; INT4 RTN 3.46, GPTQ 3.42, GPTQ-R 3.43, AWQ 3.41; INT3 RTN 3.98, GPTQ 3.88, GPTQ-R 3.86, AWQ 3.74</td>
+<td>Table 4</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E12</td>
+<td>LLaMA-7B INT3: FP16 5.68, RTN 7.01, GPTQ 8.81, GPTQ-R 6.53, AWQ 6.35; Llama-2-7B INT3 AWQ 6.24 vs FP16 5.47</td>
+<td>Table 4</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E13</td>
+<td>Mistral-7B / Mixtral-8x7B INT4 within 0.11–0.16 of FP16</td>
+<td>Table 5</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E14</td>
+<td>OpenFlamingo-9B COCO 32-shot: FP16 81.70; INT4 RTN 77.13, GPTQ 74.98, AWQ 80.53; INT3 RTN 64.79, GPTQ 64.77, AWQ 74.47</td>
+<td>Table 6</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E15</td>
+<td>VILA-7B/13B INT4 &quot;lossless&quot; on 11 benchmarks (we say nearly lossless; e.g. VizWiz 59.6 → 57.8)</td>
+<td>Table 7</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E16</td>
+<td>MBPP CodeLlama-7B pass@1: FP16 38.53, RTN 37.51, GPTQ 31.97, AWQ 40.64; GSM8K Llama-2-70B: 56.41 / 53.98 / 56.03 / 56.40</td>
+<td>Table 8</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E17</td>
+<td>Context 200 tokens 10 ms vs 20 generated tokens 310 ms; 4090 165 TFLOPS, 1 TB/s; arithmetic intensity ≈1 → ≈4 with W4A16</td>
+<td>Fig. 3, Sec. 4.1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E18</td>
+<td>TinyChat: fused dequant in matmul; SIMD packing, 32 weights with 3 instructions (up to 1.2×); kernel fusion</td>
+<td>Sec. 4.2</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E19</td>
+<td>INT2-g64 OPT-6.7B: RTN 7622, GPTQ 16.65, AWQ+GPTQ 15.71</td>
+<td>Table 9</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E20</td>
+<td>Adoption: HF Transformers, TensorRT-LLM, vLLM, etc.</td>
+<td>Sec. 1</td>
+<td>paper (self-reported)</td>
+</tr>
+</tbody></table></div>
+<h2>Schematic content</h2>
+<ul>
+<li>Ch1 S02 weight grid, Ch2 group strip, Ch3 mixed-precision grid, Ch4 α slider are illustrative.</li>
+</ul>
+    </article>
+  </div>
+</body>
+</html>

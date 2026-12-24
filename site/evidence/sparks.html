@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EVIDENCE — Sparks of Artificial General Intelligence: Early experiments with GPT-4 · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">sparks</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>EVIDENCE — Sparks of Artificial General Intelligence: Early experiments with GPT-4</h1>
+    </div>
+    <article class="content">
+      <p>Bubeck, Chandrasekaran, Eldan, Gehrke, Horvitz, Kamar, P. Lee, Y. T. Lee, Li, Lundberg, Nori, Palangi, Ribeiro, Zhang (14 authors, Microsoft Research). arXiv 2303.12712 (2023).</p>
+<p>Source: <code>source/paper.pdf</code> (155 pages), text in <code>source/flat.txt</code>.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Claim</th>
+<th>Source</th>
+<th>Note</th>
+</tr></thead><tbody>
+<tr>
+<td>Mock interviews: 8.96, 8.69, 10/10; beats 93%, 97%, 100% of users</td>
+<td>Sec. 1.2, footnote 3</td>
+<td>On screen: on-site round only. Score also counts time taken</td>
+</tr>
+<tr>
+<td>Single-digit A×B+C×D: 58% of 100 samples; 10–19 16%; 20–39 12%; 99–199 0%</td>
+<td>Sec. 8.2</td>
+<td>The exact sum 2×8+7×6 is the paper&#x27;s prompt example</td>
+</tr>
+<tr>
+<td>Step by step: 100% (1–40), 90% (1–200)</td>
+<td>Sec. 8.2</td>
+<td>Ranges differ from the direct-answer ranges, labelled</td>
+</tr>
+<tr>
+<td>Unknown training data, must assume benchmarks were seen</td>
+<td>Sec. 1.1</td>
+<td></td>
+</tr>
+<tr>
+<td>Unicorn: horn code removed, coordinates transformed, horn added back</td>
+<td>Sec. 1.1, Fig. 1.4</td>
+<td></td>
+</tr>
+<tr>
+<td>&quot;somewhat subjective and informal&quot;</td>
+<td>Sec. 1.1</td>
+<td>Quote</td>
+</tr>
+<tr>
+<td>HumanEval 82 / 65 / 39 / 30, 164 problems</td>
+<td>Table 1</td>
+<td></td>
+</tr>
+<tr>
+<td>LeetCode, 100 problems after Oct 8 2022: pass@1 38.0, human 38.2, text-davinci-003 19.0</td>
+<td>Table 2</td>
+<td></td>
+</tr>
+<tr>
+<td>By difficulty: GPT-4 68.2 / 40.0 / 10.7; human 72.2 / 38.7 / 7.0</td>
+<td>Table 2, Table 9</td>
+<td>Table 2 prints human medium as 37.7, Table 9 as 38.7; Table 9 used</td>
+</tr>
+<tr>
+<td>Human figure excludes users who scored zero</td>
+<td>Sec. 3.1.1, App. C.1</td>
+<td></td>
+</tr>
+<tr>
+<td>GSM8K 87.1 vs 61.3; MATH 42.5 vs 23.5</td>
+<td>Table 3</td>
+<td></td>
+</tr>
+<tr>
+<td>Altered polynomial: 75.2 vs 0.2</td>
+<td>Fig. 4.2</td>
+<td></td>
+</tr>
+<tr>
+<td>MATH errors: arithmetic 68, wrong approach 22, misread 10</td>
+<td>Table 4</td>
+<td></td>
+</tr>
+<tr>
+<td>Modernised Sally-Anne: GPT-4 and ChatGPT pass, text-davinci-003 fails</td>
+<td>Sec. 6.1.1, Fig. 6.1</td>
+<td></td>
+</tr>
+<tr>
+<td>USMLE around 80%, bar exam above 70%, multiple choice only</td>
+<td>Sec. 1.2</td>
+<td>Bars are approximate</td>
+</tr>
+<tr>
+<td>Sarcasm, irony, humor, deception not tested</td>
+<td>Sec. 6.1.3</td>
+<td></td>
+</tr>
+<tr>
+<td>Primes 150–250: 13 directly, 18 when listed</td>
+<td>Sec. 8.1</td>
+<td>18 is correct (checked)</td>
+</tr>
+<tr>
+<td>One-number change: 32, 25, 22, 18 of 100</td>
+<td>Sec. 8.2</td>
+<td>9×7+6×6=99 is our solution</td>
+</tr>
+<tr>
+<td>Missing: calibration, long-term memory, continual learning, planning</td>
+<td>Sec. 10.2</td>
+<td>Selection from the paper&#x27;s longer list</td>
+</tr>
+<tr>
+<td>Early text-only version; results are estimates</td>
+<td>Sec. 1, footnote 1</td>
+<td></td>
+</tr>
+<tr>
+<td>No agreed definition; informal definition used; &quot;a lot remains to be done&quot;</td>
+<td>Sec. 1, 10, 10.1</td>
+<td></td>
+</tr>
+</tbody></table></div>
+    </article>
+  </div>
+</body>
+</html>

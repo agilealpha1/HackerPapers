@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EVIDENCE — LLM.int8() (Dettmers, Lewis, Belkada, Zettlemoyer · NeurIPS 2022 · arXiv 2208.07339v2) · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">llmint8</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>EVIDENCE — LLM.int8() (Dettmers, Lewis, Belkada, Zettlemoyer · NeurIPS 2022 · arXiv 2208.07339v2)</h1>
+    </div>
+    <article class="content">
+      <p>Source: <code>source/paper.pdf</code> (arXiv v2, 10 Nov 2022), text dump <code>source/flat.txt</code>. Figure readings use <code>source/fig1.png</code> and <code>source/fig3.png</code>, which are PDF crops rendered at 180–220 dpi.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>#</th>
+<th>Claim in narration / on screen</th>
+<th>Source</th>
+<th>Exact source value</th>
+<th>Note</th>
+</tr></thead><tbody>
+<tr>
+<td>E1</td>
+<td>OPT-175B mean zero-shot: 16-bit ≈ 0.77, 8-bit baseline ≈ 0.32, LLM.int8() ≈ 0.77</td>
+<td>Fig. 1</td>
+<td>read from plot: 0.767 / 0.315 / 0.765</td>
+<td><strong>Read from the figure, not a table.</strong> Narration says &quot;about seventy-seven … about thirty-two&quot;. The mean covers WinoGrande, HellaSwag, PIQA and LAMBADA.</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>8-bit baseline is &quot;close to random guessing&quot;</td>
+<td>Sec. 3.4</td>
+<td>&quot;degenerates into random performance&quot;</td>
+<td>This is the paper&#x27;s own wording.</td>
+</tr>
+<tr>
+<td>E3</td>
+<td>350 GB → ~175 GB</td>
+<td>our arithmetic</td>
+<td>175e9 × 2 B vs × 1 B</td>
+<td>Counts weights only, which the on-screen label says. The paper reports BLOOM-176B at 1.96× smaller (Sec. 3).</td>
+</tr>
+<tr>
+<td>E4</td>
+<td>Load, convert, run, with no retraining</td>
+<td>Abstract / Sec. 1</td>
+<td>&quot;can be loaded, converted to Int8, and used immediately&quot;</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E5</td>
+<td>Absmax formula: round(127·x / max\</td>
+<td>x\</td>
+<td>)</td>
+<td>Sec. 2.1</td>
+</tr>
+<tr>
+<td>E6</td>
+<td>Normal features within ±3.5; one feature at 60 gives step ≈ 0.47; \</td>
+<td>x\</td>
+<td>&lt; 0.24 rounds to 0</td>
+<td>Table 4 caption (&quot;usually have a range of [-3.5, 3.5]&quot;), Sec. 4.2 (&quot;magnitude 60&quot;)</td>
+</tr>
+<tr>
+<td>E7</td>
+<td>13B C4 perplexity: full 12.45, absmax 19.08; 6.7B absmax 14.59</td>
+<td>Table 1</td>
+<td>12.45 / 19.08 / 14.59</td>
+<td>The paper&#x27;s baseline row is labelled &quot;32-bit Float&quot;; we call it &quot;full precision&quot;.</td>
+</tr>
+<tr>
+<td>E8</td>
+<td>Vector-wise: one scale per row of X and per column of W, denormalised by the outer product / 127²</td>
+<td>Sec. 3.1, Eq. 7, Fig. 2</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E9</td>
+<td>Zero-shot holds up through about 2.7B</td>
+<td>Sec. 1</td>
+<td>&quot;retain performance at scales up to 2.7B&quot;</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E10</td>
+<td>13B vector-wise 16.48 vs 12.45</td>
+<td>Table 1</td>
+<td>16.48</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E11</td>
+<td>Outlier definition: \</td>
+<td>x\</td>
+<td>≥ 6, ≥ 25% of layers, ≥ 6% of tokens</td>
+<td>Sec. 4.1</td>
+</tr>
+<tr>
+<td>E12</td>
+<td>Layers affected: 62% at 6.0B, 100% at 6.7B; tokens 28% → 75%</td>
+<td>Table 4</td>
+<td>GPT-J 6.0B: 62% / 28%; FSEQ 6.7B: 100% / 75%</td>
+<td>Narration says &quot;about sixty percent&quot;. <strong>The 6.0B model is GPT-J, a different family.</strong> Sec. 4.2 gives 65% → 100% for layers and 35% → 75% for tokens; we used the table values.</td>
+</tr>
+<tr>
+<td>E13</td>
+<td>Typical outlier ≈ 40 at 6.7B</td>
+<td>Table 4</td>
+<td>quartiles (−44, −40, −35)</td>
+<td>&quot;Typical&quot; is the median quartile.</td>
+</tr>
+<tr>
+<td>E14</td>
+<td>~150,000 outliers per sequence in only 6 dimensions (6.7B)</td>
+<td>Sec. 4.2</td>
+<td>&quot;about 150k outlier features per sequence … only 6 different hidden dimensions&quot;</td>
+<td>The sequence is 2,048 tokens. <strong>4,096 hidden dimensions is OPT-6.7B&#x27;s d_model, taken from the OPT paper and not stated in this paper.</strong></td>
+</tr>
+<tr>
+<td>E15</td>
+<td>Emergence is smooth when plotted against perplexity</td>
+<td>Fig. 3b, Sec. 4.2 (2)</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E16</td>
+<td>Zeroing outliers: top-1 attention probability ~40% → ~20%; perplexity +600–1000%; random dims +0.1%</td>
+<td>Sec. 4.2 / Sec. 1</td>
+<td>as quoted</td>
+<td>The random-dims probability drop is 0.02–0.3%; the narration mentions only the perplexity figure.</td>
+</tr>
+<tr>
+<td>E17</td>
+<td>Outliers are one-sided, so zeropoint holds longer: 13B 13.94</td>
+<td>Sec. 4.3, Table 1</td>
+<td>13.94</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E18</td>
+<td>α = 6.0; outlier columns in FP16; &gt; 99.9% of values in Int8; results added</td>
+<td>Sec. 3.2, Eq. 8</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E19</td>
+<td>≤ 7 outlier dimensions up to 13B; ~0.1% extra memory</td>
+<td>Sec. 3.2</td>
+<td>&quot;\</td>
+<td>O\</td>
+</tr>
+<tr>
+<td>E20</td>
+<td>BLOOM-176B memory 1.96× smaller</td>
+<td>Sec. 3</td>
+<td>&quot;reduce the memory footprint … by 1.96x&quot;</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E21</td>
+<td>13B: zeropoint 13.94, LLM.int8() 12.45 = full 12.45</td>
+<td>Table 1</td>
+<td>both absmax and zeropoint LLM.int8() rows give 12.45</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E22</td>
+<td>Zero-shot curves (ch7)</td>
+<td>Fig. 1</td>
+<td>read from plot (9 sizes)</td>
+<td><strong>Read from the figure; the on-screen subtitle says so.</strong></td>
+</tr>
+<tr>
+<td>E23</td>
+<td>Table 3: 8× RTX 3090 goes from OPT-66B (16-bit) to OPT-175B/BLOOM (8-bit); free Colab goes from GPT-2 1.3B to T0/T5-11B</td>
+<td>Table 3 (also Table 2)</td>
+<td>as in the table</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E24</td>
+<td>Matmul speed vs FP16: 0.14× (768-dim) … 1.22× (13B) … 1.81× (175B)</td>
+<td>Table 5, LLM.int8() row</td>
+<td>0.14/0.20/0.36/0.51/0.64/0.86/1.22/1.81</td>
+<td>This is the first FFN layer, not end-to-end speed.</td>
+</tr>
+<tr>
+<td>E25</td>
+<td>BLOOM-176B batch 1: bf16 on 8× A100 239 ms; Int8 253 ms (8×) and 247 ms (3×)</td>
+<td>Table 6</td>
+<td>239 / 253 / 247</td>
+<td>Per-token generation latency.</td>
+</tr>
+<tr>
+<td>E26</td>
+<td>Limits: no Int8 attention, no FP8, inference only, ≤ 175B</td>
+<td>Sec. 6</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E27</td>
+<td>Legacy: bitsandbytes, HF integration (load_in_8bit), later SmoothQuant and QLoRA</td>
+<td>Sec. 1, footnote 3 (bitsandbytes and HF integration)</td>
+<td>—</td>
+<td><strong>load_in_8bit is the public transformers API.</strong> SmoothQuant (arXiv 2211.10438) cites LLM.int8() as a baseline. QLoRA (2305.14314) is by the same first author and uses bitsandbytes. This is external context, kept hedged as &quot;shaped later work&quot;.</td>
+</tr>
+<tr>
+<td>E28</td>
+<td>Affiliations</td>
+<td>Paper header</td>
+<td>UW, Facebook AI Research, Hugging Face, ENS Paris-Saclay</td>
+<td>The narration says &quot;Meta AI&quot;, the name FAIR used in 2022. The title card shows &quot;Facebook AI Research&quot;.</td>
+</tr>
+</tbody></table></div>
+    </article>
+  </div>
+</body>
+</html>

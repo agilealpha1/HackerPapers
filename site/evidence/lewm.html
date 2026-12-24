@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence ledger: LeWorldModel (arXiv 2603.19312) · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">lewm</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Evidence ledger: LeWorldModel (arXiv 2603.19312)</h1>
+    </div>
+    <article class="content">
+      <p>Source: Lucas Maes, Quentin Le Lidec, Damien Scieur, Yann LeCun, Randall Balestriero, *LeWorldModel: Stable End-to-End Joint-Embedding Predictive Architecture from Pixels*, Mila / NYU / Samsung SAIL / Brown, arXiv 2603.19312 (v3, 3 Jun 2026). <a href="https://arxiv.org/abs/2603.19312." target="_blank" rel="noopener">https://arxiv.org/abs/2603.19312.</a> Local copy: <code>source/lewm.pdf</code>.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>#</th>
+<th>Claim on screen or in narration</th>
+<th>Source</th>
+<th>Note</th>
+</tr></thead><tbody>
+<tr>
+<td>E1</td>
+<td>Full planning: DINO-WM 47 s vs LeWM 0.98 s, mean of 50 runs; &quot;up to 48× faster&quot;</td>
+<td>Fig. 3, Abstract, Sec. 4.2</td>
+<td>47 / 0.98 = 48</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>15M parameters, trainable on a single GPU in a few hours</td>
+<td>Abstract</td>
+<td>&quot;few hours&quot; is the paper&#x27;s wording</td>
+</tr>
+<tr>
+<td>E3</td>
+<td>Encoder ViT-tiny ~5M, patch 14, 12 layers, 3 heads, hidden 192; CLS + BatchNorm MLP projector</td>
+<td>Sec. 3.1</td>
+<td>LayerNorm reason stated in paper</td>
+</tr>
+<tr>
+<td>E4</td>
+<td>Predictor: 6 layers, 16 heads, 10% dropout, ~10M; AdaLN actions, zero-initialised</td>
+<td>Sec. 3.1</td>
+<td></td>
+</tr>
+<tr>
+<td>E5</td>
+<td>224×224 frames; batch 128; 4 frames, blocks of 5 actions</td>
+<td>App. D</td>
+<td></td>
+</tr>
+<tr>
+<td>E6</td>
+<td>Collapse: constant encoder makes prediction loss trivial</td>
+<td>Sec. 3.1</td>
+<td></td>
+</tr>
+<tr>
+<td>E7</td>
+<td>EMA + stop-gradient lack a well-defined objective; DINO-WM uses frozen DINOv2; PLDM seven-term VICReg-style loss with six weights</td>
+<td>Sec. 2, App. C (Eq. 8)</td>
+<td></td>
+</tr>
+<tr>
+<td>E8</td>
+<td>SIGReg: M random unit directions, Epps–Pulley test per projection, Cramér–Wold</td>
+<td>Eq. 2, App. A</td>
+<td></td>
+</tr>
+<tr>
+<td>E9</td>
+<td>M = 1,024, λ = 0.1; number of projections has negligible impact</td>
+<td>Sec. 3.1, 4.3</td>
+<td></td>
+</tr>
+<tr>
+<td>E10</td>
+<td>Bisection O(log n) vs PLDM grid O(n⁶); tunable loss hyperparameters 6 → 1</td>
+<td>Abstract, Sec. 4.3</td>
+<td></td>
+</tr>
+<tr>
+<td>E11</td>
+<td>CEM: 300 samples, 30 iterations, top 30 elites; cost ‖ẑ_H − z_g‖²</td>
+<td>App. B, Eq. 4</td>
+<td>300 × 30 = 9,000 rollouts per plan</td>
+</tr>
+<tr>
+<td>E12</td>
+<td>PushT: LeWM 96, DINO-WM+prop 92, PLDM 78, GCBC 75, DINO-WM 74, GCIVL 33, GCIQL 20, random 2</td>
+<td>Fig. 6</td>
+<td>Bar values read from figure labels</td>
+</tr>
+<tr>
+<td>E13</td>
+<td>Reacher: LeWM 86, DINO-WM 79, PLDM 78, random 10</td>
+<td>Fig. 6</td>
+<td></td>
+</tr>
+<tr>
+<td>E14</td>
+<td>OGBench-Cube: DINO-WM 86, LeWM 74, PLDM 65</td>
+<td>Fig. 6</td>
+<td>Other Cube bars not shown (label order ambiguous)</td>
+</tr>
+<tr>
+<td>E15</td>
+<td>Two-Room: LeWM 87, PLDM 97, DINO-WM 100, DINO-WM+prop 100</td>
+<td>Fig. 6</td>
+<td>Authors&#x27; explanation: low intrinsic dimensionality vs Gaussian prior</td>
+</tr>
+<tr>
+<td>E16</td>
+<td>~200× fewer tokens than DINO-WM; planning speed comparable to PLDM</td>
+<td>Fig. 3 caption</td>
+<td></td>
+</tr>
+<tr>
+<td>E17</td>
+<td>Fixed FLOPs: PushT 90 vs 13, Cube 74 vs 48</td>
+<td>Fig. 3</td>
+<td></td>
+</tr>
+<tr>
+<td>E18</td>
+<td>Linear probe r, PushT: agent location 0.974 / 0.955 / 0.977; block angle 0.902 / 0.745 / 0.979 (LeWM / PLDM / DINO-WM)</td>
+<td>Table 1</td>
+<td></td>
+</tr>
+<tr>
+<td>E19</td>
+<td>DINOv2 trained on ~124M images</td>
+<td>Table 1 caption</td>
+<td></td>
+</tr>
+<tr>
+<td>E20</td>
+<td>Teleport → surprise spike, paired t-test p &lt; 0.01 in all three environments; colour change weaker, not significant</td>
+<td>Fig. 8, Sec. 5.2</td>
+<td>Curve on screen is schematic</td>
+</tr>
+<tr>
+<td>E21</td>
+<td>Emergent temporal straightening, straighter than PLDM</td>
+<td>Sec. 5.1, App. H</td>
+<td></td>
+</tr>
+<tr>
+<td>E22</td>
+<td>INTACT later removed CEM search using LeWM as its baseline</td>
+<td>arXiv 2607.26056 (our previous episode)</td>
+<td></td>
+</tr>
+</tbody></table></div>
+    </article>
+  </div>
+</body>
+</html>

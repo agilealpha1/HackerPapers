@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EVIDENCE — Splitwise (Patel, Choukse, Zhang, Shah, Goiri, Maleki, Bianchini · UW, Microsoft · arXiv 2311.18677v2) · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">splitwise</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>EVIDENCE — Splitwise (Patel, Choukse, Zhang, Shah, Goiri, Maleki, Bianchini · UW, Microsoft · arXiv 2311.18677v2)</h1>
+    </div>
+    <article class="content">
+      <p>Source: <code>source/paper.pdf</code> (15 pages), text in <code>source/flat.txt</code>. The ISCA 2024 venue is our own knowledge; the arXiv PDF does not state it.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Claim</th>
+<th>Source</th>
+<th>Note</th>
+</tr></thead><tbody>
+<tr>
+<td>Iso-cost: Splitwise-AA 1.4× throughput vs Baseline-H100, +25% power, 2× space</td>
+<td>Sec. VI-C, Fig. 18b</td>
+<td>Hook. The abstract&#x27;s &quot;1.4× at 20% lower cost&quot; is a different framing</td>
+</tr>
+<tr>
+<td>Prompt phase: parallel pass, first token; token phase: one per pass with KV cache</td>
+<td>Sec. II-B, Fig. 1</td>
+<td></td>
+</tr>
+<tr>
+<td>Azure traces from Nov 11, 2023</td>
+<td>Sec. III</td>
+<td></td>
+</tr>
+<tr>
+<td>Medians: coding 1,500 in / 13 out; conversation 1,020 in / 129 out</td>
+<td>Sec. III-A</td>
+<td></td>
+</tr>
+<tr>
+<td>BLOOM-176B: 1,500-token prompt ≈ 6 output tokens of time</td>
+<td>Sec. III-C</td>
+<td></td>
+</tr>
+<tr>
+<td>Most E2E time is in the token phase</td>
+<td>Insight III</td>
+<td></td>
+</tr>
+<tr>
+<td>Conversation trace: 60–70% of time at ≤ 20 active tokens</td>
+<td>Sec. III-B, Fig. 4</td>
+<td></td>
+</tr>
+<tr>
+<td>Prompt throughput drops after 2,048 tokens; token throughput rises until memory runs out</td>
+<td>Sec. III-D, Fig. 6</td>
+<td></td>
+</tr>
+<tr>
+<td>Batch 64 → only 2× TBT</td>
+<td>Sec. III-C</td>
+<td></td>
+</tr>
+<tr>
+<td>Power cap 700 → 350 W: token latency almost unchanged; prompt latency rises substantially</td>
+<td>Sec. III-F, Fig. 9</td>
+<td>Curves are schematic</td>
+</tr>
+<tr>
+<td>H100 vs A100: 3.43× TFLOPs, 1.64× bandwidth, 1.00× capacity, 1.75× power, 2.16× cost</td>
+<td>Table I</td>
+<td></td>
+</tr>
+<tr>
+<td>Coding P50: TTFT 185 vs 95 ms, TBT 52 vs 31 ms</td>
+<td>Table IV</td>
+<td></td>
+</tr>
+<tr>
+<td>Prompt, token and mixed pools; JSQ routing; CLS and MLS</td>
+<td>Sec. IV-A</td>
+<td></td>
+</tr>
+<tr>
+<td>Prompt batch ≤ 2,048 tokens; token batch until memory is nearly full</td>
+<td>Sec. IV-B</td>
+<td></td>
+</tr>
+<tr>
+<td>Layer-wise KV transfer over InfiniBand (MSCCL++)</td>
+<td>Sec. IV-C, V</td>
+<td></td>
+</tr>
+<tr>
+<td>Visible ≈5 ms (H100), ≈8 ms (A100); &lt; 7% of prompt time</td>
+<td>Sec. VI-A, Fig. 14</td>
+<td></td>
+</tr>
+<tr>
+<td>E2E 0.8% vs 3% serialized; 2nd token +16.5% vs +64%</td>
+<td>Sec. VI-A, Fig. 15</td>
+<td></td>
+</tr>
+<tr>
+<td>Serialized transfer for prompts &lt; 512 tokens (H100)</td>
+<td>Sec. VI-A</td>
+<td></td>
+</tr>
+<tr>
+<td>Four designs AA, HH, HA, HHcap (70% power)</td>
+<td>Sec. IV-D, Table V</td>
+<td></td>
+</tr>
+<tr>
+<td>Iso-power: AA 2.15× vs Baseline-A100; HA 1.18× at 10% lower cost</td>
+<td>Sec. VI-B</td>
+<td></td>
+</tr>
+<tr>
+<td>Iso-throughput: HHcap −25% power; AA −25% cost</td>
+<td>Sec. VI-C</td>
+<td></td>
+</tr>
+<tr>
+<td>7% setback for HA/HHcap under workload change</td>
+<td>Sec. VI-D</td>
+<td></td>
+</tr>
+<tr>
+<td>Simulator; MAPE &lt; 3%; 2+2 VMs</td>
+<td>Sec. V, VI</td>
+<td></td>
+</tr>
+<tr>
+<td>HA InfiniBand link not readily available</td>
+<td>Sec. VII</td>
+<td></td>
+</tr>
+<tr>
+<td>2.35× headline (abstract, conclusion)</td>
+<td>Abstract, Sec. IX</td>
+<td>The figure does not say which design/baseline gives 2.35×; flagged in ch8</td>
+</tr>
+</tbody></table></div>
+    </article>
+  </div>
+</body>
+</html>

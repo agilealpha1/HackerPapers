@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence ledger: SGLang (arXiv 2312.07104v2) · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">sglang</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Evidence ledger: SGLang (arXiv 2312.07104v2)</h1>
+    </div>
+    <article class="content">
+      <p>Source: Lianmin Zheng, Liangsheng Yin, Zhiqiang Xie, Chuyue Sun, Jeff Huang, Cody Hao Yu, Shiyi Cao, Christos Kozyrakis, Ion Stoica, Joseph E. Gonzalez, Clark Barrett, Ying Sheng, &quot;SGLang: Efficient Execution of Structured Language Model Programs&quot;, <a href="https://arxiv.org/abs/2312.07104" target="_blank" rel="noopener">https://arxiv.org/abs/2312.07104</a> (v2, 6 Jun 2024; local copy <code>source/sglang.pdf</code>, text <code>source/flat.txt</code>).</p>
+<div class="table-wrap"><table><thead><tr>
+<th>#</th>
+<th>Claim on screen / in narration</th>
+<th>Source</th>
+<th>Kind</th>
+</tr></thead><tbody>
+<tr>
+<td>E1</td>
+<td>Chatbot Arena, one month, one worker per model: cache hit rate 52.4% (LLaVA-NeXT-34B), 74.1% (Vicuna-33B); hits from system messages, example images, multi-turn history</td>
+<td>Sec. 6.2 &quot;Production deployment&quot;</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>First-token latency reduced 1.7× on average for Vicuna-33B</td>
+<td>Sec. 6.2</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E3</td>
+<td>Up to 6.4× higher throughput, up to 3.7× lower latency</td>
+<td>Abstract, Sec. 6.2</td>
+<td>paper (maximum over workloads)</td>
+</tr>
+<tr>
+<td>E4</td>
+<td>Existing engines discard a request&#x27;s KV cache when it completes</td>
+<td>Sec. 1, Sec. 3</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E5</td>
+<td>LM programs: multiple calls + control flow + structured I/O; agents, tree-of-thought, LLM judges (branch-solve-merge), RAG pipelines</td>
+<td>Sec. 1, Sec. 6.1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E6</td>
+<td>KV cache depends only on prefix tokens; shared system prompts, few-shot examples, chat history, fork</td>
+<td>Sec. 3</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E7</td>
+<td>Other systems need manual configuration and cannot handle all reuse patterns (dynamic trees)</td>
+<td>Sec. 3, Sec. 7</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E8</td>
+<td>Radix tree: edges labeled with token sequences; Fig. 3 walkthrough (turn reuse, node split for second session, few-shot batch shares examples node)</td>
+<td>Sec. 3, Fig. 3</td>
+<td>paper (our simplified redraw)</td>
+</tr>
+<tr>
+<td>E9</td>
+<td>LRU eviction of leaves first; reference counter; no preallocated cache pool, cache shares memory with running requests; page size = 1 token</td>
+<td>Sec. 3</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E10</td>
+<td>Cache-aware scheduling: longest-shared-prefix-first; FCFS can thrash</td>
+<td>Sec. 3</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E11</td>
+<td>Theorem 3.1: DFS order achieves optimal hit rate for a batch with cache size ≥ max request length; longest-shared-prefix-first ≡ DFS</td>
+<td>Sec. 3, App. A.3</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E12</td>
+<td>Hit rates 50–99%; achieved ≈ 96% of optimal on average</td>
+<td>Sec. 6.2, Fig. 13</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E13</td>
+<td>Overhead with no reuse: 0.2 s of 74.3 s for 100 ShareGPT requests, &lt; 0.3%</td>
+<td>Sec. 6.3</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E14</td>
+<td>Greedy cache-aware scheduling can cause starvation; left as future work</td>
+<td>Sec. 3</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E15</td>
+<td>Compressed FSM merges singular-transition edges; forced string like {&quot;summary&quot;: &quot; in one forward pass</td>
+<td>Sec. 4, Fig. 4</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E16</td>
+<td>Compressed FSM: 1.6× throughput on JSON decoding; without preprocessing reuse, 2.4× lower</td>
+<td>Sec. 6.3</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E17</td>
+<td>API speculative execution; GPT-3.5 extracting three fields from a Wikipedia page: input-token cost reduced about threefold; accuracy described as &quot;high&quot;</td>
+<td>Sec. 5, Sec. 6.2</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E18</td>
+<td>Setup: Llama-7B on one A10G (24 GB); baselines vLLM v0.2.5, Guidance v0.1.8 (llama.cpp), LMQL v0.7.3; no result-changing optimizations; 11 workloads in Fig. 5</td>
+<td>Sec. 6.1, Fig. 5</td>
+<td>paper / our count</td>
+</tr>
+<tr>
+<td>E19</td>
+<td>Gains explained per workload; long-output multi-turn chat: almost no speedup</td>
+<td>Sec. 6.2</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E20</td>
+<td>Multimodal: images hashed as radix-tree keys; LLaVA-v1.5-7B 0.18 → 1.15 image/s; LLaVA-NeXT-34B 0.02 → 0.10 frame/s; baseline = authors&#x27; original HF implementation</td>
+<td>Sec. 6.2, Table 2</td>
+<td>paper (ratios 6.4× and 5× our arithmetic)</td>
+</tr>
+<tr>
+<td>E21</td>
+<td>Higher hit rate → larger batch, higher throughput, lower latency (tree-of-thought sweep)</td>
+<td>Sec. 6.3, Fig. 8(a)(b)</td>
+<td>paper (shown as direction only)</td>
+</tr>
+<tr>
+<td>E22</td>
+<td>RadixAttention partially integrated into later vLLM as optional experimental feature</td>
+<td>Footnote 3</td>
+<td>paper</td>
+</tr>
+</tbody></table></div>
+<h2>Schematic content (labelled on screen)</h2>
+<ul>
+<li>Ch1 100-cell grid (74 of 100 lit = 74.1% rounded); Ch2 call bars; Ch3 tree redrawn from Fig. 3 with simplified labels; Ch4 queue colours and DFS tree; Ch5 token boxes; Ch7 causal chain (no numbers).</li>
+</ul>
+    </article>
+  </div>
+</body>
+</html>

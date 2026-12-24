@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence ledger: FlashAttention deep dive · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">flashattention-deep</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Evidence ledger: FlashAttention deep dive</h1>
+    </div>
+    <article class="content">
+      <p>Source: Dao, Fu, Ermon, Rudra, Ré, *FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness*, arXiv 2205.14135 v2 (23 Jun 2022), NeurIPS 2022. Local copy: <code>source/flashattention_2205.14135.pdf</code> (34 pp.); extracted text in <code>source/fa.txt</code>. Every on-screen number below was checked against that PDF. &quot;Sch.&quot; marks schematic visuals that are not paper data.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>#</th>
+<th>Claim on screen / in VO</th>
+<th>Paper location</th>
+<th>Exact value &amp; caveat</th>
+</tr></thead><tbody>
+<tr>
+<td>E1</td>
+<td>GFLOPs 66.6 (standard) vs 75.2 (Flash)</td>
+<td>Fig. 2 left</td>
+<td>GPT-2 medium attention, seq 1024, head dim 64, 16 heads, batch 64, A100, <strong>fwd + bwd</strong>. Attention op only, not the full model.</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>Runtime 41.7 ms vs 7.3 ms (≈5.7×)</td>
+<td>Fig. 2 left</td>
+<td>Same setting as E1. 41.7 / 7.3 = 5.71. Title &quot;5.7x&quot; refers to this microbenchmark only.</td>
+</tr>
+<tr>
+<td>E3</td>
+<td>HBM R/W 40.3 GB vs 4.4 GB (≈9×)</td>
+<td>Fig. 2 left; Intro &quot;up to 9× fewer&quot;</td>
+<td>Same setting as E1. 40.3 / 4.4 = 9.2.</td>
+</tr>
+<tr>
+<td>E4</td>
+<td>+13% FLOPs</td>
+<td>derived from E1</td>
+<td>75.2 / 66.6 = 1.129. Extra FLOPs come from backward recomputation (Sec. 3.2).</td>
+</tr>
+<tr>
+<td>E5</td>
+<td>HBM 40 GB · 1.5 TB/s; SRAM 20 MB · 19 TB/s</td>
+<td>Fig. 1 left; Sec. 2.1</td>
+<td>A100: 40–80 GB HBM at 1.5–2.0 TB/s; 192 KB SRAM × 108 SMs (~20 MB), ~19 TB/s &quot;estimated&quot;. VO says &quot;about&quot;, &quot;roughly&quot;. 19/1.5 = 12.7× (&quot;more than ten times&quot;); 40 GB / 20 MB = 2000×.</td>
+</tr>
+<tr>
+<td>E6</td>
+<td>Kernel = load from HBM, compute, write to HBM; memory-bound ops</td>
+<td>Sec. 2.1</td>
+<td>Softmax, elementwise ops and reductions are given as memory-bound examples.</td>
+</tr>
+<tr>
+<td>E7</td>
+<td>Algorithm 0: S written, read, P written, read</td>
+<td>Sec. 2.2, Alg. 0</td>
+<td>GPT-2: N = 1024, d = 64 (Sec. 2.2). S is N×N = 16× the size of Q (N×d).</td>
+</tr>
+<tr>
+<td>E8</td>
+<td>Softmax needs row max and Σ over the full row</td>
+<td>Sec. 3.1 &quot;Tiling&quot;</td>
+<td>Stable softmax with m(x), f(x), ℓ(x).</td>
+</tr>
+<tr>
+<td>E9</td>
+<td>Online softmax decomposition with e^(m_old−m_new) rescale</td>
+<td>Sec. 3.1 equations; Alg. 1 lines 10–12</td>
+<td>Worked example [1,3</td>
+</tr>
+<tr>
+<td>E10</td>
+<td>Outer loop over K_j,V_j; inner over Q_i; output rescaled</td>
+<td>Alg. 1 lines 5–13; Fig. 1 left</td>
+<td>Block sizes B_c = ⌈M/4d⌉ (not shown on screen).</td>
+</tr>
+<tr>
+<td>E11</td>
+<td>One fused kernel: matmul, mask, softmax, dropout, matmul</td>
+<td>Sec. 3.1 &quot;Kernel fusion&quot;; Fig. 1 right</td>
+<td></td>
+</tr>
+<tr>
+<td>E12</td>
+<td>Backward recomputes S, P from Q, K, V using O, m, ℓ</td>
+<td>Sec. 3.1 &quot;Recomputation&quot;; App. B</td>
+<td>Stores O(N) extra statistics; Theorem 1: O(N) extra memory.</td>
+</tr>
+<tr>
+<td>E13</td>
+<td>Θ(Nd + N²) vs Θ(N²d²/M) HBM accesses</td>
+<td>Theorem 2</td>
+<td>d ≤ M ≤ Nd. &quot;For typical d (64–128) and M (around 100 KB), d² is many times smaller than M.&quot;</td>
+</tr>
+<tr>
+<td>E14</td>
+<td>No exact algorithm does asymptotically better for all SRAM sizes</td>
+<td>Proposition 3</td>
+<td>Lower bound over the range M ∈ [d, Nd]; stated with that qualifier.</td>
+</tr>
+<tr>
+<td>E15</td>
+<td>GPT-2 medium: HF 21.0 d, Megatron 11.5 d, Flash 6.9 d; ppl 14.2 / 14.3 / 14.3</td>
+<td>Table 2</td>
+<td>OpenWebText, 8×A100. Flash vs Megatron = 11.5/6.9 = 1.67× (&quot;about 1.7×&quot;; paper text &quot;up to 1.7×&quot;).</td>
+</tr>
+<tr>
+<td>E16</td>
+<td>BERT-large 20.0 ± 1.5 → 17.4 ± 1.4 min (15%)</td>
+<td>Table 1</td>
+<td>vs Nvidia MLPerf 1.1, to 72.0% MLM accuracy, mean of 10 runs, 8×A100.</td>
+</tr>
+<tr>
+<td>E17</td>
+<td>GPT-2 small 4K ctx: 3.6 d, ppl 17.5 vs Megatron 1K: 4.7 d, ppl 18.2</td>
+<td>Table 4</td>
+<td>&quot;30% faster&quot;, &quot;0.7 better perplexity&quot;.</td>
+</tr>
+<tr>
+<td>E18</td>
+<td>Path-X (16K) 61.4% vs chance</td>
+<td>Sec. 4.2, Table 6</td>
+<td>First Transformer better than chance on Path-X; binary task (chance 50%).</td>
+</tr>
+<tr>
+<td>E19</td>
+<td>Still quadratic FLOPs; approximate methods cross over at 512–1024</td>
+<td>Theorem 1 (O(N²d) FLOPs); Sec. 4.3 Runtime</td>
+<td>Crossover is for the paper&#x27;s benchmark (A100 40 GB, dropout + padding mask). The ch9 runtime curve is Sch.</td>
+</tr>
+<tr>
+<td>E20</td>
+<td>Each new variant needs a new CUDA kernel; may not transfer across GPU architectures</td>
+<td>Sec. 5 &quot;Compiling to CUDA&quot;</td>
+<td></td>
+</tr>
+<tr>
+<td>E21</td>
+<td>&quot;Exact&quot; is not bit-identical</td>
+<td>General floating-point fact (reordered summation); paper reports same training curves (App. E)</td>
+<td>Our framing, not a paper claim.</td>
+</tr>
+</tbody></table></div>
+<h2>Not claimed</h2>
+<ul>
+<li>No claim that the 5.7× applies end to end (end-to-end GPT-2: 3.0× vs HF, ~1.7× vs Megatron, E15).</li>
+<li>No FlashAttention-2/3 numbers; this episode covers v1 only.</li>
+<li>The ch1 bars use one linear scale per metric, starting at 0.</li>
+</ul>
+    </article>
+  </div>
+</body>
+</html>

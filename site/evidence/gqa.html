@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence ledger: GQA · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">gqa</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Evidence ledger: GQA</h1>
+    </div>
+    <article class="content">
+      <p>Source: Ainslie, Lee-Thorp, de Jong, Zemlyanskiy, Lebrón, Sanghai, *GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints*, EMNLP 2023, <a href="https://arxiv.org/abs/2305.13245" target="_blank" rel="noopener">https://arxiv.org/abs/2305.13245</a> (v3). Local copy: <code>source/gqa.pdf</code>.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>#</th>
+<th>Claim on screen / in narration</th>
+<th>Source</th>
+<th>Notes</th>
+</tr></thead><tbody>
+<tr>
+<td>E1</td>
+<td>MHA-XXL 1.51 s per sample, average 47.2</td>
+<td>Table 1</td>
+<td>time per sample per TPUv4 chip (xprof), 8 TPUs, largest batch ≤32 per TPU</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>GQA-8-XXL 0.28 s, average 47.1</td>
+<td>Table 1</td>
+<td>5% uptrained</td>
+</tr>
+<tr>
+<td>E3</td>
+<td>&quot;about five times faster&quot;</td>
+<td>1.51 / 0.28 = 5.39</td>
+<td>our division</td>
+</tr>
+<tr>
+<td>E4</td>
+<td>MQA-XXL 0.24 s, 46.6</td>
+<td>Table 1</td>
+<td></td>
+</tr>
+<tr>
+<td>E5</td>
+<td>MHA-Large 0.37 s, 46.0</td>
+<td>Table 1</td>
+<td></td>
+</tr>
+<tr>
+<td>E6</td>
+<td>Uptraining = 5% of original pre-training steps, ≈600 TPUv3 chip-days</td>
+<td>Sec. 3.1</td>
+<td>α = 0.05</td>
+</tr>
+<tr>
+<td>E7</td>
+<td>Mean pooling &gt; first head &gt; random</td>
+<td>Sec. 3.3, Fig. 4</td>
+<td>measured on T5-Large → MQA</td>
+</tr>
+<tr>
+<td>E8</td>
+<td>GQA reasonable right after conversion; MQA needs uptraining; diminishing returns from 10%</td>
+<td>Sec. 3.3, Fig. 5</td>
+<td></td>
+</tr>
+<tr>
+<td>E9</td>
+<td>1 → 8 groups: modest slowdown; increasing cost toward MHA; 8 chosen as middle ground</td>
+<td>Sec. 3.3, Fig. 6</td>
+<td>input 2048 / output 512; curve drawn as schematic shape, no values read off</td>
+</tr>
+<tr>
+<td>E10</td>
+<td>GQA-1 = MQA, GQA-H = MHA; group K/V head = mean of group&#x27;s heads</td>
+<td>Sec. 2.2</td>
+<td></td>
+</tr>
+<tr>
+<td>E11</td>
+<td>KV cache scales with d; params/FLOPs with d²; larger models scale heads; sharding replicates single KV head</td>
+<td>Sec. 2.2</td>
+<td>the paper&#x27;s argument, not a measured result</td>
+</tr>
+<tr>
+<td>E12</td>
+<td>Per-task: GQA within 0.5 of MHA-XXL on all 7 tasks; higher on PubMed (47.7 vs 47.5) and MultiNews (47.2 vs 46.9); tie on WMT (28.4)</td>
+<td>Table 1</td>
+<td>CNN 43.5/43.8, arXiv 45.4/45.6, MediaSum 36.3/36.4, TriviaQA 81.6/81.9</td>
+</tr>
+<tr>
+<td>E13</td>
+<td>Decoder inference bottleneck = memory bandwidth for weights + all keys and values each step</td>
+<td>Sec. 1</td>
+<td>paraphrased</td>
+</tr>
+<tr>
+<td>E14</td>
+<td>MQA: Shazeer 2019; quality degradation and training instability</td>
+<td>Sec. 1</td>
+<td></td>
+</tr>
+<tr>
+<td>E15</td>
+<td>T5-XXL decoder: 24 layers, 64 heads, head dim 64</td>
+<td>T5.1.1 XXL config (public checkpoint)</td>
+<td>external to paper</td>
+</tr>
+<tr>
+<td>E16</td>
+<td>384 KiB K+V per token (bf16); 192 MiB per 512-token sequence; 6 GiB for batch 32</td>
+<td>our arithmetic from E15</td>
+<td>decoder self-attention only; ignores cross-attention cache over the input; 48 KiB GQA-8, 6 KiB MQA</td>
+</tr>
+<tr>
+<td>E17</td>
+<td>Limitations: encoder-decoder only; ROUGE flawed; no from-scratch GQA baseline; decoder-only expected to benefit more</td>
+<td>Limitations section</td>
+<td>stated as the authors&#x27; expectation</td>
+</tr>
+<tr>
+<td>E18</td>
+<td>&quot;sits inside many open models&quot;</td>
+<td>general knowledge (e.g. Llama 2 70B, Llama 3, Mistral 7B model cards)</td>
+<td>not from the paper; not shown as a number</td>
+</tr>
+</tbody></table></div>
+<h2>Not claimed</h2>
+<ul>
+<li>No speed numbers for decoder-only models or GPUs; all timings are TPUv4, T5.</li>
+<li>No claim that GQA beats MHA overall (47.1 vs 47.2).</li>
+<li>Fig. 6 time values are not quoted; only its shape.</li>
+</ul>
+    </article>
+  </div>
+</body>
+</html>

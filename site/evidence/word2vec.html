@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EVIDENCE: Efficient Estimation of Word Representations in Vector Space · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">word2vec</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>EVIDENCE: Efficient Estimation of Word Representations in Vector Space</h1>
+    </div>
+    <article class="content">
+      <p>Tomas Mikolov, Kai Chen, Greg Corrado, Jeffrey Dean (Google). arXiv 1301.3781, first version January 2013. Source: <code>source/paper.pdf</code> (v3, 12 pages). The paper does not use the name &quot;word2vec&quot;; that is the name of the code the authors released later.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Claim</th>
+<th>Source</th>
+<th>Note</th>
+</tr></thead><tbody>
+<tr>
+<td>king − man + woman is closest to queen</td>
+<td>Sec. 1.1</td>
+<td>The paper credits this to earlier work [20], also 2013</td>
+</tr>
+<tr>
+<td>1.6 billion words in less than a day</td>
+<td>Abstract, Table 5</td>
+<td>CBOW, one pass, 300 numbers: 0.6 days on one CPU. Skip-gram needed 2 days</td>
+</tr>
+<tr>
+<td>Earlier models: not more than &quot;a few hundred of millions&quot; of words</td>
+<td>Sec. 1.1</td>
+<td>&quot;As far as we know&quot;. Drawn as 300 million</td>
+</tr>
+<tr>
+<td>6 billion words</td>
+<td>Sec. 4.2, Table 6</td>
+<td>Google News</td>
+</tr>
+<tr>
+<td>CBOW and skip-gram</td>
+<td>Sec. 3.1, 3.2, Fig. 1</td>
+<td>Example sentence and window of two words on each side are ours. The paper used 4 on each side for CBOW and up to 10 for skip-gram</td>
+</tr>
+<tr>
+<td>3.3 million vs 16 thousand, about 200 times less</td>
+<td>Eq. 2 and 4, our arithmetic</td>
+<td>N = 8, D = H = 640, V = 82,000 (Sec. 4.3), with a word tree: 5,120 + 3,276,800 + 10,447 = 3,292,367; 5,120 + 10,447 = 15,567. Ratio 211. Skip-gram costs more: up to C × (D + D log2 V), about 111,000 with C = 10</td>
+</tr>
+<tr>
+<td>A simpler model may be less precise but can read more text</td>
+<td>Sec. 3</td>
+<td>1 bar vs 200 bars is our estimate from the work count</td>
+</tr>
+<tr>
+<td>19,544 questions: 8,869 semantic, 10,675 syntactic; exact match only</td>
+<td>Sec. 4.1</td>
+<td></td>
+</tr>
+<tr>
+<td>9 / 23 / 24 / 55% on semantic questions</td>
+<td>Table 3</td>
+<td>320M words, 640 numbers. Syntactic: 36 / 53 / 64 / 59</td>
+</tr>
+<tr>
+<td>+9.8 and +26.4 points</td>
+<td>Table 2, our subtraction</td>
+<td>CBOW, 50 vs 600 numbers, 24M to 783M words</td>
+</tr>
+<tr>
+<td>50.8 / 63.7 / 65.6%</td>
+<td>Table 6</td>
+<td>Older network has only 100 numbers per word</td>
+</tr>
+<tr>
+<td>France: tapas; about 60% by exact match</td>
+<td>Table 8, Sec. 5</td>
+<td></td>
+</tr>
+<tr>
+<td>One point per word</td>
+<td>Our note</td>
+<td>Follows from the design; not tested in the paper</td>
+</tr>
+</tbody></table></div>
+<h2>Our own small model (<code>sim/train.mjs</code>, <code>sim/evaluate.py</code>, <code>sim/project.py</code>, <code>sim/extra.py</code>)</h2>
+<p>Skip-gram with negative sampling (the paper uses a word tree instead), text8 (first 100 MB of cleaned English Wikipedia, 16.7M words after dropping rare ones), 71,290 words, 100 numbers, window 5, 8 passes, 222 s with 14 threads. Threads share memory, so a new run gives slightly different numbers.</p>
+<ul>
+<li>Test on the paper&#x27;s questions, 30,000 most common words, 12,268 questions possible: 42.1% (semantic 39.3, syntactic 43.5).</li>
+<li>king − man + woman: king 0.754, queen 0.681, daughter 0.641, princess 0.635.</li>
+<li>paris − france + italy: bologna 0.777; rome is tenth (question words counted).</li>
+<li>Arrows: average similarity of male-to-female steps for 8 pairs in all 100 numbers is 0.37; random steps 0.00 ± 0.15. The flat view is built from the average of these steps, so the arrows look more parallel there than they really are. The film says &quot;seen from this side&quot;.</li>
+<li>3D replay: 27 snapshots of the real run, first three main directions between nine word groups that we chose.</li>
+<li>text8: <a href="http://mattmahoney.net/dc/textdata.html" target="_blank" rel="noopener">http://mattmahoney.net/dc/textdata.html</a> · questions: <a href="https://github.com/tmikolov/word2vec" target="_blank" rel="noopener">https://github.com/tmikolov/word2vec</a></li>
+</ul>
+<p>Blind critic pass (48 frames, paper pages only): 15 redlines, no result number contradicted the paper. Fixed: chapter 3 now shows the true neighbors of &quot;dog&quot;; the older network reads the words before the target, CBOW the words around it (four drawn, merged into one average); chapter 6 draws the man to woman step and carries it to king, so the path matches the equation; &quot;The steps lean the same way&quot; with 0.37 vs 0.00 shown large; &quot;200 times&quot; is marked as CBOW, with about 30 times for skip-gram; the reason for the older network&#x27;s 100 numbers is on its bar; all nine word groups are named; &quot;58% wrong&quot;; badge on every scene with our own data; larger source lines. Not changed: the plain title card at 0:21, and the short build-up moments.</p>
+    </article>
+  </div>
+</body>
+</html>

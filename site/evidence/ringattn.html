@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EVIDENCE — Ring Attention (Liu, Zaharia, Abbeel · arXiv 2310.01889v4, 27 Nov 2023) · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">ringattn</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>EVIDENCE — Ring Attention (Liu, Zaharia, Abbeel · arXiv 2310.01889v4, 27 Nov 2023)</h1>
+    </div>
+    <article class="content">
+      <p>Source: <code>source/paper.pdf</code> (16 pages, preprint; no venue printed on this version). Text dump: <code>source/flat.txt</code>.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Claim in narration / on screen</th>
+<th>Source</th>
+<th>Note</th>
+</tr></thead><tbody>
+<tr>
+<td>3B on TPUv4-1024: 32K → 16,384K, 512×</td>
+<td>Table 3 (row TPUv4-1024 / 3B: 8 · 16 · 32 · 16384 · 512x); Fig. 1</td>
+<td>&quot;32K&quot; is mem-efficient attn + FFN (BPT), the best baseline</td>
+</tr>
+<tr>
+<td>&quot;same chips, same tokens per batch&quot;</td>
+<td>Sec. 5.1 (FSDP; total batch tokens n·l kept equal)</td>
+<td></td>
+</tr>
+<tr>
+<td>No approximation</td>
+<td>Abstract, Sec. 1, Sec. 7</td>
+<td>Exact attention computed blockwise</td>
+</tr>
+<tr>
+<td>Authors, UC Berkeley</td>
+<td>p. 1</td>
+<td></td>
+</tr>
+<tr>
+<td>Naive attention memory grows with s²</td>
+<td>Sec. 2, Table 1 (vanilla total 2bhs²)</td>
+<td></td>
+</tr>
+<tr>
+<td>Blockwise attn + FFN: 2bsh bytes per layer</td>
+<td>Sec. 2 (&quot;2bsh&quot;), Table 1</td>
+<td>bf16 bytes per layer</td>
+</tr>
+<tr>
+<td>Layer outputs must be stored</td>
+<td>Sec. 2 &quot;Large Output of Each Layer&quot;</td>
+<td></td>
+</tr>
+<tr>
+<td>100M tokens, hidden 1024, batch 1 → over 1000 GB; under 100 GB HBM</td>
+<td>Sec. 1 and Sec. 2</td>
+<td>Paper&#x27;s own estimate</td>
+</tr>
+<tr>
+<td>Running max / sum, any order gives same result</td>
+<td>Sec. 3 &quot;Ring-Based Blockwise Attention&quot; (permutation invariance)</td>
+<td>The toy scores (1,2 / 4,0 / 3,1) and m, ℓ values on screen are <strong>our arithmetic</strong>: order 1,2,3 → ℓ 1.37, 1.20, 1.62; order 3,1,2 → ℓ 1.14, 1.64, 1.62; final m = 4 in both</td>
+</tr>
+<tr>
+<td>Each host keeps its Q block; KV sent to next, received from previous</td>
+<td>Sec. 3, Fig. 2, Alg. 1</td>
+<td></td>
+</tr>
+<tr>
+<td>FFN on local block with no communication</td>
+<td>Sec. 3 (&quot;These operations do not necessitate communication&quot;)</td>
+<td></td>
+</tr>
+<tr>
+<td>Same rotation in backward pass</td>
+<td>Sec. 3 (&quot;applies to both forward and backward&quot;); App. A code rotates k, v, dk, dv</td>
+<td></td>
+</tr>
+<tr>
+<td>4dc² FLOPs vs 4cd bytes → c ≥ F/B</td>
+<td>Sec. 3 &quot;Arithmetic Intensity Between Hosts&quot;</td>
+<td>QKV projection and FFN excluded (stricter condition, per paper)</td>
+</tr>
+<tr>
+<td>A100 NVLink 312 TF / 300 GB/s → ≈1.0K</td>
+<td>Table 2</td>
+<td>Our check: 312e12 / 300e9 = 1,040</td>
+</tr>
+<tr>
+<td>A100 InfiniBand 12.5 GB/s → 24.5K</td>
+<td>Table 2</td>
+<td><strong>Our check gives 312e12 / 12.5e9 = 24,960 ≈ 25.0K; Table 2 prints 24.5.</strong> Narration says &quot;about twenty five thousand&quot;; the bar label uses the paper&#x27;s 24.5K</td>
+</tr>
+<tr>
+<td>TPUs ≈ 1K (v3 1.1K, v4 1.0K, v5e 1.1K)</td>
+<td>Table 2</td>
+<td></td>
+</tr>
+<tr>
+<td>6 blocks → 6bch, no s</td>
+<td>Sec. 3 &quot;Memory Requirement&quot;, Table 1</td>
+<td></td>
+</tr>
+<tr>
+<td>Minimal sequence per host s = 6c: 6.2K NVLink / TPU v4, 149.5K InfiniBand; &quot;6K–10K&quot;</td>
+<td>Table 2, Sec. 3</td>
+<td></td>
+</tr>
+<tr>
+<td>7B on 8×A100: 2 / 16 / 32 → 256K (8×)</td>
+<td>Table 3</td>
+<td></td>
+</tr>
+<tr>
+<td>7B on 32×A100 InfiniBand: 128K → 4,096K (32×)</td>
+<td>Table 3</td>
+<td></td>
+</tr>
+<tr>
+<td>MFU within about one point</td>
+<td>Table 4 bar chart (no numeric table)</td>
+<td>Values on screen are <strong>read off the chart, ≈ ±0.5</strong>, labelled as such. Context ratios in Table 4: 8×, 8×, 32×, 128×, 128×</td>
+</tr>
+<tr>
+<td>ExoRL: AT+BPT 32 trajs 111.13; BPT at 128 trajs out of memory; AT+Ring 128 trajs 113.66</td>
+<td>Table 5</td>
+<td>350M model; BC/DT/AT numbers come from earlier papers, AT+RA run by the authors</td>
+</tr>
+<tr>
+<td>LLaMA-13B fine-tuned to 512K on 32 A100s; ≈0.9 retrieval accuracy near 500K</td>
+<td>Sec. 5.4, Fig. 3</td>
+<td>Accuracy read off the plot (≈0.88–0.9 at 500K)</td>
+</tr>
+<tr>
+<td>&quot;100M+&quot; stated, largest table entry 16.4M</td>
+<td>Abstract, Sec. 1 vs Table 3</td>
+<td>Table 3 maximum is 16,384K. Also: Sec. 5.1 says &quot;TPUv4-512 … over 30 million tokens&quot;, which matches no Table 3 row (TPUv4-1024 13B is 4,096K at 256×)</td>
+</tr>
+<tr>
+<td>GPT-3-size model 4K → 10M ≈ 162.6× FLOPs</td>
+<td>App. D</td>
+<td>Paper says &quot;170B&quot; in the text but lists GPT3-175B in the model list; we say &quot;GPT three sized&quot;. Ratio formula (6h + s2)/(6h + s1)</td>
+</tr>
+<tr>
+<td>Causal-mask load imbalance</td>
+<td><strong>Our note</strong></td>
+<td>The paper does not discuss causal masking or load balance across hosts</td>
+</tr>
+<tr>
+<td>GPU runs in fp32</td>
+<td>Sec. 4, App. B.1</td>
+<td>TPUs used bf16 matmul with fp32 accumulation</td>
+</tr>
+</tbody></table></div>
+<h2>Honesty caveats shown on screen</h2>
+<ul>
+<li>Ch1: shared linear 0–16,384K scale (the 32K bar is a sliver by design).</li>
+<li>Ch7 S02: each pair has its own linear scale, stated in the subtitle.</li>
+<li>Ch7 S03: MFU values approximate (read from the chart).</li>
+<li>Ch8: 100M vs 16.4M; FLOPs still grow; causal-mask note labelled &quot;our note&quot;.</li>
+</ul>
+    </article>
+  </div>
+</body>
+</html>

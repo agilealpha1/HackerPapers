@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EVIDENCE: Deep Residual Learning for Image Recognition · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">resnet</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>EVIDENCE: Deep Residual Learning for Image Recognition</h1>
+    </div>
+    <article class="content">
+      <p>Kaiming He, Xiangyu Zhang, Shaoqing Ren, Jian Sun (Microsoft Research). arXiv 1512.03385, 10 December 2015. Source: <code>source/paper.pdf</code> (12 pages).</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Claim</th>
+<th>Source</th>
+<th>Note</th>
+</tr></thead><tbody>
+<tr>
+<td>Plain-18 27.94%, plain-34 28.54%; ResNet-18 27.88%, ResNet-34 25.03%</td>
+<td>Table 2</td>
+<td>Top-1 error, ImageNet validation, 10 crops. ResNets here use shortcuts without extra weights (option A)</td>
+</tr>
+<tr>
+<td>34-layer plain net also has higher training error</td>
+<td>Sec. 4.1, Fig. 4 left</td>
+<td>Curves in ch2 are read from the vector figure (<code>sim/extract_figs.py</code>)</td>
+</tr>
+<tr>
+<td>&quot;From around twenty layers to 152&quot;; on screen 19 to 152</td>
+<td>Sec. 1, 3.3</td>
+<td>VGG has 16 to 19 layers, GoogLeNet 22; ResNet-152 is 8 times deeper than VGG-19</td>
+</tr>
+<tr>
+<td>A deeper net built from a trained one plus copy layers gives the same answers</td>
+<td>Sec. 1</td>
+<td>Block counts and numbers in the drawing are examples</td>
+</tr>
+<tr>
+<td>Copying may be hard for a stack of nonlinear layers</td>
+<td>Sec. 3.1</td>
+<td>A guess by the authors, and the film says &quot;suspected&quot;</td>
+</tr>
+<tr>
+<td>2,5,1 + 0,1,0 = 2,6,1</td>
+<td>Our example</td>
+<td></td>
+</tr>
+<tr>
+<td>Shortcuts add no weights, only an addition</td>
+<td>Sec. 3.2</td>
+<td>For shortcuts that keep the same size</td>
+</tr>
+<tr>
+<td>ResNet-50 22.85, ResNet-101 21.75, ResNet-152 21.43</td>
+<td>Table 3</td>
+<td>These use projection shortcuts where the size changes (option B)</td>
+</tr>
+<tr>
+<td>11.3 vs 19.6 billion operations</td>
+<td>Table 1, Sec. 3.3</td>
+<td>ResNet-152 vs VGG-19. The paper counts multiply-adds</td>
+</tr>
+<tr>
+<td>3.57% with six networks, 1st place ILSVRC 2015</td>
+<td>Table 5, abstract</td>
+<td>Top-5 error on the test set; not comparable with the top-1 numbers</td>
+</tr>
+<tr>
+<td>Layer responses smaller in ResNets, smaller still in deeper ones</td>
+<td>Sec. 4.2, Fig. 7</td>
+<td>Curves in ch7 read from the bottom panel</td>
+</tr>
+<tr>
+<td>CIFAR-10: 8.75, 7.51, 7.17, 6.97, 6.43</td>
+<td>Table 6</td>
+<td>110 layers: best of 5 runs; mean 6.61 ± 0.16</td>
+</tr>
+<tr>
+<td>COCO 21.2 to 27.2, 28% relative</td>
+<td>Table 8, Sec. 4.3</td>
+<td>mAP@[.5,.95], VGG-16 vs ResNet-101 in the same detector</td>
+</tr>
+<tr>
+<td>1,202 layers: 7.93% test, training error under 0.1%, 19.4M weights</td>
+<td>Table 6, Sec. 4.2</td>
+<td>&quot;We argue that this is because of overfitting&quot;</td>
+</tr>
+<tr>
+<td>Vanishing gradients judged unlikely; reason left to later work</td>
+<td>Sec. 4.1</td>
+<td></td>
+</tr>
+<tr>
+<td>56-layer test: 65.8 / 68.1 / 67.4% vs 0.175 / 0 / 0% training error</td>
+<td>Our run, <code>sim/resnet_toy.py</code></td>
+<td>Fully connected, 32 wide, batch norm, 5-arm spiral, 4,000 points, 2,000 steps, 3 seeds. 55,520 weights each. The ch5 replay shows the real saved mistakes of seed 0 for 900 points</td>
+</tr>
+<tr>
+<td>Landscape: 1.43 vs 0.02 at the centre</td>
+<td>Our run</td>
+<td>Two random directions scaled per neuron, after Li et al. 2018 (arXiv 1712.09913). Same height scale; cut off at 4 (real peak of the shortcut net: 12.0); front half removed</td>
+</tr>
+<tr>
+<td>Web demo, plain 9.7 / 10.1 / 11.4 / 13.2%</td>
+<td>Fig. 6 left</td>
+<td>Read from the ends of the curves; not printed in the paper</td>
+</tr>
+<tr>
+<td>34-layer tower with one arc per two layers</td>
+<td>Drawing</td>
+<td>Real ResNet-34: 33 convolution layers in 16 blocks of two plus the first one, and one final layer</td>
+</tr>
+</tbody></table></div>
+<p>Blind critic pass (48 frames, reference pages only): 15 redlines, all numbers matched the paper. Fixed: the plain tower in the hook no longer carries shortcuts; &quot;Checked: no&quot; became &quot;probably not&quot;; 3.57% has its own scene and label (top-5, six networks); landscape has a shared 0 to 4 loss scale; percentages moved off the stack tops; wider training chart with the gap shaded; one source line per scene; larger small text; new end card. Not changed: the bar-chart style of chapters 6 to 8, except the 19 vs 152 layer slabs. 27.94 vs 28.54 look close because the bars start at zero.</p>
+    </article>
+  </div>
+</body>
+</html>

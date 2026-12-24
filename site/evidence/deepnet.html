@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence Ledger — DeepNet / DeepNorm · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">deepnet</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Evidence Ledger — DeepNet / DeepNorm</h1>
+    </div>
+    <article class="content">
+      <p>Primary: Wang, Ma, Dong, Huang, Zhang, Wei, *DeepNet: Scaling Transformers to 1,000 Layers*, Microsoft Research, arXiv 2203.00555 <strong>v1</strong> (1 Mar 2022), <a href="https://arxiv.org/abs/2203.00555" target="_blank" rel="noopener">https://arxiv.org/abs/2203.00555</a> — every number below checked against the v1 PDF (<code>source/deepnet_2203.00555.pdf</code>, text in <code>source/deepnet.txt</code>, Table 1 checked on the rendered page <code>source/page7.png</code>).</p>
+<div class="table-wrap"><table><thead><tr>
+<th>#</th>
+<th>Claim used on screen</th>
+<th>Location</th>
+<th>Workload</th>
+<th>Caveat to state</th>
+</tr></thead><tbody>
+<tr>
+<td>E1</td>
+<td><strong>1,000 layers</strong> = 500-layer encoder + 500-layer decoder = <strong>2,500 sub-layers</strong> (attention + FFN; decoder also has cross-attention)</td>
+<td>Abstract, Sec. 6</td>
+<td>OPUS-100, 512 hidden, 8 heads, FFN 2,048</td>
+<td>&quot;1,000 layers&quot; counts encoder and decoder together</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>WMT-17 En-De BLEU by depth (Table 1): Vanilla Post-LN <strong>28.1</strong> at 6L-6L, <strong>diverged</strong> from 18L-18L on; Vanilla Pre-LN 27.0 / 28.1 / 28.0 / <strong>27.4</strong>; DeepNet 27.8 / 28.8 / <strong>29.0</strong> / <strong>28.9</strong> (6L / 18L / 50L / 100L each side)</td>
+<td>Sec. 5, Table 1</td>
+<td>base size, same hyper-params per family (Table 5)</td>
+<td>DeepNet is slightly *below* vanilla Post-LN at 6L-6L (27.8 vs 28.1)</td>
+</tr>
+<tr>
+<td>E3</td>
+<td>Pre-LN is stable but &quot;leads to a 0.5-1.0 BLEU drop compared with the converged Post-LN models&quot;</td>
+<td>Sec. 5</td>
+<td>WMT-17</td>
+<td>authors &quot;presume&quot; the cause (earlier-layer gradients larger, Shleifer et al. 2021)</td>
+</tr>
+<tr>
+<td>E4</td>
+<td>Diagnosis: Post-LN-init (lower layers&#x27; init scaled down by k_l = N − l + 1) <strong>converges</strong> while Post-LN does not, although Post-LN-init has an <strong>even larger</strong> last-layer gradient → exploding gradients are not the root cause</td>
+<td>Sec. 3, Fig. 3</td>
+<td>IWSLT-14 De-En, 18L-18L</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E5</td>
+<td>Chain: large model update ‖ΔF‖ at the start (Fig. 4a) → inputs to LN become large (Fig. 4b,c; ‖x‖ ≫ √d, d = 512) → gradient through LN ∝ √d / ‖x‖ shrinks (Xiong et al. 2020) → vanishing gradients (Fig. 4d) → stuck in a bad optimum</td>
+<td>Sec. 3</td>
+<td>18L-18L, early training</td>
+<td>figures only, no tabulated values — show shapes, not numbers</td>
+</tr>
+<tr>
+<td>E6</td>
+<td>Theorem 4.2: ‖ΔF‖ ≤ Σ_{i=1}^{2N} √(v_i² + w_i²) / α · ‖θ*_i − θ_i‖. Vanilla Post-LN = α = 1, v = w = 1 → updates <strong>accumulate</strong> over all 2N sub-layers</td>
+<td>Sec. 4.2</td>
+<td>analysis reduces W^V, W^O (and FFN) to scalars v, w; hidden dim 1</td>
+<td>it&#x27;s a bound on magnitude, with simplifying assumptions</td>
+</tr>
+<tr>
+<td>E7</td>
+<td>Theorem 4.2 also explains the patches: <strong>warm-up</strong> shrinks ‖θ* − θ‖; <strong>smaller init</strong> shrinks √(v² + w²)</td>
+<td>Sec. 4.2</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E8</td>
+<td>DeepNorm: x_{l+1} = LN(α·x_l + G_l(x_l, θ_l)); residual up-scaled by <strong>α &gt; 1</strong>; branch weights scaled by <strong>β</strong> at init — only FFN, value projection and output projection (q, k keep gain 1). &quot;just lines of code change&quot;</td>
+<td>Sec. 2 Fig. 2, Sec. 4.1</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E9</td>
+<td>Encoder-only / decoder-only constants: <strong>α = (2N)^{1/4}, β = (8N)^{-1/4}</strong>, chosen so that 2N · (v² + w²) / α² = 1</td>
+<td>Fig. 2(b), Sec. 4.3, App. C</td>
+<td>—</td>
+<td>analysis uses SGD; Adam verified empirically</td>
+</tr>
+<tr>
+<td>E10</td>
+<td>Encoder-decoder: decoder α_d = (3M)^{1/4}, β_d = (12M)^{-1/4}; encoder α_e = 0.81(N⁴M)^{1/16}, β_e = 0.87(N⁴M)^{-1/16}</td>
+<td>Sec. 4.3, App. B</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E11</td>
+<td>Fig. 5: early-training model update grows with depth for Post-LN (to ≈0.4–0.5 at ~100L) while DeepNet stays near 0</td>
+<td>Sec. 4.3, Fig. 5</td>
+<td>64-128-2 tiny Transformers, 6L-6L to 100L-100L</td>
+<td>read off a plot; say &quot;rises&quot; / &quot;stays flat&quot;, no exact values</td>
+</tr>
+<tr>
+<td>E12</td>
+<td>IWSLT-14: DeepNet &quot;achieving over 30 BLEU in only <strong>8,000 steps</strong>&quot;, performance improves with depth 10L→100L</td>
+<td>Sec. 5, Fig. 6</td>
+<td>IWSLT-14, mixed precision</td>
+<td>short training budget on purpose (divergence happens early)</td>
+</tr>
+<tr>
+<td>E13</td>
+<td>OPUS-100 avg BLEU (Table 2): baseline 12L 24.5, 24L 26.2, 48L <strong>27.7</strong>; DeepNet 200L (863M) 31.1, <strong>1,000L (3.8B) 32.1</strong> → <strong>+4.4</strong> over 48L</td>
+<td>Sec. 6, Table 2</td>
+<td>OPUS-100, 100 languages</td>
+<td>DeepNet trained only <strong>4 epochs</strong>; params differ (254M vs 3.8B)</td>
+</tr>
+<tr>
+<td>E14</td>
+<td>Depth scaling: BLEU grows ~logarithmically, L(d) = A log(d) + B, d ∈ {12, 20, 100, 200, 1000}</td>
+<td>Sec. 6, Fig. 8</td>
+<td>OPUS-100</td>
+<td>multilingual NMT only</td>
+</tr>
+<tr>
+<td>E15</td>
+<td>vs M2M-100 (48 layers, <strong>12B</strong>) — DeepNet <strong>200 layers, 3.2B</strong> (Table 3): WMT 31.9 → 33.9, OPUS 18.4 → 23.0, TED 18.7 → 20.1, Flores 13.6 → <strong>18.6 (+5.0)</strong> on 87 languages / <strong>7,482</strong> directions</td>
+<td>Sec. 6, Table 3</td>
+<td>102-language data, 12B sentence pairs, 100-100 layers</td>
+<td>different training data from M2M-100; M2M numbers copied from its paper</td>
+</tr>
+<tr>
+<td>E16</td>
+<td><strong>Warm-up is still used</strong> in every DeepNet experiment: 4,000 warm-up updates (IWSLT-14, WMT-17, OPUS-100), 6,000 (102-language)</td>
+<td>App. D, Tables 4–8</td>
+<td>—</td>
+<td>DeepNet tames the *update*; it does not claim to remove warm-up</td>
+</tr>
+<tr>
+<td>E17</td>
+<td>Scope: &quot;We focus on machine translation as a test bed&quot;</td>
+<td>Sec. 7</td>
+<td>—</td>
+<td>no language-model / vision results in this paper</td>
+</tr>
+</tbody></table></div>
+<p>Typo noted (not used as a hero):</p>
+<ul>
+<li><strong>T1</strong> Sec. 4.3 prints &quot;v_d² + w_d² = (3M)^{1/2}&quot;. With v_d = w_d = β_d = (12M)^{-1/4} (same sentence, and App. B) the sum is 2(12M)^{-1/2} = (3M)^{-1/2}. Only the negative exponent makes Eq. (2) equal Θ(η). App. C (decoder-only) is consistent.</li>
+</ul>
+<p>Worked-example arithmetic (ours), decoder-only with N = 50 layers → 2N = 100 sub-layers:</p>
+<ul>
+<li>α = 100^{1/4} = √10 ≈ <strong>3.16</strong>; β = 400^{-1/4} ≈ <strong>0.224</strong>; v² + w² = 2β² = 2/√400 = <strong>0.1</strong>; α² = <strong>10</strong>.</li>
+<li>DeepNorm: 2N · (v² + w²) / α² = 100 × 0.1 ÷ 10 = <strong>1</strong> (independent of depth).</li>
+<li>Vanilla Post-LN (α = 1, v = w = 1): 100 × 2 ÷ 1 = <strong>200</strong>, and it doubles when the depth doubles.</li>
+<li>N = 500 (1,000 sub-layers): α = 1000^{1/4} ≈ 5.62, β = 4000^{-1/4} ≈ 0.126; DeepNorm still → 1, Post-LN → 2,000.</li>
+</ul>
+<p>Series links (from previous episodes&#x27; ledgers): Post-LN vs Pre-LN, warm-up as a patch, gradient through LN ∝ 1/‖x‖ (Xiong et al. 2020, arXiv 2002.04745).</p>
+    </article>
+  </div>
+</body>
+</html>

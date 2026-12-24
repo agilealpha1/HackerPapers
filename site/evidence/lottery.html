@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EVIDENCE — The Lottery Ticket Hypothesis: Finding Sparse, Trainable Neural Networks · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">lottery</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>EVIDENCE — The Lottery Ticket Hypothesis: Finding Sparse, Trainable Neural Networks</h1>
+    </div>
+    <article class="content">
+      <p>Jonathan Frankle, Michael Carbin (MIT CSAIL). ICLR 2019. arXiv 1803.03635 (v5).</p>
+<p>Source: <code>source/paper.pdf</code> (42 pages), text in <code>source/flat.txt</code>.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Claim</th>
+<th>Source</th>
+<th>Note</th>
+</tr></thead><tbody>
+<tr>
+<td>LeNet at 21.1% of weights: early stop 38% earlier than the original</td>
+<td>Sec. 2</td>
+<td>Shown as 1.00 → 0.62</td>
+</tr>
+<tr>
+<td>Accuracy at 21% slightly above the original</td>
+<td>Sec. 2, Fig. 3–4</td>
+<td>Peak gain is over 0.3 points at 13.5%, back to original at 3.6%</td>
+</tr>
+<tr>
+<td>Random reinitialization at 21%: ticket reaches minimum validation loss 2.51× faster, half a point more accurate</td>
+<td>Sec. 2</td>
+<td>1.56 = 0.62 × 2.51 is our arithmetic</td>
+</tr>
+<tr>
+<td>Pruning can remove over 90% of weights without harming accuracy</td>
+<td>Abstract, Sec. 1</td>
+<td></td>
+</tr>
+<tr>
+<td>Randomly sampled sparse networks learn slower and end less accurate, worse as they shrink</td>
+<td>Sec. 1, Fig. 1</td>
+<td></td>
+</tr>
+<tr>
+<td>Method: init, train, prune lowest magnitude 20% per round, reset survivors to θ0</td>
+<td>Sec. 1–2</td>
+<td>Output layer pruned at half the rate</td>
+</tr>
+<tr>
+<td>51.3% after 3 rounds, 21.1% after 7, 3.6% after 15</td>
+<td>Fig. 4 axis labels</td>
+<td>Round numbers are our arithmetic (0.8^k, output layer at half rate). Pillar values in 3D are illustrative</td>
+</tr>
+<tr>
+<td>One-shot pruning finds tickets, but larger and slower-learning</td>
+<td>Sec. 2</td>
+<td></td>
+</tr>
+<tr>
+<td>LeNet 266K weights</td>
+<td>Fig. 2</td>
+<td>56K = 266K × 21.1%, our arithmetic</td>
+</tr>
+<tr>
+<td>Conv-2/4/6: 3.5× / 3.5× / 2.5× faster at best (8.8 / 9.2 / 15.1% left)</td>
+<td>Sec. 3</td>
+<td></td>
+</tr>
+<tr>
+<td>Best accuracy gain +3.4 / +3.5 / +3.3 points (4.6 / 11.1 / 26.4% left); above original for more than 2% left</td>
+<td>Sec. 3</td>
+<td></td>
+</tr>
+<tr>
+<td>Training accuracy about 100% for all at the final step (at least 2% left), tickets still better on test</td>
+<td>Sec. 3</td>
+<td></td>
+</tr>
+<tr>
+<td>VGG-19, 20M weights: no tickets at learning rate 0.1; with 10K-step warmup, tickets down to 1.5%</td>
+<td>Sec. 4, Fig. 7</td>
+<td></td>
+</tr>
+<tr>
+<td>ResNet-18: warmup (20K) and rate 0.03, tickets down to 11.8%; none found at 0.1</td>
+<td>Sec. 4, Fig. 8</td>
+<td></td>
+</tr>
+<tr>
+<td>Winning weights move further than other weights</td>
+<td>Sec. 5, App. F</td>
+<td>LeNet only</td>
+</tr>
+<tr>
+<td>SGD finds and trains a well-initialized subnetwork: conjecture, not shown</td>
+<td>Sec. 1, 5</td>
+<td>Quote on screen</td>
+</tr>
+<tr>
+<td>15 or more trainings; only MNIST and CIFAR-10; sparse form not optimized for hardware</td>
+<td>Sec. 6</td>
+<td>&quot;No training time saved by itself&quot; is our reading of this</td>
+</tr>
+<tr>
+<td>Liu et al. 2019: VGG-19 pruned up to 80% trains from random values; confirmed here</td>
+<td>Sec. 5</td>
+<td></td>
+</tr>
+</tbody></table></div>
+    </article>
+  </div>
+</body>
+</html>

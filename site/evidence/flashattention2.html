@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence ledger: FlashAttention-2 (Dao 2023, arXiv 2307.08691v1) · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">flashattention2</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Evidence ledger: FlashAttention-2 (Dao 2023, arXiv 2307.08691v1)</h1>
+    </div>
+    <article class="content">
+      <p>Source: <code>source/fa2_2307.08691.pdf</code> (14 pp.), text in <code>source/fa2.txt</code>, figure crops <code>source/p9.png</code>, <code>p10.png</code>, <code>p11.png</code>, <code>z4b.png</code>.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>ID</th>
+<th>Claim on screen</th>
+<th>Source</th>
+<th>Exact text / value</th>
+</tr></thead><tbody>
+<tr>
+<td>E1</td>
+<td>FA 83 vs FA-2 203 TFLOPs/s at 16k</td>
+<td>Fig. 4b (fwd+bwd, no causal, d=128, A100 80GB SXM4)</td>
+<td>FA 76/72/76/80/82/83 · FA-2 151/173/187/196/201/203 · PyTorch 53/67/76/79/86/OOM (512→16k)</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>2.4× at 16k</td>
+<td>Derived from E1: 203 / 83 = 2.45</td>
+<td>Rounded to &quot;about two and a half&quot; in voice, &quot;2.4×&quot; on screen</td>
+</tr>
+<tr>
+<td>E3</td>
+<td>A100 peak 312 TFLOPs/s FP16/BF16 matmul; 19.5 non-matmul FP32</td>
+<td>§3.1</td>
+<td>&quot;max theoretical throughput of 312 TFLOPs/s of FP16/BF16 matmul, but only 19.5 TFLOPs/s of non-matmul FP32&quot;</td>
+</tr>
+<tr>
+<td>E4</td>
+<td>16× per non-matmul FLOP</td>
+<td>§3.1</td>
+<td>&quot;each non-matmul FLOP is 16× more expensive than a matmul FLOP&quot;</td>
+</tr>
+<tr>
+<td>E5</td>
+<td>FA fwd 30–50%, bwd 25–35%, GEMM 80–90%</td>
+<td>§1</td>
+<td>verbatim ranges</td>
+</tr>
+<tr>
+<td>E6</td>
+<td>Abstract: FA 25–40%; FA-2 50–73%; ~2×</td>
+<td>Abstract</td>
+<td>verbatim</td>
+</tr>
+<tr>
+<td>E7</td>
+<td>Unscaled Õ, divide once at end; save only logsumexp L = m + log ℓ</td>
+<td>§3.1.1 tweaks 1 and 2; Alg. 1 lines 10–13</td>
+<td>verbatim</td>
+</tr>
+<tr>
+<td>E8</td>
+<td>&quot;8 key blocks → 8 divisions to 1&quot;</td>
+<td>Illustrative example (T_c = 8), labelled &quot;example&quot; on screen</td>
+<td>FA1 rescales by diag(ℓ)^-1 every inner iteration</td>
+</tr>
+<tr>
+<td>E9</td>
+<td>108 SMs; FA1 = 1 thread block per (batch, head); efficient when ≥ ~80</td>
+<td>§3.2</td>
+<td>verbatim</td>
+</tr>
+<tr>
+<td>E10</td>
+<td>Benchmark at 16k = batch 1, 16 heads (d=128)</td>
+<td>§4.1 &quot;set batch size so that the total number of tokens is 16k ... hidden dimension 2048 ... head dimension 64 or 128 (i.e., 32 heads or 16 heads)&quot;</td>
+<td>16k/16k = batch 1</td>
+</tr>
+<tr>
+<td>E11</td>
+<td>16 thread blocks → 92 idle SMs (FA1 schedule)</td>
+<td>Derived E9 × E10: 1 × 16 = 16 blocks, 108 − 16 = 92</td>
+<td>stated as FA1&#x27;s scheduling of this benchmark</td>
+</tr>
+<tr>
+<td>E12</td>
+<td>FA-2: 128-row blocks → 128 blocks/head → 2,048 blocks</td>
+<td>Derived: block sizes {64,128} (§3.3); 16384/128 = 128; ×16 heads = 2048</td>
+<td>on screen &quot;with 128-row blocks&quot;</td>
+</tr>
+<tr>
+<td>E13</td>
+<td>Loop swap (outer over row blocks), seq-length parallelism; Phil Tillet / Triton first</td>
+<td>§3.2</td>
+<td>credited in description</td>
+</tr>
+<tr>
+<td>E14</td>
+<td>Backward: one thread block per column block; dQ via atomic adds</td>
+<td>§3.2</td>
+<td>verbatim</td>
+</tr>
+<tr>
+<td>E15</td>
+<td>4 or 8 warps; FA1 split-K (K,V split, shared-mem write + sync + sum); FA-2 split Q, no inter-warp communication (forward)</td>
+<td>§3.3, Fig. 3</td>
+<td>verbatim; backward still needs some sync (said in fine print/description)</td>
+</tr>
+<tr>
+<td>E16</td>
+<td>1.7–3.0× vs FA; up to 10× vs PyTorch</td>
+<td>§4 bullets; §4.1</td>
+<td>&quot;1.7-3.0× faster than FlashAttention ... 3-10× faster than a standard attention implementation&quot;</td>
+</tr>
+<tr>
+<td>E17</td>
+<td>Forward up to 73%, backward up to 63%</td>
+<td>§1</td>
+<td>&quot;up to 73% ... forward pass, and up to 63% ... backward pass&quot;</td>
+</tr>
+<tr>
+<td>E18</td>
+<td>Table 1 GPT3-2.7B 8k: 80 / 175 / 225 TFLOPs/s; 72% MFU</td>
+<td>Table 1, Abstract</td>
+<td>verbatim</td>
+</tr>
+<tr>
+<td>E19</td>
+<td>FLOPs from formula; MFU uses Megatron convention, causal attention not halved</td>
+<td>§4.1, §4.2</td>
+<td>&quot;We choose to follow the formula from the literature (without dividing the attention FLOPs by 2)&quot;</td>
+</tr>
+<tr>
+<td>E20</td>
+<td>Block sizes hand-tuned</td>
+<td>§3.3</td>
+<td>&quot;We manually tune for each head dimensions&quot;</td>
+</tr>
+<tr>
+<td>E21</td>
+<td>H100 up to 335 TFLOPs/s without TMA / 4th-gen TC</td>
+<td>§4.1, Fig. 7</td>
+<td>verbatim</td>
+</tr>
+</tbody></table></div>
+<h2>Not claimed</h2>
+<ul>
+<li>No claim that FA-2 changes the IO complexity of FA1 (it does not; same Θ(N²d²/M) HBM accesses).</li>
+<li>No end-to-end speedup beyond Table 1; the 1.3× vs FA is quoted only as &quot;up to&quot;.</li>
+<li>&quot;FlashAttention-3 went after the gap&quot; refers to the later H100 paper (Shah et al. 2024), not a claim from this paper; the paper itself says &quot;we expect ... another 1.5x-2x speedup on H100&quot;.</li>
+<li>Non-matmul share of runtime is shown schematically, not as a measured number.</li>
+<li>Results are A100 80GB SXM4 (kernel) and 8×A100 80GB SXM (end-to-end) only.</li>
+</ul>
+    </article>
+  </div>
+</body>
+</html>

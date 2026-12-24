@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>YaRN — Evidence ledger · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">yarn</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>YaRN — Evidence ledger</h1>
+    </div>
+    <article class="content">
+      <p>Source: Peng, Quesnelle, Fan, Shippole. *YaRN: Efficient Context Window Extension of Large Language Models*. arXiv 2309.00071 (v1 2023; read v3, 6 Feb 2026). Local: <code>source/paper.pdf</code>, <code>source/flat.txt</code>.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>#</th>
+<th>Claim</th>
+<th>Source</th>
+<th>Status</th>
+</tr></thead><tbody>
+<tr>
+<td>E1</td>
+<td>Llama 2 pretrained context 4k (LLaMA 2k)</td>
+<td>Sec. 4.1 footnote</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>At 131,072 tokens: Together 32k (PI) perplexity &gt; 10^4; YaRN 7B s = 32: 2.37</td>
+<td>Table 7</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E3</td>
+<td>Only embedding frequency computation changed; s = 16: 400 steps, batch 64, PG19 64k chunks; s = 32: +200 steps from s = 16 checkpoint</td>
+<td>Sec. 4.1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E4</td>
+<td>≈ 384 A100-hours for 7B 128k (256 + 128)</td>
+<td>Table 4</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E5</td>
+<td>Authors, Nous Research / EleutherAI / U. Geneva; YaRN = &quot;Yet another RoPE extensioN method&quot;</td>
+<td>title page, abstract</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E6</td>
+<td>64 pairs per head (head dim 128), λ_d = 2π b^(2d/</td>
+<td>D</td>
+<td>); 6.3 → 54,410 tokens</td>
+</tr>
+<tr>
+<td>E7</td>
+<td>L = 4,096: 18 of 64 pairs have λ &gt; L (never finish a turn)</td>
+<td><strong>our count</strong> from Eq. 8</td>
+<td>computed</td>
+</tr>
+<tr>
+<td>E8</td>
+<td>Slow dims keep absolute position info; RoPE &quot;does not only encode relative position&quot;</td>
+<td>Sec. 3.2 + footnote †</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E9</td>
+<td>PI: g(m) = m·L/L′ (Eq. 16); Chen et al. 2023 + kaiokendev 2023</td>
+<td>Sec. 2.3, App. A.1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E10</td>
+<td>Neighbours 1 rad → 1/16 rad apart in fastest pair at s = 16</td>
+<td><strong>our arithmetic</strong> (θ_0 = 1) illustrating Sec. 3.1 &quot;removes high frequency components&quot;</td>
+<td>computed</td>
+</tr>
+<tr>
+<td>E11</td>
+<td>PI, no fine-tuning, s = 8: perplexity &gt; 10 at all lengths; baseline 4.05</td>
+<td>Table 5</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E12</td>
+<td>PI fine-tunes only reached s ≈ 8 before degrading</td>
+<td>Sec. 3.1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E13</td>
+<td>NTK-aware (bloc97, Reddit 2023): b′ = b·s^(</td>
+<td>D</td>
+<td>/(</td>
+</tr>
+<tr>
+<td>E14</td>
+<td>s = 16 → b′ ≈ 167,199</td>
+<td><strong>our arithmetic</strong></td>
+<td>computed</td>
+</tr>
+<tr>
+<td>E15</td>
+<td>Code Llama base 1M (&quot;ABF&quot;)</td>
+<td>Sec. 3.1 footnote</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E16</td>
+<td>NTK-aware: some dims extrapolate &quot;out-of-bound&quot;; best base found empirically; fine-tuned worse than PI</td>
+<td>Sec. 3.1, App. A.2</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E17</td>
+<td>Fine-tuned 400 steps, s = 16, at 32,768: PI 3.57, NTK-aware 8.49, NTK-by-parts 2.81, YaRN 2.77</td>
+<td>Table 5</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E18</td>
+<td>r = L/λ (Eq. 10); ramp γ with α = 1, β = 32 for Llama (Eq. 11–13)</td>
+<td>Sec. 3.2</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E19</td>
+<td>L = 4,096: r_max ≈ 652, r_min ≈ 0.075; 18 interpolated / 25 blended / 21 untouched</td>
+<td><strong>our arithmetic</strong></td>
+<td>computed</td>
+</tr>
+<tr>
+<td>E20</td>
+<td>Temperature softmax(q·k/(t√</td>
+<td>D</td>
+<td>)); √(1/t) = 0.1 ln s + 1, fit on LLaMA 7B–65B; s = 8 → 1.208</td>
+</tr>
+<tr>
+<td>E21</td>
+<td>s = 16 → 1.277, s = 32 → 1.347</td>
+<td><strong>our arithmetic</strong> from Eq. 15</td>
+<td>computed</td>
+</tr>
+<tr>
+<td>E22</td>
+<td>Implemented by scaling RoPE cos/sin; no attention-code change, zero overhead, FlashAttention 2 compatible</td>
+<td>Sec. 3.3</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E23</td>
+<td>YaRN = NTK-by-parts + temperature (Def. 2); Dynamic Scaling s = max(1, l′/L), cache kv before RoPE</td>
+<td>Sec. 3.3–3.4</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E24</td>
+<td>No fine-tuning, s = 16 at 32k: PI &gt; 100, NTK-aware &gt; 10, NTK-by-parts &gt; 10, YaRN 3.45</td>
+<td>Table 5</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E25</td>
+<td>Passkey: YaRN s = 32 7B and 13B 99.4% avg up to 128k; Code Llama 7B 94.3% (to 112k)</td>
+<td>Table 9</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E26</td>
+<td>7B short benchmarks: Llama 2 53.1 / 77.8 / 43.8 / 39.0; YaRN s = 32 52.1 / 78.4 / 41.7 / 37.3; Code Llama 39.9 / 60.8 / 31.1 / 37.8</td>
+<td>Table 10</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E27</td>
+<td>Fine-tuning data (PG19) differs from pre-training data</td>
+<td>Sec. 4.4</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E28</td>
+<td>A100-hours: PI (Chen) 16k 640; Code Llama ≈100k 6,400; Xiong ≈50k 64,000</td>
+<td>Table 4 (different setups — caveat on screen)</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E29</td>
+<td>Qwen2/2.5 and DeepSeek-V2/V3 use YaRN; Transformers / vLLM <code>rope_scaling</code> &quot;yarn&quot;</td>
+<td><strong>External</strong> (model tech reports, library docs); labelled</td>
+<td>external</td>
+</tr>
+<tr>
+<td>E30</td>
+<td>Low perplexity does not show effective context (Code Llama 13B passkey at 128k despite rising ppl)</td>
+<td>App. B.5</td>
+<td>paper</td>
+</tr>
+</tbody></table></div>
+<h2>Honesty notes</h2>
+<ul>
+<li>Capped bars (&gt; 10, &gt; 100, &gt; 10,000) are drawn with a cut mark and labelled; scales start at 0.</li>
+<li>Table 4 compares different setups and target lengths; shown on a labelled log scale with a caveat, and narrated as &quot;order of magnitude&quot;.</li>
+<li>Short-context regressions (MMLU −2.1, TruthfulQA −1.7) are stated.</li>
+<li>The paper is v3 (2026 revision); table numbers are from v3.</li>
+</ul>
+    </article>
+  </div>
+</body>
+</html>

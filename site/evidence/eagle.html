@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EAGLE — Evidence ledger · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">eagle</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>EAGLE — Evidence ledger</h1>
+    </div>
+    <article class="content">
+      <p>Source: Li, Wei, Zhang, Zhang. *EAGLE: Speculative Sampling Requires Rethinking Feature Uncertainty*. ICML 2024. arXiv 2401.15077v3. Local: <code>source/paper.pdf</code>, <code>source/flat.txt</code>, <code>source/fig1.png</code>.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>#</th>
+<th>Claim</th>
+<th>Source</th>
+<th>Status</th>
+</tr></thead><tbody>
+<tr>
+<td>E1</td>
+<td>Vicuna-13B, MT-Bench, T=0: EAGLE 3.07×, Medusa 1.92×, vanilla 1.00×</td>
+<td>Fig. 1 printed labels</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>Medusa and Lookahead values in Fig. 1 are copied from their technical reports</td>
+<td>Fig. 1 caption</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E3</td>
+<td>Output distribution preserved for greedy and non-greedy</td>
+<td>Abstract, Sec. 2, Sec. 3.3</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E4</td>
+<td>Draft = embedding + FC + one decoder layer + LM head; trains 1–2 days</td>
+<td>Sec. 3.1, Sec. 1, Sec. 4</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E5</td>
+<td>Authors; Peking University, Microsoft Research, University of Waterloo, Vector Institute; ICML 2024</td>
+<td>title page</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E6</td>
+<td>Speculative sampling accept rule min(1, p/p̂); reject → resample norm(max(0, p − p̂))</td>
+<td>Sec. 2</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E7</td>
+<td>No suitable draft for 7B; 7B drafting 13B slower than vanilla (N/A)</td>
+<td>Sec. 1, Fig. 1 caption, Sec. 4.1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E8</td>
+<td>TinyLLaMA trained on 3,000B tokens; EAGLE on 2–4B tokens</td>
+<td>Sec. 1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E9</td>
+<td>Draft accuracy: Medusa ≈ 0.6, EAGLE ≈ 0.8 (Lookahead lower)</td>
+<td>Sec. 1 (&quot;about&quot;, &quot;approximately&quot;)</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E10</td>
+<td>Feature = second-to-top-layer hidden state before LM head</td>
+<td>Sec. 1, Sec. 2</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E11</td>
+<td>Token draft ≈ 1.5×, feature draft ≈ 1.9×, feature + shifted token ≈ 2.8× (Vicuna-7B)</td>
+<td>Sec. 1 text citing Fig. 4</td>
+<td>paper (approximate)</td>
+</tr>
+<tr>
+<td>E12</td>
+<td>&quot;I&quot; → am p=0.6, always p=0.4</td>
+<td>Fig. 3</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E13</td>
+<td>Fix: feed token sequence advanced by one time step</td>
+<td>Sec. 1, Sec. 3.1, Fig. 5</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E14</td>
+<td>Concat (2 × hidden) → FC → hidden → decoder layer</td>
+<td>Sec. 3.1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E15</td>
+<td>Trainable params 0.24B / 0.37B / 0.56B / 0.99B (7B/13B/33B/70B); Mixtral 0.28B</td>
+<td>Sec. 4 Training</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E16</td>
+<td>L = SmoothL1 + w_cls · CE, w_cls = 0.1; noise U(−0.1, 0.1)</td>
+<td>Sec. 3.2</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E17</td>
+<td>68,000 ShareGPT dialogues; fixed dataset 2.78× / τ 3.62 vs target-generated 2.88× / 3.75</td>
+<td>Sec. 4, Table 6</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E18</td>
+<td>70B draft: 1–2 days on 4× A100 40G</td>
+<td>Sec. 1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E19</td>
+<td>Fig. 6: 10-token tree from 3 draft forward passes; real tree uses 5 passes, root k = 4</td>
+<td>Sec. 3.1, App. A.1</td>
+<td>paper; words in our tree sketch taken from Fig. 6, layout schematic</td>
+</tr>
+<tr>
+<td>E20</td>
+<td>Tree verification: one target pass, recursive speculative sampling per node (SpecInfer)</td>
+<td>Sec. 3.3, App. A.2</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E21</td>
+<td>Medusa uses relaxed acceptance (min of hard and entropy threshold); EAGLE no relaxation</td>
+<td>Sec. 5</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E22</td>
+<td>τ chain 3.20 → tree 3.94 (Vicuna-7B); chain-only 2.3–2.7×</td>
+<td>Table 5, Sec. 4.3.1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E23</td>
+<td>Fig. 1 per model: V7B 2.90/Medusa 1.97; V13B 3.07/1.92; V33B 2.95/1.94; LC7B 2.78/Lookahead 1.64; LC13B 3.03/1.51; LC70B 3.01/1.45</td>
+<td>Fig. 1 labels (<code>source/fig1.png</code>)</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E24</td>
+<td>LC13B T=0: HumanEval 3.76, GSM8K 3.20, Alpaca 3.01; T=1: 2.89, 2.82, 2.66</td>
+<td>Table 1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E25</td>
+<td>LC13B MT-Bench 3.03 (T=0, Fig. 1) and 2.68 (T=1, Fig. 2); T=1 range across all models 2.13–2.92</td>
+<td>Fig. 1, Fig. 2, Table 1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E26</td>
+<td>Code gains most: fixed templates</td>
+<td>Sec. 4.1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E27</td>
+<td>LC7B on RTX 3090: HF 24.5; gpt-fast FP16 55.1 / int4 106.9; EAGLE + gpt-fast 100.2 / 160.4 tok/s</td>
+<td>Table 4</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E28</td>
+<td>Batch size: V7B 2.90/2.87/2.65/2.76; LC70B 3.01/2.81/2.50/2.40; throughput 1.97× / 1.99×</td>
+<td>Table 7</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E29</td>
+<td>Mixtral 8x7B: 1.50×, τ 3.25; more experts read during verification</td>
+<td>Table 3, Sec. 4.1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E30</td>
+<td>Tree shape chosen by intuition, not rigorously optimised</td>
+<td>App. A.1</td>
+<td>paper</td>
+</tr>
+</tbody></table></div>
+<h2>Honesty notes</h2>
+<ul>
+<li>Ablation speedups (1.5× / 1.9× / 2.8×) are the approximate values stated in the text; labelled &quot;≈&quot;.</li>
+<li>Medusa and Lookahead bars come from those methods&#x27; own reports, as the paper&#x27;s Fig. 1 caption states; the chart says so.</li>
+<li>Accuracy 0.6 / 0.8 is the paper&#x27;s own approximation from the introduction.</li>
+<li>160.4 tokens/s includes int4 quantization from gpt-fast; the chart separates FP16 and int4.</li>
+<li>All bar charts use one linear scale starting at 0.</li>
+</ul>
+    </article>
+  </div>
+</body>
+</html>

@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EVIDENCE — Jamba (Lieber, Lenz et al. · AI21 Labs · arXiv 2403.19887v2, 3 Jul 2024) · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">jamba</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>EVIDENCE — Jamba (Lieber, Lenz et al. · AI21 Labs · arXiv 2403.19887v2, 3 Jul 2024)</h1>
+    </div>
+    <article class="content">
+      <p>Source: <code>source/paper.pdf</code> (17 pages). Text dump: <code>source/flat.txt</code>. Figure values marked ≈ were read off rendered figures (<code>proof/paper_p5.png</code>, <code>paper_p6.png</code>).</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Claim in narration / on screen</th>
+<th>Source</th>
+<th>Note</th>
+</tr></thead><tbody>
+<tr>
+<td>KV cache at 256K, 16-bit: Mixtral 32 GB, Jamba 4 GB, 8× smaller</td>
+<td>Table 1; Sec. 2 (&quot;8x smaller KV cache&quot;)</td>
+<td>Also Llama-2 7B 128 GB, Mistral 32 GB (not on screen)</td>
+</tr>
+<tr>
+<td>Similar active params: Mixtral 12.9B, Jamba 12B</td>
+<td>Table 1</td>
+<td></td>
+</tr>
+<tr>
+<td>52B total, 12B active, fits one 80 GB GPU</td>
+<td>Abstract, Sec. 1, 3.1</td>
+<td>Fit uses int8 weights (Sec. 1, 3.1)</td>
+</tr>
+<tr>
+<td>22 authors, AI21 Labs</td>
+<td>p. 1</td>
+<td>Lieber and Lenz marked equal contribution</td>
+</tr>
+<tr>
+<td>Transformer KV cache grows; each new token computes over the context</td>
+<td>Sec. 1</td>
+<td></td>
+</tr>
+<tr>
+<td>RNNs: fixed state, slow training, weak long-range</td>
+<td>Sec. 1</td>
+<td></td>
+</tr>
+<tr>
+<td>Mamba trains efficiently, handles longer dependencies, lags at same size</td>
+<td>Sec. 1</td>
+<td></td>
+</tr>
+<tr>
+<td>Block: l = 8, a:m = 1:7, MLP after each mixer</td>
+<td>Sec. 2, 3.1, Fig. 1</td>
+<td>Attention position inside the block is drawn schematically (index 5 of 8); the 1.3B hybrid had attention at layers 4, 12, 20 (Sec. 6.2)</td>
+</tr>
+<tr>
+<td>MoE every e = 2 layers, n = 16, top K = 2; ≈8 experts per layer on average; int8 fits 80 GB</td>
+<td>Sec. 3.1</td>
+<td></td>
+</tr>
+<tr>
+<td>4 blocks → 32 layers, 4 attention layers</td>
+<td>Sec. 3.1, 5.2.1 (&quot;only 4 attention layers&quot;)</td>
+<td>4 × 8 = 32 our arithmetic</td>
+</tr>
+<tr>
+<td>No RoPE / no explicit positional information</td>
+<td>Sec. 2, 6.5, Table 8</td>
+<td>&quot;Presumably&quot; Mamba supplies position → narration says &quot;seem to&quot;</td>
+</tr>
+<tr>
+<td>1.3B / 250B tokens HellaSwag: Attention 62.4, Mamba 62.6, 1:3 65.1, 1:7 65.1</td>
+<td>Table 4</td>
+<td>Column order verified on rendered page (OLLM, HellaSwag, WinoGrande, NQ)</td>
+</tr>
+<tr>
+<td>7B / 50B tokens HellaSwag: 60.4 / 60.2 / 62.5; lower loss</td>
+<td>Table 5, Fig. 7</td>
+<td></td>
+</tr>
+<tr>
+<td>IMDB: 84.1 / 48.8 / 90.9</td>
+<td>Table 6</td>
+<td>1.3B, 250B tokens</td>
+</tr>
+<tr>
+<td>Mamba outputs &quot;Very Good&quot;, &quot;Very Positive&quot;, &quot;Funny&quot;, &quot;Bad&quot;, &quot;Poor&quot;, &quot;3/10&quot;</td>
+<td>Sec. 6.2</td>
+<td></td>
+</tr>
+<tr>
+<td>12 induction-like heads in all three attention layers</td>
+<td>Sec. 6.2, Fig. 8</td>
+<td>Ch5 token diagram is schematic</td>
+</tr>
+<tr>
+<td>≈4 KB per token per attention layer, 16-bit</td>
+<td><strong>Our arithmetic</strong>: 2 × 8 KV heads × 128 dims × 2 bytes = 4096 B. Assumes Mixtral-style GQA (8 KV heads, head dim 128). 32 layers × 4 KB × 262,144 = 32 GiB; 4 layers → 4 GiB, matching Table 1</td>
+<td></td>
+</tr>
+<tr>
+<td>One 80 GB A100 max context: ≈16K / ≈64K / ≈140K</td>
+<td>Fig. 2 (read off chart); text &quot;2x Mixtral, 7x Llama-2-70B&quot;; Conclusion &quot;140K-token texts&quot;</td>
+<td></td>
+</tr>
+<tr>
+<td>Trained up to 1M tokens, released at 256K</td>
+<td>Sec. 3.1, 5.2</td>
+<td></td>
+</tr>
+<tr>
+<td>MoE ablation HellaSwag 62.5 → 66.0</td>
+<td>Table 7 (7B, 50B tokens)</td>
+<td></td>
+</tr>
+<tr>
+<td>128K on 4 A100s: ≈3× Mixtral throughput; similar at short contexts</td>
+<td>Sec. 3.2, Fig. 3b</td>
+<td>Paper&#x27;s &quot;3x&quot;; our chart reading is closer to 2.5× (≈1500 vs ≈600 t/s)</td>
+</tr>
+<tr>
+<td>1 A100, 8K, int8: Jamba batch 16, Mixtral does not fit, 3×</td>
+<td>Sec. 3.2, Fig. 3a</td>
+<td></td>
+</tr>
+<tr>
+<td>HellaSwag 87.1 vs 86.7, GSM8K 59.9 vs 60.4, MMLU 67.4 vs 70.6</td>
+<td>Table 2</td>
+<td></td>
+</tr>
+<tr>
+<td>BBH 45.4 vs 50.3, HumanEval 29.3 vs 34.8</td>
+<td>Table 2</td>
+<td></td>
+</tr>
+<tr>
+<td>Needle-in-a-haystack up to 256K</td>
+<td>Fig. 4, Sec. 5.2.1</td>
+<td></td>
+</tr>
+<tr>
+<td>Long-doc QA F1 average 0.44 vs 0.43</td>
+<td>Table 3</td>
+<td></td>
+</tr>
+<tr>
+<td>Throughput &quot;relative not absolute&quot;, no optimizations</td>
+<td>footnote 3, Sec. 3.2</td>
+<td></td>
+</tr>
+<tr>
+<td>Loss spikes fixed by RMSNorm in Mamba</td>
+<td>Sec. 6.4, Fig. 9</td>
+<td></td>
+</tr>
+<tr>
+<td>Base model, no alignment / instruction tuning; in-house data</td>
+<td>Important notice (p. 3); Sec. 4</td>
+<td></td>
+</tr>
+</tbody></table></div>
+    </article>
+  </div>
+</body>
+</html>

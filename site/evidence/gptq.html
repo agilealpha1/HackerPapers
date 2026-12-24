@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence ledger: GPTQ (arXiv 2210.17323, ICLR 2023) · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">gptq</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Evidence ledger: GPTQ (arXiv 2210.17323, ICLR 2023)</h1>
+    </div>
+    <article class="content">
+      <p>Source: Elias Frantar, Saleh Ashkboos, Torsten Hoefler, Dan Alistarh. &quot;GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers&quot;, ICLR 2023, <a href="https://arxiv.org/abs/2210.17323" target="_blank" rel="noopener">https://arxiv.org/abs/2210.17323</a> (local copy <code>source/gptq.pdf</code>, text <code>source/flat.txt</code>).</p>
+<div class="table-wrap"><table><thead><tr>
+<th>#</th>
+<th>Claim on screen / in narration</th>
+<th>Source</th>
+<th>Kind</th>
+</tr></thead><tbody>
+<tr>
+<td>E1</td>
+<td>OPT-175B needs 326 GB in FP16 (multiples of 1024)</td>
+<td>Sec. 1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>3-bit OPT-175B ≈ 63 GB incl. FP16 embeddings/output; KV cache ≈ 9 GB at 2,048 tokens; fits one A100 80GB</td>
+<td>Sec. 5 Practical Speedups</td>
+<td>paper (72 GB sum ours)</td>
+</tr>
+<tr>
+<td>E3</td>
+<td>Table 6, batch 1, length 128: A100 FP16 230 ms (5 GPUs) → 3-bit 71 ms (1 GPU), 3.24×; A6000 589 ms (8) → 130 ms (2), 4.53×</td>
+<td>Table 6</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E4</td>
+<td>Speedup from reduced memory movement; communication negligible</td>
+<td>Sec. 5, Sec. 6</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E5</td>
+<td>Quantization of 175B in ≈4 GPU hours; Table 2: OPT 13B 20.9 min, 30B 44.9 min, 66B 1.6 h, 175B 4.2 h; BLOOM 176B 3.8 h (one A100)</td>
+<td>Abstract, Table 2</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E6</td>
+<td>Calibration: 128 random 2,048-token segments from C4; no task-specific data</td>
+<td>Sec. 5 Setup</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E7</td>
+<td>Table 5 OPT-175B: Wiki2/PTB/C4/LAMBADA: FP16 8.34/12.01/10.13/75.59; RTN4 10.54/…/71.34; GPTQ4 8.37/12.26/10.28/76.80; RTN3 7.3e3/…/0; GPTQ3 8.68/12.68/10.67/76.19; 3/g1024 8.45; 3/g128 8.45/12.37/10.36/76.42</td>
+<td>Table 5</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E8</td>
+<td>Group 128 ≈ 0.15 extra bits; group 1024 ≈ 0.02</td>
+<td>Sec. 5</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E9</td>
+<td>ZeroQuant-LKD 3 h for 1.3B → extrapolates to several hundred hours (a few weeks) for 175B</td>
+<td>Sec. 5 Runtime</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E10</td>
+<td>Layer-wise objective argmin ‖WX − ŴX‖²</td>
+<td>Eq. 1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E11</td>
+<td>OBQ/OBS update δF = −(wq − quant(wq))/[H⁻¹F]qq · (H⁻¹F):,q, H = 2XXᵀ</td>
+<td>Eq. 2, Sec. 3</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E12</td>
+<td>OBQ cost O(d_row · d_col³); ResNet-50 (25M) ≈ 1 h</td>
+<td>Sec. 3</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E13</td>
+<td>Step 1 arbitrary order: same order for all rows, cost reduced by factor min(d_row, d_col); Step 2 lazy batch updates, B = 128 columns; Step 3 Cholesky reformulation</td>
+<td>Sec. 4</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E14</td>
+<td>Table 3 OPT Wiki2 FP16 / RTN4 / GPTQ4 / RTN3 / GPTQ3 for 125M…175B: e.g. 125M 27.65/37.28/31.12/1.3e3/53.85; 1.3B 14.63/48.17/15.47/1.3e4/20.97; 13B 10.13/11.32/10.31/3.4e3/11.61; 30B 9.56/10.98/9.63/1.6e3/10.27; 66B 9.34/110/9.55/6.1e3/14.16; 175B 8.34/10.54/8.37/7.3e3/8.68</td>
+<td>Table 3</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E15</td>
+<td>Larger models generally easier to quantize, exception OPT-66B</td>
+<td>Sec. 5</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E16</td>
+<td>Table 4 BLOOM-176B: FP16 8.11, RTN4 8.37, GPTQ4 8.21, RTN3 571, GPTQ3 8.64</td>
+<td>Table 4</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E17</td>
+<td>Table 7 2-bit OPT-175B: g128 9.58, g64 9.18, g32 8.94; ≈2.2 bits at g128, ≈2.6 at g32; ternary 9.20</td>
+<td>Table 7, Sec. 5</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E18</td>
+<td>Limitations: no computational reduction (no FP16 × INT4 hardware), no activation quantization, generative-task focus</td>
+<td>Sec. 1, Sec. 6</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E19</td>
+<td>&quot;≈5× less data&quot; = 16/3 ≈ 5.3</td>
+<td>our arithmetic</td>
+<td>ours</td>
+</tr>
+</tbody></table></div>
+<h2>Schematic content</h2>
+<ul>
+<li>Ch2 grid snapping (random illustrative weights); Ch3 compensation bars and Hessian heatmap (illustrative); Ch4 column-order grid; Ch1 GPU tiles.</li>
+</ul>
+    </article>
+  </div>
+</body>
+</html>

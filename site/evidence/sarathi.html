@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EVIDENCE — Sarathi-Serve (Agrawal, Kedia, Panwar, Mohan, Kwatra, Gulavani, Tumanov, Ramjee · MSR India, Georgia Tech · OSDI 2024 · arXiv 2403.02310v3) · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">sarathi</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>EVIDENCE — Sarathi-Serve (Agrawal, Kedia, Panwar, Mohan, Kwatra, Gulavani, Tumanov, Ramjee · MSR India, Georgia Tech · OSDI 2024 · arXiv 2403.02310v3)</h1>
+    </div>
+    <article class="content">
+      <p>Source: <code>source/paper.pdf</code> (18 pages), text in <code>source/flat.txt</code>. ≈ marks values read off rendered figures (<code>proof/hi_p11.png</code> Fig. 10/11, <code>proof/hi_p8.png</code> Fig. 9).</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Claim</th>
+<th>Source</th>
+<th>Note</th>
+</tr></thead><tbody>
+<tr>
+<td>Yi-34B, 2 A100s, strict SLO (P99 TBT 0.2 s), chat trace: vLLM ≈0.29 QPS, Sarathi-Serve ≈1.08 QPS</td>
+<td>Fig. 10a (read off chart), Table 3</td>
+<td>Ratio 3.7× from text (Sec. 5.1); Fig. 10 bar labels are vs Orca (4.00×)</td>
+</tr>
+<tr>
+<td>Same model/GPUs; built on vLLM</td>
+<td>Sec. 4.4</td>
+<td></td>
+</tr>
+<tr>
+<td>Authors, MSR India + Georgia Tech, OSDI 2024</td>
+<td>p. 1, acknowledgments</td>
+<td></td>
+</tr>
+<tr>
+<td>Prefill compute-bound, decode memory-bound</td>
+<td>Sec. 1, 2.2, 3.1</td>
+<td></td>
+</tr>
+<tr>
+<td>Decode throughput ~linear with batch, prefill saturates at batch 1 (Mistral-7B, 1 A100)</td>
+<td>Fig. 3, Takeaway-1</td>
+<td>Curves drawn schematically</td>
+</tr>
+<tr>
+<td>1 decode token ≈ 128 prefill tokens (linear cost)</td>
+<td>Fig. 4 caption</td>
+<td></td>
+</tr>
+<tr>
+<td>Compute-bound at ~200 tokens in theory, ~500–600 in practice at high TP</td>
+<td>Footnote 2</td>
+<td></td>
+</tr>
+<tr>
+<td>FasterTransformer: request-level, decode-prioritizing, low throughput</td>
+<td>Sec. 1, 2.5, Alg. 1</td>
+<td></td>
+</tr>
+<tr>
+<td>Orca, vLLM: iteration-level, prefill-prioritizing → generation stalls</td>
+<td>Sec. 1, 3.2, Alg. 2, Fig. 7</td>
+<td></td>
+</tr>
+<tr>
+<td>vLLM stalls lasting several seconds on Yi-34B</td>
+<td>Fig. 1a caption</td>
+<td></td>
+</tr>
+<tr>
+<td>Prefill saturates near 512 tokens (Mistral-7B)</td>
+<td>Sec. 4.1</td>
+<td></td>
+</tr>
+<tr>
+<td>Median prompts 1,730 (openchat_sharegpt4) and 7,059 (arxiv_summarization)</td>
+<td>Table 2</td>
+<td></td>
+</tr>
+<tr>
+<td>Chunks re-read earlier chunks&#x27; KV; compute unchanged; fixed overheads</td>
+<td>Sec. 4.3</td>
+<td></td>
+</tr>
+<tr>
+<td>Stall-free batching order: decodes → ongoing prefill chunk → new requests within budget</td>
+<td>Alg. 3, Sec. 4.2</td>
+<td></td>
+</tr>
+<tr>
+<td>Naive hybrid up to 28.3×; chunked 3.7× (LLaMA2-70B, 4 A100s, ctx 4096, batch 1, budget 512); batch 64: 10.6× vs 1.9×</td>
+<td>Fig. 9b, Sec. 4.2</td>
+<td></td>
+</tr>
+<tr>
+<td>Chunk overhead ≤ ~25% at 512, ≈ negligible at 2048</td>
+<td>Sec. 5.4.1, Fig. 14</td>
+<td>Yi-34B TP-2</td>
+</tr>
+<tr>
+<td>Budget 512 strict, 2048 relaxed (LLaMA2-70B relaxed 1536)</td>
+<td>Sec. 5.1</td>
+<td></td>
+</tr>
+<tr>
+<td>Chunk 257 → +32% vs 256 (tile quantization)</td>
+<td>Sec. 4.3</td>
+<td></td>
+</tr>
+<tr>
+<td>Falcon-180B: 4K prompt ≈1,150 ms vs decode batch 32 ≈200 ms → ≈950 ms bubble</td>
+<td>Sec. 3.3</td>
+<td>Bubble diagram schematic</td>
+</tr>
+<tr>
+<td>Capacity vs vLLM, strict, chat trace: Mistral 2.6×, Yi 3.7×, LLaMA2-70B 4.3×</td>
+<td>Abstract, Sec. 5.1</td>
+<td>Mistral 2.6× from abstract; consistent with Fig. 10a reading (≈0.78 → ≈2.03)</td>
+</tr>
+<tr>
+<td>Falcon-180B: TP-8 cross-node ≈2× decode latency; Sarathi 3.6× strict, 1.48× relaxed vs vLLM PP</td>
+<td>Sec. 5.3, Fig. 13</td>
+<td>Abstract&#x27;s &quot;up to 5.6×&quot; for Falcon is a different comparison (Fig. 11 labels vs Orca); we show the text&#x27;s vLLM numbers</td>
+</tr>
+<tr>
+<td>vLLM capacity flat across batch 32/64/128; Sarathi 3.5× at 100 ms (Mistral), 1.65× at 1 s (Yi)</td>
+<td>Sec. 5.2, Fig. 12</td>
+<td></td>
+</tr>
+<tr>
+<td>Chunking alone raises TTFT; hybrid alone raises TBT</td>
+<td>Sec. 5.4.2, Table 4</td>
+<td></td>
+</tr>
+<tr>
+<td>Budget chosen with Vidur</td>
+<td>Sec. 4.3</td>
+<td></td>
+</tr>
+<tr>
+<td>Poisson traces; filters at 8,192 / 16,384 tokens</td>
+<td>Sec. 5</td>
+<td></td>
+</tr>
+<tr>
+<td>Gains shrink under relaxed SLO (Yi vs Orca 4.00× → 2.44×)</td>
+<td>Fig. 10a labels</td>
+<td></td>
+</tr>
+<tr>
+<td>Disaggregation not compared; KV migration cost; left for future work</td>
+<td>Sec. 6</td>
+<td></td>
+</tr>
+</tbody></table></div>
+    </article>
+  </div>
+</body>
+</html>

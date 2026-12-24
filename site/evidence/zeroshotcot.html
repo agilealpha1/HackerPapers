@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EVIDENCE — Large Language Models are Zero-Shot Reasoners (Zero-shot-CoT) · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">zeroshotcot</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>EVIDENCE — Large Language Models are Zero-Shot Reasoners (Zero-shot-CoT)</h1>
+    </div>
+    <article class="content">
+      <p>Kojima, Gu, Reid, Matsuo, Iwasawa (The University of Tokyo; Google Research). NeurIPS 2022. arXiv 2205.11916v4.</p>
+<p>Source: <code>source/paper.pdf</code> (42 pages), text in <code>source/flat.txt</code>.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Claim</th>
+<th>Source</th>
+<th>Note</th>
+</tr></thead><tbody>
+<tr>
+<td>MultiArith 17.7 → 78.7, GSM8K 10.4 → 40.7, text-davinci-002</td>
+<td>Abstract, Table 1, Table 2</td>
+<td></td>
+</tr>
+<tr>
+<td>MultiArith 600 problems, GSM8K 1,319</td>
+<td>Table 7</td>
+<td></td>
+</tr>
+<tr>
+<td>text-davinci-002 is Instruct GPT-3</td>
+<td>Sec. 4, App. A.3</td>
+<td>&quot;instruction tuned GPT three&quot;</td>
+</tr>
+<tr>
+<td>Few-shot CoT (Wei et al.) needs hand-crafted examples per task; zero-shot baselines were not reported there</td>
+<td>Sec. 1, 2</td>
+<td></td>
+</tr>
+<tr>
+<td>Juggler example: zero-shot 8 (wrong), Zero-shot-CoT reasons to 4</td>
+<td>Fig. 1</td>
+<td>Text shortened</td>
+</tr>
+<tr>
+<td>Two-stage prompting: reasoning extraction, then answer extraction (&quot;Therefore, the answer (arabic numerals) is&quot;)</td>
+<td>Sec. 3.1, Fig. 2</td>
+<td></td>
+</tr>
+<tr>
+<td>Greedy decoding throughout; answer cleansing takes the first number / first capital letter</td>
+<td>Sec. 3.1, Sec. 4</td>
+<td></td>
+</tr>
+<tr>
+<td>Joe punches example 375</td>
+<td>Fig. 2</td>
+<td></td>
+</tr>
+<tr>
+<td>12 datasets</td>
+<td>Sec. 4</td>
+<td></td>
+</tr>
+<tr>
+<td>AQUA 22.4 → 33.5 · SVAMP 58.8 → 62.1 · SingleEq 74.6 → 78.0 · AddSub 72.2 → 69.6</td>
+<td>Table 1 (left values)</td>
+<td></td>
+</tr>
+<tr>
+<td>Coin Flip 12.8 → 91.4 (4 flip/no-flip steps) · Last Letters 0.2 → 57.6 (4 names) · Date 49.3 → 67.5 · Shuffled Objects 31.3 → 52.4</td>
+<td>Table 1, Sec. 4</td>
+<td></td>
+</tr>
+<tr>
+<td>CommonsenseQA 68.8 → 64.6; model often outputs several answer choices</td>
+<td>Table 1, Sec. 4.1, Table 3</td>
+<td>&quot;partly because&quot;: our framing of the error analysis</td>
+</tr>
+<tr>
+<td>StrategyQA left value 12.7 is answer-extraction dependent (54.3 with &quot;The answer is&quot;)</td>
+<td>Table 1</td>
+<td>Not shown, to avoid a misleading jump</td>
+</tr>
+<tr>
+<td>Original GPT-3 MultiArith: zero-shot 2.0/1.3/1.5/3.3, Zero-shot-CoT 1.7/2.2/2.3/19.0 (0.3B/1.3B/6.7B/175B)</td>
+<td>Table 26</td>
+<td></td>
+</tr>
+<tr>
+<td>PaLM GSM8K: zero-shot 2.1/7.0/12.5, Zero-shot-CoT 2.4/10.5/43.0 (8B/62B/540B)</td>
+<td>Table 27</td>
+<td></td>
+</tr>
+<tr>
+<td>GPT-2, GPT-Neo, GPT-J, T0, OPT: no gain</td>
+<td>Table 26</td>
+<td></td>
+</tr>
+<tr>
+<td>Trigger templates: 78.7 / 77.3 / 74.5 / 57.5 / 18.8 / 15.5 vs zero-shot 17.7; 16 templates</td>
+<td>Table 4</td>
+<td>Narration says &quot;Abracadabra&quot;; screen keeps the paper&#x27;s &quot;Abrakadabra!&quot;</td>
+</tr>
+<tr>
+<td>Few-shot (8) 33.8 · Zero-shot-CoT 78.7 · Few-shot-CoT (8) 93.0 on MultiArith</td>
+<td>Table 2</td>
+<td></td>
+</tr>
+<tr>
+<td>GSM8K: fine-tuned GPT-3 175B 33 · Zero-shot-CoT 40.7 · Few-shot-CoT (8) 48.7 · PaLM Zero-shot-CoT + self-consistency 70.1</td>
+<td>Table 2</td>
+<td></td>
+</tr>
+<tr>
+<td>Few-shot-CoT with CommonsenseQA examples on MultiArith: 27.0</td>
+<td>Table 5</td>
+<td></td>
+</tr>
+<tr>
+<td>Errors: extra reasoning after the correct answer flips it; sometimes only rephrases</td>
+<td>Sec. 4.1 error analysis</td>
+<td></td>
+</tr>
+<tr>
+<td>Single run per setting; greedy</td>
+<td>Sec. 4</td>
+<td></td>
+</tr>
+<tr>
+<td>Training data not public; consistent gains argued as evidence against memorization</td>
+<td>Sec. 5</td>
+<td></td>
+</tr>
+</tbody></table></div>
+    </article>
+  </div>
+</body>
+</html>

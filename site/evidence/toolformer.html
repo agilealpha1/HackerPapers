@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EVIDENCE — Toolformer: Language Models Can Teach Themselves to Use Tools · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">toolformer</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>EVIDENCE — Toolformer: Language Models Can Teach Themselves to Use Tools</h1>
+    </div>
+    <article class="content">
+      <p>Schick, Dwivedi-Yu, Dessì, Raileanu, Lomeli, Zettlemoyer, Cancedda, Scialom (Meta AI Research; Dessì also Universitat Pompeu Fabra), arXiv 2302.04761v1, 9 Feb 2023.</p>
+<p>Source: <code>source/paper.pdf</code> (17 pages), text in <code>source/flat.txt</code>.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Claim</th>
+<th>Source</th>
+<th>Note</th>
+</tr></thead><tbody>
+<tr>
+<td>ASDiv: GPT-J 7.5, Toolformer 40.4, GPT-3 (175B) 14.0; disabled 14.8</td>
+<td>Table 4</td>
+<td></td>
+</tr>
+<tr>
+<td>GPT-J 6.7B; OPT 66B and GPT-3 about 10× and 25× larger</td>
+<td>Sec. 1, 4.1</td>
+<td></td>
+</tr>
+<tr>
+<td>Calculator example &quot;400 / 1400 → 0.29&quot;</td>
+<td>Fig. 1</td>
+<td></td>
+</tr>
+<tr>
+<td>Weak spots: recent events, hallucinated facts, low-resource languages, math, time</td>
+<td>Sec. 1</td>
+<td></td>
+</tr>
+<tr>
+<td>Prior work: heavy human annotation or task-specific tool use</td>
+<td>Sec. 1</td>
+<td></td>
+</tr>
+<tr>
+<td>Self-supervised, a handful of demonstrations per API</td>
+<td>Abstract, Sec. 1</td>
+<td></td>
+</tr>
+<tr>
+<td>Joe Biden prompt example</td>
+<td>Fig. 3</td>
+<td></td>
+</tr>
+<tr>
+<td>Sample positions with p_i &gt; τs, top k; m calls per position</td>
+<td>Sec. 2</td>
+<td>Ch3 probabilities are illustrative</td>
+</tr>
+<tr>
+<td>Pittsburgh / Steel City / United States example</td>
+<td>Fig. 2</td>
+<td></td>
+</tr>
+<tr>
+<td>Filter rule L⁻ − L⁺ ≥ τf</td>
+<td>Sec. 2</td>
+<td></td>
+</tr>
+<tr>
+<td>Fine-tune on C* with the standard LM objective; CCNet subset</td>
+<td>Sec. 2, 4.1</td>
+<td></td>
+</tr>
+<tr>
+<td>Five tools and example I/O</td>
+<td>Sec. 3, Table 1</td>
+<td></td>
+</tr>
+<tr>
+<td>Kept counts at τf = 1.0: QA 18,526; Wiki 60,974; Calc 994; Calendar 20,587; MT 1,034</td>
+<td>Table 2</td>
+<td></td>
+</tr>
+<tr>
+<td>Decoding: top k = 10 for the API token; at most one call per input</td>
+<td>Sec. 4.2</td>
+<td></td>
+</tr>
+<tr>
+<td>LAMA T-REx: GPT-J 31.9, Toolformer 53.5, GPT-3 39.8; QA tool 98.1%, other 0.7%, none 1.2%; Wiki search disabled</td>
+<td>Table 3, Sec. 4.2.1</td>
+<td></td>
+</tr>
+<tr>
+<td>Calculator used on 97.9% of math examples</td>
+<td>Sec. 4.2.2</td>
+<td></td>
+</tr>
+<tr>
+<td>QA: WebQS 26.3 vs 29.0, NQ 17.7 vs 22.6, TriviaQA 48.8 vs 65.9 (GPT-J 43.9); Wiki search on 99.3%</td>
+<td>Table 5, Sec. 4.2.3</td>
+<td></td>
+</tr>
+<tr>
+<td>DATESET: GPT-J 3.9, GPT-3 0.8, Toolformer 27.3; calendar on 54.8%</td>
+<td>Table 7</td>
+<td></td>
+</tr>
+<tr>
+<td>Perplexity WikiText 10.3 (GPT-J + CC) vs 10.3 (Toolformer disabled)</td>
+<td>Table 8</td>
+<td></td>
+</tr>
+<tr>
+<td>Tool use emerges at ~775M (GPT-2 124M–1.6B)</td>
+<td>Sec. 4.4, Fig. 4</td>
+<td></td>
+</tr>
+<tr>
+<td>Limitations: no chaining, not interactive, wording sensitivity, &gt;1M docs → few thousand calculator calls, ignores cost</td>
+<td>Sec. 7</td>
+<td></td>
+</tr>
+<tr>
+<td>&quot;Standard pattern behind function calling and agents&quot;</td>
+<td>Our framing</td>
+<td></td>
+</tr>
+</tbody></table></div>
+    </article>
+  </div>
+</body>
+</html>

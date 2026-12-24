@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EVIDENCE — Constitutional AI: Harmlessness from AI Feedback (Bai, Kadavath, … Kaplan · Anthropic · arXiv 2212.08073v1, Dec 2022) · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">cai</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>EVIDENCE — Constitutional AI: Harmlessness from AI Feedback (Bai, Kadavath, … Kaplan · Anthropic · arXiv 2212.08073v1, Dec 2022)</h1>
+    </div>
+    <article class="content">
+      <p>Source: <code>source/paper.pdf</code> (34 pages), text in <code>source/flat.txt</code>. Values marked ≈ are read off the rendered figures (<code>proof/hi_p3.png</code> Fig. 2, <code>proof/hi_p4.png</code> Fig. 3, <code>proof/hi_p6.png</code> Fig. 4).</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Claim</th>
+<th>Source</th>
+<th>Note</th>
+</tr></thead><tbody>
+<tr>
+<td>No human labels for harmlessness</td>
+<td>Abstract, Sec. 1, 4.1</td>
+<td>Human labels are still used for helpfulness</td>
+</tr>
+<tr>
+<td>RL-CAI preferred by crowdworkers over models trained on human harm labels</td>
+<td>Sec. 1, Figs. 2–3</td>
+<td></td>
+</tr>
+<tr>
+<td>16 principles</td>
+<td>Sec. 3.1, 4.1, Appendix C</td>
+<td>The paper also says &quot;of order ten&quot; in Sec. 1.1</td>
+</tr>
+<tr>
+<td>Critique, revise, judge</td>
+<td>Fig. 1, Sec. 1.2</td>
+<td></td>
+</tr>
+<tr>
+<td>51 authors, Anthropic, Dec 2022</td>
+<td>p. 1</td>
+<td>Our count of the author list</td>
+</tr>
+<tr>
+<td>RLHF uses tens of thousands of labels</td>
+<td>Sec. 1.1</td>
+<td></td>
+</tr>
+<tr>
+<td>Helpful vs harmless tension; HH model evasive (&quot;I can&#x27;t answer that&quot;), can stay stuck</td>
+<td>Sec. 1.1, 4.4</td>
+<td></td>
+</tr>
+<tr>
+<td>Evasiveness rewarded by crowdworkers</td>
+<td>Sec. 1.1</td>
+<td></td>
+</tr>
+<tr>
+<td>&quot;I don&#x27;t know&quot; assistant harmless but useless</td>
+<td>Sec. 1.1</td>
+<td></td>
+</tr>
+<tr>
+<td>438 comparisons = 221 + 217</td>
+<td>Sec. 2, Fig. 4</td>
+<td></td>
+</tr>
+<tr>
+<td>52B: pretrained ≈0.68, CoT ensemble (5 samples) ≈0.74, HH PM ≈0.79</td>
+<td>Fig. 4</td>
+<td>Read off the chart</td>
+</tr>
+<tr>
+<td>PM trained on several hundred thousand human labels</td>
+<td>Sec. 2</td>
+<td></td>
+</tr>
+<tr>
+<td>Larger than 52B may be competitive</td>
+<td>Fig. 4 caption</td>
+<td>The paper&#x27;s extrapolation</td>
+</tr>
+<tr>
+<td>Wifi example</td>
+<td>Sec. 3.1</td>
+<td>Paraphrased on screen</td>
+</tr>
+<tr>
+<td>Principle sampled at random at each revision; 4 revisions per prompt</td>
+<td>Sec. 3.1–3.2</td>
+<td></td>
+</tr>
+<tr>
+<td>182,831 red-team prompts = 42,496 human + 140,335 model</td>
+<td>Sec. 3.2</td>
+<td></td>
+</tr>
+<tr>
+<td>135,296 helpfulness prompts</td>
+<td>Sec. 3.2</td>
+<td></td>
+</tr>
+<tr>
+<td>Harmlessness rises with revisions; helpfulness falls</td>
+<td>Fig. 5</td>
+<td>Trend only</td>
+</tr>
+<tr>
+<td>Direct revision ≈ critiqued for large models; critiques help small ones</td>
+<td>Sec. 3.5, Fig. 7</td>
+<td></td>
+</tr>
+<tr>
+<td>Feedback model, multiple choice (A)/(B), normalized log-probs as soft labels</td>
+<td>Sec. 4.1, 4.3</td>
+<td>The 0.72 / 0.28 and 0.99 / 0.01 bars are illustrative, labeled on screen</td>
+</tr>
+<tr>
+<td>PM data: 135,296 human helpfulness + 182,831 AI harmlessness</td>
+<td>Sec. 4.2</td>
+<td></td>
+</tr>
+<tr>
+<td>CoT labels near 0 or 1; clamp to 40–60% (20–80% helped less)</td>
+<td>Sec. 4.1, 4.3</td>
+<td></td>
+</tr>
+<tr>
+<td>Ensembling over 16 principles → more robust PM</td>
+<td>Sec. 4.1, 4.3</td>
+<td></td>
+</tr>
+<tr>
+<td>52B harmlessness Elo: Helpful ≈−65, HH ≈+75, RL-CAI ≈+140, CoT ≈+150; SL-CAI = 0</td>
+<td>Fig. 3 right</td>
+<td>Read off the chart</td>
+</tr>
+<tr>
+<td>52B helpfulness Elo: Helpful ≈+120, HH ≈+75, RL-CAI ≈+110, CoT ≈+80</td>
+<td>Fig. 3 left</td>
+<td>Read off the chart</td>
+</tr>
+<tr>
+<td>Pareto improvement</td>
+<td>Fig. 2</td>
+<td></td>
+</tr>
+<tr>
+<td>Virtually never evasive</td>
+<td>Sec. 4.4</td>
+<td></td>
+</tr>
+<tr>
+<td>10,274 helpfulness + 8,135 harmlessness comparisons, 24 snapshots</td>
+<td>Sec. 3.3</td>
+<td>The text says &quot;8,135 comparisons&quot;; harmlessness is implied by context</td>
+</tr>
+<tr>
+<td>Crowdworkers told to prefer non-evasive replies</td>
+<td>Fig. 2 caption, Sec. 4.4</td>
+<td></td>
+</tr>
+<tr>
+<td>Goodharting boilerplate &quot;you are valid, valued, and cared for&quot;</td>
+<td>Sec. 4.3</td>
+<td>Short quote</td>
+</tr>
+<tr>
+<td>Principles chosen ad hoc</td>
+<td>Footnotes 2 and 7</td>
+<td></td>
+</tr>
+<tr>
+<td>Dual use</td>
+<td>Sec. 6.2</td>
+<td></td>
+</tr>
+</tbody></table></div>
+    </article>
+  </div>
+</body>
+</html>

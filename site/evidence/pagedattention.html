@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence ledger: PagedAttention / vLLM · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">pagedattention</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Evidence ledger: PagedAttention / vLLM</h1>
+    </div>
+    <article class="content">
+      <p>Source: Kwon, Li, Zhuang, Sheng, Zheng, Yu, Gonzalez, Zhang, Stoica. &quot;Efficient Memory Management for Large Language Model Serving with PagedAttention.&quot; SOSP 2023. arXiv 2309.06180v1 (<code>source/paged_2309.06180.pdf</code>).</p>
+<div class="table-wrap"><table><thead><tr>
+<th>#</th>
+<th>Claim on screen / in narration</th>
+<th>Source</th>
+<th>Exact value</th>
+</tr></thead><tbody>
+<tr>
+<td>E1</td>
+<td>KV memory holding token states: Orca Max / Pow2 / Oracle / vLLM</td>
+<td>Fig. 2</td>
+<td>20.4 / 26.8 / 38.2 / 96.3 %</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>Orca (Max) breakdown</td>
+<td>Fig. 2</td>
+<td>tokens 20.4, reservation 13.3, internal frag 57.3, external+others 8.9</td>
+</tr>
+<tr>
+<td>E3</td>
+<td>Orca (Pow2) breakdown</td>
+<td>Fig. 2</td>
+<td>26.8 / 17.9 / 13.6 / 41.6</td>
+</tr>
+<tr>
+<td>E4</td>
+<td>Orca (Oracle) breakdown</td>
+<td>Fig. 2</td>
+<td>38.2 / 25.2 / – / 36.6</td>
+</tr>
+<tr>
+<td>E5</td>
+<td>&quot;only 20.4%–38.2% ... actual token states&quot;</td>
+<td>Sec. 1</td>
+<td>text</td>
+</tr>
+<tr>
+<td>E6</td>
+<td>2–4× throughput, same latency, vs FasterTransformer and Orca</td>
+<td>Abstract, Sec. 10</td>
+<td>text</td>
+</tr>
+<tr>
+<td>E7</td>
+<td>800 KB per token, OPT-13B = 2 × 5120 × 40 × 2 B</td>
+<td>Sec. 3</td>
+<td>text</td>
+</tr>
+<tr>
+<td>E8</td>
+<td>2048 tokens → up to 1.6 GB per request</td>
+<td>Sec. 3</td>
+<td>text</td>
+</tr>
+<tr>
+<td>E9</td>
+<td>13B on A100 40 GB: params 26 GB, KV cache 12 GB, 15.7K slots</td>
+<td>Table 1</td>
+<td></td>
+</tr>
+<tr>
+<td>E10</td>
+<td>Fig. 1 left: params 65%, KV cache &gt;30%</td>
+<td>Fig. 1</td>
+<td></td>
+</tr>
+<tr>
+<td>E11</td>
+<td>Contiguous pre-allocation to max length (e.g., 2048)</td>
+<td>Sec. 1, 3</td>
+<td></td>
+</tr>
+<tr>
+<td>E12</td>
+<td>Blocks = pages, tokens = bytes, requests = processes</td>
+<td>Sec. 1</td>
+<td></td>
+</tr>
+<tr>
+<td>E13</td>
+<td>Default block size 16</td>
+<td>Sec. 7.2</td>
+<td></td>
+</tr>
+<tr>
+<td>E14</td>
+<td>New physical block only when previous full; waste within one block</td>
+<td>Sec. 4.3</td>
+<td></td>
+</tr>
+<tr>
+<td>E15</td>
+<td>Attention kernel +20–26% latency vs FasterTransformer</td>
+<td>Sec. 7.1, Fig. 18a</td>
+<td></td>
+</tr>
+<tr>
+<td>E16</td>
+<td>Reference counts + block-level copy-on-write</td>
+<td>Sec. 4.4, Fig. 8</td>
+<td></td>
+</tr>
+<tr>
+<td>E17</td>
+<td>Memory saving, OPT-13B Alpaca: parallel 6.1–9.8%, beam 37.6–55.2%</td>
+<td>Sec. 6.3, Fig. 15</td>
+<td></td>
+</tr>
+<tr>
+<td>E18</td>
+<td>ShareGPT: parallel 16.2–30.5%, beam 44.3–66.3%</td>
+<td>Sec. 6.3</td>
+<td>(not on screen)</td>
+</tr>
+<tr>
+<td>E19</td>
+<td>Shared prefix, LLaMA-13B WMT16: 1-shot 1.67×, 5-shot 3.58× vs Orca (Oracle)</td>
+<td>Sec. 6.4</td>
+<td></td>
+</tr>
+<tr>
+<td>E20</td>
+<td>Batched requests, OPT-13B ShareGPT 2 req/s: 7.00 / 9.81 / 13.62 / 30.42</td>
+<td>Fig. 13a</td>
+<td></td>
+</tr>
+<tr>
+<td>E21</td>
+<td>2.2× vs Orca (Oracle), 4.3× vs Orca (Max)</td>
+<td>Sec. 6.2</td>
+<td></td>
+</tr>
+<tr>
+<td>E22</td>
+<td>ShareGPT: 1.7–2.7× request rate vs Orca (Oracle), 2.7–8× vs Orca (Max), up to 22× vs FasterTransformer</td>
+<td>Sec. 6.2</td>
+<td></td>
+</tr>
+<tr>
+<td>E23</td>
+<td>Orca not public: authors&#x27; own reimplementation, buddy allocator assumed; Oracle infeasible in practice</td>
+<td>Sec. 6.1</td>
+<td></td>
+</tr>
+<tr>
+<td>E24</td>
+<td>Poisson arrivals, lengths from ShareGPT / Alpaca</td>
+<td>Sec. 6.1</td>
+<td></td>
+</tr>
+<tr>
+<td>E25</td>
+<td>Throughput = max request rate at low normalized latency</td>
+<td>Sec. 6.1</td>
+<td></td>
+</tr>
+<tr>
+<td>E26</td>
+<td>Advantage grows with longer sequences, larger models, complex decoding</td>
+<td>Abstract</td>
+<td></td>
+</tr>
+</tbody></table></div>
+<h2>Not claimed</h2>
+<ul>
+<li>No claim about today&#x27;s vLLM performance or adoption; only the 2023 paper.</li>
+<li>&quot;about fourteen&quot; in ch1 = 13.62 (Orca Oracle), &quot;thirty&quot; = 30.42.</li>
+<li>2–4× is the paper&#x27;s own summary; the precise per-setting numbers are E21/E22.</li>
+<li>Copy-on-write analogy and OS framing are the authors&#x27; own.</li>
+</ul>
+    </article>
+  </div>
+</body>
+</html>

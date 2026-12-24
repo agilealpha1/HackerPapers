@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OmniQuant explainer: evidence ledger · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">omniquant</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>OmniQuant explainer: evidence ledger</h1>
+    </div>
+    <article class="content">
+      <p>Source: Shao†, Chen†, Zhang, Xu, Zhao, Li, Zhang, Gao, Qiao, Luo*. *OmniQuant: Omnidirectionally Calibrated Quantization for Large Language Models.* ICLR 2024 (printed in header). arXiv 2308.13137v3 (<code>source/paper.pdf</code>, <code>source/flat1.txt</code>). Affiliations: OpenGVLab Shanghai AI Laboratory, University of Hong Kong, CUHK.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>#</th>
+<th>Claim</th>
+<th>Location</th>
+<th>Value</th>
+</tr></thead><tbody>
+<tr>
+<td>E1</td>
+<td>LLaMA-7B W4A4 avg acc (6 zero-shot tasks): FP16 64.09, SmoothQuant 38.41, OmniQuant 52.65</td>
+<td>Table 2, Fig. 1a</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>LLM-QAT+SQ 46.43, 100k samples, 90 h; OmniQuant 128 samples, 1.6 h</td>
+<td>Fig. 1a, Table 2</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E3</td>
+<td>GPTQ quantizes LLaMA-13B in an hour with 128 samples on one A100; LLM-QAT needs 100k samples and hundreds of GPU hours</td>
+<td>Sec. 1</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E4</td>
+<td>Prior PTQ relies on hand-crafted params (SmoothQuant migration strength; AWQ / OS+ grid search)</td>
+<td>Sec. 1, Table A1</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E5</td>
+<td>Block-wise objective Eq. 1; weights frozen; learn Θ1 (LWC), Θ2 (LET)</td>
+<td>Sec. 3.1</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E6</td>
+<td>128 random 2048-token WikiText2 segments; AdamW; 20 epochs (40 for W2A16); single A100</td>
+<td>Sec. 4.1</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E7</td>
+<td>LLaMA-2 7B–70B on single A100-40G, 1–16 h</td>
+<td>Abstract, Fig. 2</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E8</td>
+<td>LWC Eq. 2: h = (γ max W − β min W)/(2^N − 1), γ, β ∈ [0,1] via sigmoid; γ = β = 1 → MinMax</td>
+<td>Sec. 3.2</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E9</td>
+<td>LLaMA-7B W4A4 ppl: MinMax 14.49, PACT 18.25, LSQ 15.03, LWC 11.26 (W3A16: 25.73, 6.95, 6.63, 6.47)</td>
+<td>Table A14</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E10</td>
+<td>LET Eq. 3: Y = [(X − δ) ⊘ s][s ⊙ W] + [B + δW]; learned s, δ</td>
+<td>Sec. 3.3</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E11</td>
+<td>Attention Q/K scaling (Eq. 5), boosts KV-cache quantization; not applied to FC2</td>
+<td>Sec. 3.3, Sec. 2.2</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E12</td>
+<td>All learnable params fused away; no extra params or computation</td>
+<td>Sec. 1, Sec. 3.3, Fig. 3</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E13</td>
+<td>LLaMA-13B W4A4 ppl: both 10.87; −LWC 20.75; −LET 5.4e3; −both 1.8e3</td>
+<td>Table A3</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E14</td>
+<td>LLaMA-7B W4A4 acc: SmoothQuant 38.41, LET 48.83, LET+LWC 52.65</td>
+<td>Table A2</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E15</td>
+<td>W2A16 LLaMA-1-13B WikiText2: GPTQ 5.5e3, OmniQuant 13.21, FP16 5.09</td>
+<td>Table 1</td>
+<td>exact. NOTE: Sec. 1 / Fig. 1 text say GPTQ 3832; we use Table 1</td>
+</tr>
+<tr>
+<td>E16</td>
+<td>W3A16 LLaMA-2-7B: GPTQ 8.37, AWQ 24.00, OmniQuant 6.58, FP16 5.47</td>
+<td>Table 1</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E17</td>
+<td>W4A4 avg acc gain +4.99 to +11.80 across LLaMA 7–65B</td>
+<td>Sec. 4.3</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E18</td>
+<td>MLC-LLM A100-80G, LLaMA-7B: FP 12.6 GB, 69.2 tok/s; W4A16g128 3.8 GB, 134.2 tok/s; W3 83.4, W2 83.9 tok/s</td>
+<td>Table 3</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E19</td>
+<td>Speed only for weight-only; W4A4/W6A6 lack out-of-box hardware support; INT3/INT2 support suboptimal</td>
+<td>Sec. 4.5</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E20</td>
+<td>Calibration-set ablation: C4 / Pile similar (small variance)</td>
+<td>Table A10</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E21</td>
+<td>Later 2-bit methods QuIP#, AQLM go further</td>
+<td>our framing (their papers, our earlier episodes)</td>
+<td>not from this paper</td>
+</tr>
+<tr>
+<td>E22</td>
+<td>Per-model W4A4 gain vs OS+: 7B +4.22, 13B +4.51, 30B +4.01, 65B +6.70</td>
+<td>Table 2</td>
+<td>our arithmetic; the paper&#x27;s stated +4.99 to +11.80 (Sec. 4.3) is not reproducible from Table 2 averages, flagged on screen</td>
+</tr>
+</tbody></table></div>
+    </article>
+  </div>
+</body>
+</html>

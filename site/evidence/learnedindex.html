@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EVIDENCE: The Case for Learned Index Structures · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">learnedindex</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>EVIDENCE: The Case for Learned Index Structures</h1>
+    </div>
+    <article class="content">
+      <p>Tim Kraska (MIT), Alex Beutel, Ed H. Chi, Jeffrey Dean, Neoklis Polyzotis (Google). arXiv 1712.01208v3, 30 April 2018. Source: <code>source/paper.pdf</code> (30 pages).</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Claim</th>
+<th>Source</th>
+<th>Note</th>
+</tr></thead><tbody>
+<tr>
+<td>Map data (about 200M longitudes): B-tree 265 ns, 13.11 MB; learned 82 ns, 1.53 MB</td>
+<td>Fig. 4</td>
+<td>Page size 128 (fastest B-tree on this data) vs 100k second-stage models. 3.21×, 8.6× smaller (our division)</td>
+</tr>
+<tr>
+<td>Smallest learned index: 0.15 MB, 98 ns</td>
+<td>Fig. 4</td>
+<td>10k second-stage models</td>
+</tr>
+<tr>
+<td>Web logs best 2.07×; text keys best 1.12×</td>
+<td>Fig. 4, Fig. 6</td>
+<td>Text: &quot;Learned QS&quot;. Other pure learned settings on text were slower than the B-tree (0.78× to 0.80×)</td>
+</tr>
+<tr>
+<td>100M records, page size 100: 100M, 1M, 10k ...</td>
+<td>Sec. 2.1</td>
+<td>Key 47,231,586 is our example</td>
+</tr>
+<tr>
+<td>Keys 1 to 100M: the key itself is the offset</td>
+<td>Sec. 1</td>
+<td></td>
+</tr>
+<tr>
+<td>Index as model, error window from the worst over- and under-prediction</td>
+<td>Sec. 2, 3.4</td>
+<td>For stored keys; missing keys need a monotonic model or a wider search</td>
+</tr>
+<tr>
+<td>First try: 2 layers of 32 neurons, 200M timestamps, B-tree about 300 ns</td>
+<td>Sec. 2.3</td>
+<td>Paper prints &quot;1250 predictions per second&quot; and &quot;80,000 ns&quot;, which do not match (1/1250 s = 800,000 ns). We say &quot;more than 200 times&quot;, true for both</td>
+</tr>
+<tr>
+<td>One model reaches thousands, last mile is hard</td>
+<td>Sec. 2.3</td>
+<td></td>
+</tr>
+<tr>
+<td>Two-stage model, no search between stages</td>
+<td>Sec. 3.2</td>
+<td></td>
+</tr>
+<tr>
+<td>Average miss 243,606 to 2.1 positions</td>
+<td>Our run, <code>sim/rmi.py</code></td>
+<td>1M log-normal keys (mu 0, sigma 2, decimals), stage 1 = 8 tanh units, 10,000 lines. Every key was inside its window. Not a result from the paper</td>
+</tr>
+<tr>
+<td>Hash conflicts 35.3% to 7.9% (map), 24.7% (web), 25.9% (log-normal, baseline 35.4%)</td>
+<td>Fig. 8</td>
+<td></td>
+</tr>
+<tr>
+<td>Bloom filter 2.04 MB to 1.31 MB, 36%; 21% and 60% with other non-key sets</td>
+<td>Sec. 5.2</td>
+<td>1.7M phishing URLs, 1% false positive rate</td>
+</tr>
+<tr>
+<td>Read-only, in-memory, sorted; writes open</td>
+<td>Sec. 1, 2, App. D</td>
+<td></td>
+</tr>
+<tr>
+<td>Hybrid index replaces bad models with B-trees</td>
+<td>Sec. 3.3</td>
+<td></td>
+</tr>
+<tr>
+<td>Learned hash lookup about 13 ns slower</td>
+<td>Sec. 4 text (&quot;an increase of only 13ns in latency&quot;)</td>
+<td>Shown on screen in ch7</td>
+</tr>
+<tr>
+<td>Hash scene: 353 and 79 red squares of 1,000</td>
+<td>Fig. 8 rates (35.3%, 7.9%)</td>
+<td>Which squares are red is random; the counts are exact</td>
+</tr>
+<tr>
+<td>Bloom scene: 32 bits, 3 hash functions, 5 keys</td>
+<td>Our example</td>
+<td>The bits are really computed in the page</td>
+</tr>
+<tr>
+<td>Inserting one key moves 12 records; region tiles</td>
+<td>Our example</td>
+<td>Illustrates Sec. 3.3 and App. D</td>
+</tr>
+<tr>
+<td>&quot;...we by no means claim that learned indexes will always be the best choice in terms of size or speed&quot;</td>
+<td>Sec. 3.7.1</td>
+<td>Exact quote</td>
+</tr>
+</tbody></table></div>
+<p>Blind critic pass (72 frames, reference pages only): 15 redlines. Main fixes: empty openings in ch3, 4, 6, 7, 8; new ch7 and ch8 scenes; labels for stage 1 and stage 2; note that straight lines look bent on a log axis; &quot;best case&quot; label on the hook. Not changed: other fast baselines from Fig. 5 are not shown.</p>
+    </article>
+  </div>
+</body>
+</html>

@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EVIDENCE — Let&#x27;s Verify Step by Step (Lightman, Kosaraju, Burda, Edwards, Baker, Lee, Leike, Schulman, Sutskever, Cobbe · OpenAI · arXiv 2305.20050, May 2023) · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">prm</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>EVIDENCE — Let&#x27;s Verify Step by Step (Lightman, Kosaraju, Burda, Edwards, Baker, Lee, Leike, Schulman, Sutskever, Cobbe · OpenAI · arXiv 2305.20050, May 2023)</h1>
+    </div>
+    <article class="content">
+      <p>Source: <code>source/paper.pdf</code> (29 pages), text in <code>source/flat.txt</code>.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Claim</th>
+<th>Source</th>
+<th>Note</th>
+</tr></thead><tbody>
+<tr>
+<td>MATH best-of-1860: ORM 72.4, PRM 78.2, majority voting 69.6</td>
+<td>Fig. 3 inset table</td>
+<td></td>
+</tr>
+<tr>
+<td>PRM wins at all N; gap widens</td>
+<td>Sec. 3</td>
+<td></td>
+</tr>
+<tr>
+<td>RM-weighted voting did not noticeably improve</td>
+<td>Sec. 3</td>
+<td></td>
+</tr>
+<tr>
+<td>Large models finetuned from base GPT-4 (no RLHF); MathMix ~1.5B tokens</td>
+<td>Sec. 2.1</td>
+<td></td>
+</tr>
+<tr>
+<td>500 held-out MATH test problems</td>
+<td>Sec. 2.3, App. C</td>
+<td></td>
+</tr>
+<tr>
+<td>Hallucination; one logical error can derail a solution</td>
+<td>Sec. 1</td>
+<td></td>
+</tr>
+<tr>
+<td>Reward models for RL or rejection sampling / best-of-N</td>
+<td>Sec. 1–2</td>
+<td></td>
+</tr>
+<tr>
+<td>ORM = one label per solution; PRM = per step</td>
+<td>Sec. 1, 2.5–2.6</td>
+<td></td>
+</tr>
+<tr>
+<td>Uesato et al. (2022) found similar performance on grade-school math</td>
+<td>Sec. 1</td>
+<td>&quot;DeepMind&quot; affiliation is our knowledge, not stated here</td>
+</tr>
+<tr>
+<td>Positive / negative / neutral labels; neutral = subtly misleading or poor but valid</td>
+<td>Sec. 2.3</td>
+<td>Ch3 steps are illustrative</td>
+</tr>
+<tr>
+<td>PRM800K: 800K step labels, 75K solutions, 12K problems; released</td>
+<td>Sec. 2.3, Abstract</td>
+<td></td>
+</tr>
+<tr>
+<td>Supervise only up to the first incorrect step</td>
+<td>Sec. 2.6</td>
+<td></td>
+</tr>
+<tr>
+<td>PRM predicts a single token after each step; score = product of step probabilities</td>
+<td>Sec. 2.6</td>
+<td>Numeric examples in ch4 are illustrative</td>
+</tr>
+<tr>
+<td>Convincing wrong-answer solutions; active learning</td>
+<td>Sec. 2.4</td>
+<td></td>
+</tr>
+<tr>
+<td>Active learning ≈ 2.6× more data-efficient</td>
+<td>Sec. 4.2</td>
+<td>Small-scale</td>
+</tr>
+<tr>
+<td>Large PRM as labelling oracle for small models; 1–200 samples per problem</td>
+<td>Sec. 4, 4.1</td>
+<td></td>
+</tr>
+<tr>
+<td>Process &gt; outcome (PRM_large) &gt; final-answer outcome, all data scales</td>
+<td>Sec. 4.1, Fig. 4</td>
+<td></td>
+</tr>
+<tr>
+<td>False positives from final-answer grading</td>
+<td>Sec. 2.5, 4.1</td>
+<td></td>
+</tr>
+<tr>
+<td>OOD: AP Calc/Chem/Physics, AMC10/12; aggregate PRM 72.9, ORM 63.8, vote 61.3; best-of-100</td>
+<td>Sec. 5, Table 1</td>
+<td>Text says 224 questions; the table rows sum to 234</td>
+</tr>
+<tr>
+<td>Generator not trained with RL</td>
+<td>Sec. 2</td>
+<td></td>
+</tr>
+<tr>
+<td>Large ORM and PRM trained on different sets</td>
+<td>Sec. 3</td>
+<td></td>
+</tr>
+<tr>
+<td>Negative alignment tax</td>
+<td>Sec. 6.2</td>
+<td></td>
+</tr>
+<tr>
+<td>Test set contamination possible; OOD supports results</td>
+<td>Sec. 6.3</td>
+<td></td>
+</tr>
+<tr>
+<td>&quot;Step-level verification has since become a common tool for reasoning models&quot;</td>
+<td>Our framing</td>
+<td></td>
+</tr>
+</tbody></table></div>
+    </article>
+  </div>
+</body>
+</html>

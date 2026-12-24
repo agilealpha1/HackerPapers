@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence ledger: DeepSeekMoE (arXiv 2401.06066) · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">deepseekmoe</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Evidence ledger: DeepSeekMoE (arXiv 2401.06066)</h1>
+    </div>
+    <article class="content">
+      <p>Source: Dai et al., *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models*, DeepSeek-AI, January 2024. <a href="https://arxiv.org/abs/2401.06066." target="_blank" rel="noopener">https://arxiv.org/abs/2401.06066.</a> Local copy: <code>source/dsmoe.pdf</code>.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>#</th>
+<th>Claim on screen or in narration</th>
+<th>Source</th>
+<th>Note</th>
+</tr></thead><tbody>
+<tr>
+<td>E1</td>
+<td>DeepSeekMoE 16B: 74.4T FLOPs per 4K tokens vs Llama 2 7B 187.9T (39.6%)</td>
+<td>Table 4; Sec. 5.2.2</td>
+<td>74.4 / 187.9 = 0.396 (our arithmetic matches the paper)</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>Both trained on 2T tokens</td>
+<td>Table 4</td>
+<td></td>
+</tr>
+<tr>
+<td>E3</td>
+<td>&quot;Beats it on most benchmarks&quot;</td>
+<td>Table 4 caption: &quot;outperforms LLaMA2 7B on the majority of benchmarks&quot;</td>
+<td>Paper&#x27;s own wording</td>
+</tr>
+<tr>
+<td>E4</td>
+<td>2.8B active vs 6.7B; 16.4B total</td>
+<td>Table 4</td>
+<td></td>
+</tr>
+<tr>
+<td>E5</td>
+<td>HumanEval 26.8 vs 14.6 (&quot;nearly doubles&quot;)</td>
+<td>Table 4</td>
+<td>26.8 / 14.6 = 1.84×</td>
+</tr>
+<tr>
+<td>E6</td>
+<td>Knowledge hybridity and redundancy</td>
+<td>Sec. 1</td>
+<td>Definitions paraphrased; code/French/math tokens are our illustration</td>
+</tr>
+<tr>
+<td>E7</td>
+<td>Split each expert into m smaller experts by dividing the FFN hidden dimension by m; activate mK</td>
+<td>Sec. 3.1, Eq. 6–8</td>
+<td></td>
+</tr>
+<tr>
+<td>E8</td>
+<td>C(16,2) = 120; C(64,8) = 4,426,165,368</td>
+<td>Sec. 3.1</td>
+<td>Recomputed: matches</td>
+</tr>
+<tr>
+<td>E9</td>
+<td>Shared experts always active; routed count reduced by K_s</td>
+<td>Sec. 3.2, Eq. 9–11</td>
+<td></td>
+</tr>
+<tr>
+<td>E10</td>
+<td>2B model: 1 shared + 63 routed, 7 routed active; each expert 0.25× standard FFN</td>
+<td>Sec. 4.2, Table 2</td>
+<td></td>
+</tr>
+<tr>
+<td>E11</td>
+<td>Remove shared expert, activate one more routed: Pile loss 1.808 → 2.414</td>
+<td>Sec. 4.5</td>
+<td>Same compute</td>
+</tr>
+<tr>
+<td>E12</td>
+<td>1 / 2 / 4 shared experts: Pile loss 1.808 / 1.806 / 1.811; 1:3 ratio kept</td>
+<td>Sec. 4.4</td>
+<td></td>
+</tr>
+<tr>
+<td>E13</td>
+<td>Table 1 (100B tokens): TriviaQA 4.9 / 6.5 / 8.9 / 10.2 / 16.6; HellaSwag 38.8 / 46.2 / 49.1 / 50.5 / 54.8</td>
+<td>Table 1</td>
+<td>Dense, Hash, Switch, GShard, DeepSeekMoE</td>
+</tr>
+<tr>
+<td>E14</td>
+<td>GShard and DeepSeekMoE both 2.0B total, 0.3B active, 4.3T FLOPs per 2K tokens</td>
+<td>Table 1</td>
+<td></td>
+</tr>
+<tr>
+<td>E15</td>
+<td>GShard×1.5: 5.8T FLOPs, Pile loss 1.808; DeepSeekMoE 4.3T, 1.808; Dense×16 24.6T, 1.806</td>
+<td>Table 2</td>
+<td>4.3 / 5.8 = 74% (our arithmetic)</td>
+</tr>
+<tr>
+<td>E16</td>
+<td>Dense×16 is the paper&#x27;s upper bound for MoE capacity</td>
+<td>Sec. 4.3</td>
+<td>Paper&#x27;s framing, stated as such</td>
+</tr>
+<tr>
+<td>E17</td>
+<td>Ablation: shared expert and finer segmentation each improve most benchmarks</td>
+<td>Fig. 3</td>
+<td>Shown qualitatively; no bar heights invented</td>
+</tr>
+<tr>
+<td>E18</td>
+<td>Blocking top routed experts hurts DeepSeekMoE more than GShard×1.5 (less redundancy)</td>
+<td>Fig. 4</td>
+<td>Curve drawn as labeled schematic</td>
+</tr>
+<tr>
+<td>E19</td>
+<td>4 routed experts already match GShard&#x27;s Pile loss</td>
+<td>Fig. 5</td>
+<td></td>
+</tr>
+<tr>
+<td>E20</td>
+<td>1 shared + 3 of 63 routed, trained from scratch, still beats GShard</td>
+<td>Fig. 6</td>
+<td></td>
+</tr>
+<tr>
+<td>E21</td>
+<td>16B config: 28 layers, 2 shared + 6 of 64 routed</td>
+<td>Sec. 5.1.2</td>
+<td></td>
+</tr>
+<tr>
+<td>E22</td>
+<td>Table 4 pairs: MBPP 39.2/21.8, GSM8K 18.8/15.5, CMMLU 42.5/32.6, MMLU 45.0/45.8</td>
+<td>Table 4</td>
+<td></td>
+</tr>
+<tr>
+<td>E23</td>
+<td>The code, math and Chinese gap is partly due to the corpus</td>
+<td>Sec. 5.2.2 (2), (3)</td>
+<td>Paper&#x27;s own attribution</td>
+</tr>
+<tr>
+<td>E24</td>
+<td>vs DeepSeek 7B: 183.5T vs 74.4T FLOPs (40.5%); Pile BPB 0.75/0.74; TriviaQA 59.7/64.8; HellaSwag 75.4/77.1; MMLU 48.2/45.0</td>
+<td>Table 3</td>
+<td>Same 2T corpus</td>
+</tr>
+<tr>
+<td>E25</td>
+<td>Fits on one 40 GB GPU without quantization</td>
+<td>Sec. 1, Sec. 5.2.1</td>
+<td></td>
+</tr>
+<tr>
+<td>E26</td>
+<td>&quot;Nearly 2.5× inference speed&quot; with operator optimizations: claim only, no table</td>
+<td>Sec. 5.2.1</td>
+<td>Flagged as unmeasured in Ch 8</td>
+</tr>
+<tr>
+<td>E27</td>
+<td>145B: 245B tokens; FLOPs per 4K: 67B dense 2057.5T, GShard 137B 572.7T, DSMoE 145B 585.6T, 142B half 374.6T; Pile loss 1.905 / 1.961 / 1.876 / 1.888</td>
+<td>Table 6</td>
+<td>585.6 / 2057.5 = 28.5%; 374.6 / 2057.5 = 18.2%</td>
+</tr>
+<tr>
+<td>E28</td>
+<td>Multiple-choice weakness attributed to small attention (0.5B vs 2.5B)</td>
+<td>Sec. 5.2.1 (3)</td>
+<td></td>
+</tr>
+<tr>
+<td>E29</td>
+<td>All evaluations use DeepSeek&#x27;s internal framework</td>
+<td>Sec. 5.1.3</td>
+<td>Open LLM Leaderboard is the exception (Fig. 1), not used on screen</td>
+</tr>
+</tbody></table></div>
+<p>Caveats stated on screen: FLOPs are not wall-clock time; the Llama 2 comparison mixes data and architecture; 145B is preliminary; internal evaluation.</p>
+    </article>
+  </div>
+</body>
+</html>

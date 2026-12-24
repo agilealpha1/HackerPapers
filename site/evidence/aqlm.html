@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AQLM explainer: evidence ledger · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">aqlm</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>AQLM explainer: evidence ledger</h1>
+    </div>
+    <article class="content">
+      <p>Source: Egiazarian*, Panferov*, Kuznedelev, Frantar, Babenko, Alistarh (HSE, Yandex Research, Skoltech, IST Austria, NeuralMagic). *Extreme Compression of Large Language Models via Additive Quantization.* arXiv 2401.06118v4 (<code>source/paper.pdf</code>, <code>source/flat.txt</code>). Venue ICML 2024: not printed in this arXiv PDF; stated from the public proceedings listing. Code: <a href="https://github.com/Vahe1994/AQLM" target="_blank" rel="noopener">https://github.com/Vahe1994/AQLM</a></p>
+<div class="table-wrap"><table><thead><tr>
+<th>#</th>
+<th>Claim</th>
+<th>Location</th>
+<th>Value</th>
+</tr></thead><tbody>
+<tr>
+<td>E1</td>
+<td>Llama-2 WikiText2 ppl: 7B FP16 5.12; 13B AQLM 2.76 bits 4.94</td>
+<td>Table 1</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>Weight sizes: 6.74e9 × 2 B ≈ 13.5 GB; 13.0e9 × 2.76 / 8 ≈ 4.5 GB (quantized weights only)</td>
+<td>—</td>
+<td>our arithmetic</td>
+</tr>
+<tr>
+<td>E3</td>
+<td>2.76-bit 13B outperforms uncompressed 7B</td>
+<td>Sec. 4.1</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E4</td>
+<td>MCQ / product quantization from nearest-neighbour search; AQ = sum of M codewords</td>
+<td>Sec. 2.2</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E5</td>
+<td>AQLM preserves layer output on calibration data (Eq. 1), not weights</td>
+<td>Sec. 3.1</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E6</td>
+<td>Format: groups of g weights, M codebooks of 2^B vectors, sum then per-output scale</td>
+<td>Sec. 3.1, Fig. 3, Eq. 2</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E7</td>
+<td>1×16, g = 8 → 2 bits/weight for codes; codebook 2^16 × 8 × 16 bits = 1 MiB</td>
+<td>Eq. 10</td>
+<td>our arithmetic from Eq. 10</td>
+</tr>
+<tr>
+<td>E8</td>
+<td>2×8, g = 8 on 70B gate_proj → 2.002 bits/param</td>
+<td>App. H</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E9</td>
+<td>16-bit codebook configs: 2.29 (7B), 2.19 (13B), 2.07 (70B) bits</td>
+<td>Sec. 4.4</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E10</td>
+<td>XXᵀ precomputed; MRF / beam search for codes; Adam for codebooks (100 steps, lr 1e-4); residual k-means init</td>
+<td>Sec. 3.1–3.3, Alg. 1</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E11</td>
+<td>Block fine-tuning: codes frozen; codebooks, scales, RMSNorm trained to match block outputs; 10–30% of calibration time; single GPU</td>
+<td>Sec. 3.4</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E12</td>
+<td>Ablation: codebook fine-tuning has the highest impact</td>
+<td>Sec. 4.3</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E13</td>
+<td>AQLM more computationally expensive than RTN or GPTQ</td>
+<td>Sec. 5</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E14</td>
+<td>Table 1 70B ~2 bits: QuIP# 4.16 · AQLM 3.94 · FP16 3.12; 7B QuIP# 8.22 vs AQLM 6.59</td>
+<td>Table 1</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E15</td>
+<td>QuIP# 7B 2-bit 8.22 is its no-fine-tuning number; QuIP# with FT 6.19</td>
+<td>QuIP# paper (arXiv 2402.04396) Table 4</td>
+<td>exact, cross-paper</td>
+</tr>
+<tr>
+<td>E16</td>
+<td>Table 4 end-to-end FT: 7B AQLM 6.14 vs QuIP# 6.19; 70B 3.83 vs 3.91</td>
+<td>Table 4</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E17</td>
+<td>Table 2 70B ~3 bits: GPTQ 4.40 · SpQR 3.85 · AQLM 3.36 · FP16 3.12</td>
+<td>Table 2</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E18</td>
+<td>Pareto-optimal near 2.5 bits; from ≈ 3.7 GiB of weights, compressed 13B beats 7B</td>
+<td>Sec. 4.1, App. G</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E19</td>
+<td>RTX 3090 Llama-2-7B: FP16 54.2 · 1×16 65.3 · 2×8 114.1 tok/s</td>
+<td>Table 14</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E20</td>
+<td>Intel i9 8-core 7B: FP32 3.106 vs 2×8 6.961 tok/s</td>
+<td>Table 14</td>
+<td>exact (2.2×, our arithmetic)</td>
+</tr>
+<tr>
+<td>E21</td>
+<td>QuIP# paper measured AQLM 2-bit 20.6 vs FP16 33.1 tok/s (RTX 4090, HF)</td>
+<td>QuIP# paper Table 6</td>
+<td>exact, cross-paper</td>
+</tr>
+<tr>
+<td>E22</td>
+<td>Mistral-7B 2 bits: QuIP# slightly outperforms AQLM on most benchmarks</td>
+<td>App. F.3</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E23</td>
+<td>8-bit codebooks: higher quantization error, still beat baselines</td>
+<td>Sec. 4.4</td>
+<td>as stated</td>
+</tr>
+</tbody></table></div>
+    </article>
+  </div>
+</body>
+</html>

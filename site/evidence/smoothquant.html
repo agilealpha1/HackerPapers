@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EVIDENCE — SmoothQuant (Xiao, Lin, Seznec, Wu, Demouth, Han · ICML 2023 · arXiv 2211.10438v7) · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">smoothquant</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>EVIDENCE — SmoothQuant (Xiao, Lin, Seznec, Wu, Demouth, Han · ICML 2023 · arXiv 2211.10438v7)</h1>
+    </div>
+    <article class="content">
+      <p>Source: <code>source/paper.pdf</code> (arXiv v7, 29 Mar 2024), with the text dump in <code>source/flat.txt</code>. Figure readings use <code>source/fig10.png</code> and <code>source/fig5.png</code>, which are PDF crops rendered at 220 dpi.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>#</th>
+<th>Claim in narration / on screen</th>
+<th>Source</th>
+<th>Exact source value</th>
+<th>Note</th>
+</tr></thead><tbody>
+<tr>
+<td>E1</td>
+<td>OPT-175B WikiText perplexity: FP16 10.99, naive W8A8 93,080, SmoothQuant-O3 11.17</td>
+<td>Table 3</td>
+<td>10.99 / 93080 / 11.17</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>Average accuracy within a tenth of a point (66.9 vs 66.8)</td>
+<td>Table 3</td>
+<td>7-task average: FP16 66.9%, W8A8 35.5%, SQ-O3 66.8%</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E3</td>
+<td>Up to 1.56× faster, about half the memory, 530B on one 8-GPU node</td>
+<td>Abstract, Sec. 5.3–5.4</td>
+<td>—</td>
+<td>1.56× is the FasterTransformer context stage.</td>
+</tr>
+<tr>
+<td>E4</td>
+<td>Weight-only quantization halves storage but the math stays FP16; W8A8 uses INT8 GEMM</td>
+<td>Sec. 2</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E5</td>
+<td>LLM.int8() is accurate but slow</td>
+<td>Sec. 1, Tables 3, 11</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E6</td>
+<td>OPT-13B, 512 tokens: FP16 296.3 ms, LLM.int8() 371.5 ms, SQ-O3 223.1 ms</td>
+<td>Table 11</td>
+<td>batch 4, PyTorch, A100</td>
+<td>1.33× is our own arithmetic (296.3 / 223.1).</td>
+</tr>
+<tr>
+<td>E7</td>
+<td>OPT-175B INT8 activations: per-tensor 32.3%, per-token 31.7%, per-channel 71.4%; FP16 71.6%</td>
+<td>Table 1</td>
+<td>—</td>
+<td>Per-channel activation quantization is simulated; it does not fit INT8 GEMM.</td>
+</tr>
+<tr>
+<td>E8</td>
+<td>Scales can be applied only along the outer dimensions (T, Co); Ci is summed over</td>
+<td>Sec. 3, Eq. 2, Fig. 3</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E9</td>
+<td>OPT-13B layer: a few activation channels above 70; outliers about 100× most values; weights flat</td>
+<td>Fig. 4 caption, Sec. 3</td>
+<td>&quot;&gt;70&quot;, &quot;∼100×&quot;</td>
+<td><strong>Our bars on screen are illustrative, not a copy of Fig. 4.</strong></td>
+</tr>
+<tr>
+<td>E10</td>
+<td>Effective levels = 2⁸·mᵢ/m, about 2–3 for normal channels</td>
+<td>Sec. 3</td>
+<td>—</td>
+<td>Our example, 256 × 1/100 ≈ 2.6, matches the paper&#x27;s &quot;2-3&quot;.</td>
+</tr>
+<tr>
+<td>E11</td>
+<td>Outliers persist in fixed channels; the variance inside a channel is small</td>
+<td>Sec. 3</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E12</td>
+<td>Y = (X diag(s)⁻¹)(diag(s) W)</td>
+<td>Eq. 3</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E13</td>
+<td>Toy example: s = [1,4,1,3]; 16 → 4, 9 → 3; weight rows ×4, ×3</td>
+<td>Fig. 5 (α = 0.5)</td>
+<td>X, W, X̂, Ŵ values copied from the figure</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E14</td>
+<td>Calibration uses 512 sentences from the Pile; s is folded into the previous LayerNorm / linear layer</td>
+<td>Sec. 5.1, Sec. 4</td>
+<td>—</td>
+<td>Residual-add inputs need an extra scaling on the residual branch (Sec. 4); the narration simplifies this.</td>
+</tr>
+<tr>
+<td>E15</td>
+<td>s_j = max\</td>
+<td>X_j\</td>
+<td>^α / max\</td>
+<td>W_j\</td>
+</tr>
+<tr>
+<td>E16</td>
+<td>Fig. 10, OPT-175B LAMBADA W8A8: ≈0% for α ≤ 0.3, ≈72–76% for 0.4–0.6, ≈19% at 0.7, ≈0% from 0.8</td>
+<td>Fig. 10</td>
+<td>read from the plot</td>
+<td><strong>Read from the figure; the source badge on screen says so.</strong> The sweet spot of 0.4–0.6 is stated in Sec. 5.5.</td>
+</tr>
+<tr>
+<td>E17</td>
+<td>α: OPT/BLOOM 0.5, GLM-130B 0.75, LLaMA 0.8, Llama-2 0.85–0.9</td>
+<td>Sec. 5.1, Tables 6, 7</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E18</td>
+<td>OPT-175B 4-task average: FP16 71.6, W8A8 32.3, ZeroQuant 31.7, Outlier Suppression 31.7, LLM.int8() 71.4, SQ-O3 71.1</td>
+<td>Table 4</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E19</td>
+<td>BLOOM-176B 68.2 → 67.4 (O3); GLM-130B 73.8 → 72.8 (O3)</td>
+<td>Table 4</td>
+<td>—</td>
+<td>O1 matches FP16 on both models. GLM&#x27;s accuracy uses different tasks.</td>
+</tr>
+<tr>
+<td>E20</td>
+<td>Llama-2-70B ppl 3.320 → 3.359; Mixtral-8x7B 3.842 → 3.893</td>
+<td>Table 7</td>
+<td>per-token + per-channel</td>
+<td>These results do not use per-tensor static quantization; the on-screen subtitle says so.</td>
+</tr>
+<tr>
+<td>E21</td>
+<td>MT-NLG 530B average 73.1 → 73.1</td>
+<td>Table 9</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E22</td>
+<td>Context stage up to 1.56× (FasterTransformer); decoding up to 1.42×</td>
+<td>Sec. 5.3, Table 8</td>
+<td>1.42× is OPT-30B, BS 16, seq 512</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E23</td>
+<td>MT-NLG, seq 512: FP16 on 16 GPUs 838 ms / 1,068 GB vs INT8 on 8 GPUs 839 ms / 545 GB</td>
+<td>Table 10</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E24</td>
+<td>O3 costs ~0.8 on BLOOM and ~1 on GLM</td>
+<td>Sec. 5.2</td>
+<td>&quot;degrades … by 0.8%&quot;, &quot;only degrades … by 1%&quot;</td>
+<td>—</td>
+</tr>
+<tr>
+<td>E25</td>
+<td>Supported in TensorRT-LLM and Intel Neural Compressor</td>
+<td>external</td>
+<td>—</td>
+<td><strong>Not stated in the paper.</strong> Both projects document SmoothQuant support. The on-screen note says &quot;tool support is outside the paper&quot;.</td>
+</tr>
+<tr>
+<td>E26</td>
+<td>&quot;Same lab took the idea to four-bit weights&quot;: AWQ</td>
+<td>external (AWQ, Lin et al., MLSys 2024)</td>
+<td>—</td>
+<td>AWQ shares authors Ji Lin and Song Han and uses per-channel scaling.</td>
+</tr>
+</tbody></table></div>
+    </article>
+  </div>
+</body>
+</html>

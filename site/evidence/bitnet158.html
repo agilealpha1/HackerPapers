@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BitNet b1.58 explainer: evidence ledger · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">bitnet158</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>BitNet b1.58 explainer: evidence ledger</h1>
+    </div>
+    <article class="content">
+      <p>Source: Ma*, Wang*, Ma, Wang, Wang, Huang, Dong, Wang, Xue, Wei. *The Era of 1-bit LLMs: All Large Language Models are in 1.58 Bits.* arXiv 2402.17764v1, 27 Feb 2024 (<code>source/paper.pdf</code>, <code>source/flat1.txt</code>). Microsoft Research and University of Chinese Academy of Sciences. 8-page preprint; no venue printed.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>#</th>
+<th>Claim</th>
+<th>Location</th>
+<th>Value</th>
+</tr></thead><tbody>
+<tr>
+<td>E1</td>
+<td>3B: LLaMA ppl 10.04, BitNet b1.58 9.91; memory 7.89 → 2.22 GB (3.55×); latency 5.07 → 1.87 ms (2.71×)</td>
+<td>Table 1</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>Same size and training tokens (100B RedPajama)</td>
+<td>Sec. 3</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E3</td>
+<td>Every weight ternary {−1, 0, 1}</td>
+<td>Abstract</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E4</td>
+<td>Authors; MSR + UCAS</td>
+<td>p.1</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E5</td>
+<td>Fig. 1 example: FP16 0.2961x0 − 0.0495x1 − 0.0924x2 − 0.4765x3 vs ternary x0 − x1 − x2 + x3</td>
+<td>Fig. 1</td>
+<td>as printed</td>
+</tr>
+<tr>
+<td>E6</td>
+<td>Matmul becomes integer addition; DRAM→SRAM weight traffic reduced</td>
+<td>Sec. 1</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E7</td>
+<td>log₂ 3 ≈ 1.58</td>
+<td>Sec. 1 (&quot;1.58 bits in the binary system&quot;)</td>
+<td>our arithmetic for log₂ 3 = 1.585</td>
+</tr>
+<tr>
+<td>E8</td>
+<td>Original BitNet {−1, +1}; 0 added → feature filtering</td>
+<td>Sec. 1</td>
+<td>as stated (authors&#x27; argument)</td>
+</tr>
+<tr>
+<td>E9</td>
+<td>Trained from scratch</td>
+<td>Sec. 2</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E10</td>
+<td>absmean: γ = mean</td>
+<td>W</td>
+<td>; RoundClip(W/(γ+ε), −1, 1)</td>
+</tr>
+<tr>
+<td>E11</td>
+<td>Worked example [0.2961, −0.0495, 0.0413, −0.4765] → γ = 0.216 → [1, 0, 0, −1]</td>
+<td>Fig. 1 values</td>
+<td>our arithmetic (−0.4765/γ = −2.2, clipped to −1)</td>
+</tr>
+<tr>
+<td>E12</td>
+<td>Activations 8-bit, per-token scaled to [−Qb, Qb], no zero-point</td>
+<td>Sec. 2</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E13</td>
+<td>BitLinear replaces nn.Linear; RMSNorm, SwiGLU, rotary, no biases; HF / vLLM / llama.cpp</td>
+<td>Sec. 2</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E14</td>
+<td>Reproduced FP16 LLaMA at 700M, 1.3B, 3B; BitNet 3.9B too</td>
+<td>Sec. 3, Tables 1–2</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E15</td>
+<td>ppl 700M 12.33 vs 12.87; 1.3B 11.25 vs 11.29; 3B 10.04 vs 9.91; 3.9B 9.62</td>
+<td>Table 1</td>
+<td>exact; dataset of Table 1 ppl not specified beyond &quot;validation perplexity on WikiText2 and C4&quot;</td>
+</tr>
+<tr>
+<td>E16</td>
+<td>Zero-shot avg (7 tasks): 700M 45.5 / 44.3; 1.3B 46.2 / 45.4; 3B 49.7 / 50.2; 3.9B 51.2</td>
+<td>Table 2</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E17</td>
+<td>Latency speed-up 1.67, 2.71, 2.90, 3.68, 4.10× (1.3B–70B); memory 2.93, 3.55, 4.40, 5.12, 7.16×</td>
+<td>Fig. 2</td>
+<td>figure labels</td>
+</tr>
+<tr>
+<td>E18</td>
+<td>70B on 2× A100-80G, seq 512: batch 16 → 176 (11×), 333 → 2977 tok/s (8.9×)</td>
+<td>Table 3</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E19</td>
+<td>71.4× less matmul arithmetic energy at 7 nm (energy model of Horowitz 2014)</td>
+<td>Sec. 3, Fig. 3</td>
+<td>as stated; modeled, not measured</td>
+</tr>
+<tr>
+<td>E20</td>
+<td>2T tokens: BitNet 3B avg 74.34 vs StableLM-3B 73.22 (StableLM from its report)</td>
+<td>Table 4</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>E21</td>
+<td>Latency/memory measured with 2-bit Ladder kernel in FasterTransformer</td>
+<td>Sec. 3</td>
+<td>as stated</td>
+</tr>
+<tr>
+<td>E22</td>
+<td>7B–70B evaluated for cost only, no accuracy reported</td>
+<td>Sec. 3 &quot;Memory and Latency&quot;</td>
+<td>as stated (absence)</td>
+</tr>
+<tr>
+<td>E23</td>
+<td>Training cost not reported</td>
+<td>whole paper</td>
+<td>absence</td>
+</tr>
+</tbody></table></div>
+    </article>
+  </div>
+</body>
+</html>

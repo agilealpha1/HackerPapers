@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TinyStories episode — evidence · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">tinystories</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>TinyStories episode — evidence</h1>
+    </div>
+    <article class="content">
+      <p>Paper: Ronen Eldan, Yuanzhi Li. *TinyStories: How Small Can Language Models Be and Still Speak Coherent English?* Microsoft Research, arXiv 2305.07759 (v2, 24 May 2023). Pages: <code>references/paper_p01..27.png</code>. Facts read from the paper: <code>source/NOTES.md</code>; Figure 4 table: <code>sim/paper_fig4.json</code>.</p>
+<h2>Numbers from the paper</h2>
+<div class="table-wrap"><table><thead><tr>
+<th>On screen</th>
+<th>Source</th>
+</tr></thead><tbody>
+<tr>
+<td>GPT-2 XL 1.5B vs 28M model, soup story</td>
+<td>Fig. 1 (text quoted, shortened)</td>
+</tr>
+<tr>
+<td>~1,500 basic words; 1 verb + 1 noun + 1 adjective; features (dialogue, twist, bad ending, moral)</td>
+<td>Sec. 2</td>
+</tr>
+<tr>
+<td>decorate / thunder / ancient prompt and story</td>
+<td>Sec. 2 (quoted, shortened)</td>
+</tr>
+<tr>
+<td>~50 story beginnings, 10 completions, GPT-4 grades grammar/creativity/consistency</td>
+<td>Sec. 3</td>
+</tr>
+<tr>
+<td>Example grade 8/7/7</td>
+<td>Sec. 3 example (28M model)</td>
+</tr>
+<tr>
+<td>26 TinyStories models, consistency 4.75 → 7.20 at 64 → 128 width (12 layers)</td>
+<td>Fig. 4</td>
+</tr>
+<tr>
+<td>best consistency 9.34 (768 wide, 8 layers) vs GPT-2 large 774M 6.04</td>
+<td>Fig. 4; GPT-2/Neo completions were cut at the first repeated 4-gram (Fig. 4 caption)</td>
+</tr>
+<tr>
+<td>most 4- and 5-grams never in training data; closest story 0.29 (Rouge-2 precision)</td>
+<td>Fig. 16, Fig. 18</td>
+</tr>
+<tr>
+<td>distance heads vs heads on names/objects; neuron on hero&#x27;s first mention (Sue, Tim)</td>
+<td>Sec. 5, Figs. 19–21</td>
+</tr>
+<tr>
+<td>three levels of copying, the third cannot be ruled out</td>
+<td>Sec. 4.4</td>
+</tr>
+<tr>
+<td>125M models rarely coherent beyond a few words</td>
+<td>Abstract, Sec. 1</td>
+</tr>
+</tbody></table></div>
+<p>Sizes in the hook (54 blocks = 1.5B / 28M = 53.6) use the names given in the paper. Counted with the word table, the released checkpoints are larger (TinyStories-28M: 52.0M, -33M: 68.5M).</p>
+<h2>Our own tests (labelled &quot;our own test&quot; on screen)</h2>
+<p>Script: <code>scripts/_colab_exp.py</code>, run on one NVIDIA L4 (49.7 min). Raw output: <code>sim/exp.json</code>, log: <code>sim/colab_exp.log</code>.</p>
+<p><strong>Two diets.</strong> Two copies of one GPT-2-shaped model (width 256, 4 layers, 8 heads, context 256; 16.1M parameters, 3.2M outside the word table), same seed, 3600 steps × 64 × 256 = 59.0M tokens, one on TinyStories, one on WikiText-103 (raw). 15.2 and 15.1 minutes.</p>
+<ul>
+<li>Loss on held-out TinyStories: TinyStories model 1.62, Wikipedia model 6.66.</li>
+<li>Loss on held-out WikiText: TinyStories model 9.59, Wikipedia model 4.03.</li>
+<li>Story texts in chapter 5 are greedy continuations saved at steps 0, 50, 150, 300, 600, 1200, 2400, 3600. WikiText markup (@-@ etc.) was turned back into normal text for display.</li>
+</ul>
+<p><strong>Fill-in test</strong> (12 hand-written questions: 5 facts, 3 reasoning, 4 context; several follow prompts in the paper&#x27;s Figs. 9–11). A question counts as right if the model gives more probability to the right word(s) than to the listed wrong ones (first token of each word).</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Model</th>
+<th>Params (with word table)</th>
+<th>Right</th>
+<th>Mean P(right)</th>
+<th>Loss on TinyStories</th>
+<th>Repeated 4-grams in 3 greedy stories</th>
+</tr></thead><tbody>
+<tr>
+<td>TinyStories-1M</td>
+<td>3.7M</td>
+<td>3/12</td>
+<td>0.23</td>
+<td>2.05</td>
+<td>0.06, 0.24, 0.02</td>
+</tr>
+<tr>
+<td>TinyStories-3M</td>
+<td>8.3M</td>
+<td>7/12</td>
+<td>0.44</td>
+<td>1.62</td>
+<td>0.00, 0.03, 0.00</td>
+</tr>
+<tr>
+<td>TinyStories-8M</td>
+<td>19.7M</td>
+<td>8/12</td>
+<td>0.50</td>
+<td>1.36</td>
+<td>0.00, 0.00, 0.00</td>
+</tr>
+<tr>
+<td>TinyStories-28M</td>
+<td>52.0M</td>
+<td>10/12</td>
+<td>0.73</td>
+<td>1.23</td>
+<td>0.00, 0.00, 0.00</td>
+</tr>
+<tr>
+<td>TinyStories-33M</td>
+<td>68.5M</td>
+<td>12/12</td>
+<td>0.78</td>
+<td>1.22</td>
+<td>0.00, 0.05, 0.00</td>
+</tr>
+<tr>
+<td>GPT-2 small</td>
+<td>124.4M</td>
+<td>10/12</td>
+<td>0.45</td>
+<td>2.45</td>
+<td>0.92, 0.91, 0.76</td>
+</tr>
+<tr>
+<td>GPT-2 XL</td>
+<td>1557.6M</td>
+<td>11/12</td>
+<td>0.66</td>
+<td>1.94</td>
+<td>0.13, 0.90, 0.65</td>
+</tr>
+</tbody></table></div>
+<p>Repetition = share of word 4-grams that already appeared earlier in the same continuation (greedy, 70–90 tokens). GPT-2 XL loops in 2 of 3 stories (0.90, 0.65).</p>
+<p><strong>Copy check.</strong> Our TinyStories model wrote 50 stories (temperature 0.8) from held-out beginnings. Of 4386 four-token pieces, 835 (19%) never appear in the 60M training tokens it saw. This uses tokens, not words, and only the text this model trained on, so it is not the same measurement as the paper&#x27;s Fig. 16.</p>
+<p><strong>Web companion</strong> (<code>web/tinystories-anatomy*.html</code>): the top-8 next-token probabilities of our TinyStories model for its first 30 greedy steps (<code>trace</code> in <code>sim/exp.json</code>).</p>
+<h2>Caveats said in the film</h2>
+<ul>
+<li>GPT-3.5/GPT-4 wrote the data and GPT-4 graded it.</li>
+<li>Models only know a small child&#x27;s world.</li>
+<li>The authors cannot rule out copying of whole plots with new details.</li>
+<li>Clear text in a tiny model does not show understanding.</li>
+</ul>
+<h2>Review</h2>
+<ul>
+<li><code>openfilm film look</code>: 0 warnings, same picture twice in shuffled order; mix -19.2 LUFS, true peak -2.6 dBTP.</li>
+<li>Blind critic (frames and paper pages only) → fixed: the speaker in the Fig. 1 quote (Tom apologises), the GPT-2 XL card fading before the collapse, tick labels hidden behind the GPT-2 bars, a footer line saying 9.3 is the best of 26 models and that GPT-2 text was cut at the first repeated 4-gram, the 19% hero now says 4 tokens ≈ 3 words (shorter than the paper&#x27;s 4–5 word pieces), an ellipsis on cut-off story text, &quot;our test&quot; badges in the recap.</li>
+<li>Not changed: the 0.9 s gaps between chapters and the mid-animation frames the critic sampled; the grammar/consistency switch in chapter 4 is labelled in the title and spoken.</li>
+</ul>
+    </article>
+  </div>
+</body>
+</html>

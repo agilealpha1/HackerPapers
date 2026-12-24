@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence ledger: LoRA (arXiv 2106.09685v2) · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">lora</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Evidence ledger: LoRA (arXiv 2106.09685v2)</h1>
+    </div>
+    <article class="content">
+      <p>Source: Edward J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, Weizhu Chen. &quot;LoRA: Low-Rank Adaptation of Large Language Models&quot;, <a href="https://arxiv.org/abs/2106.09685" target="_blank" rel="noopener">https://arxiv.org/abs/2106.09685</a> (v2; local copy <code>source/lora.pdf</code>, text <code>source/flat.txt</code>).</p>
+<div class="table-wrap"><table><thead><tr>
+<th>#</th>
+<th>Claim on screen / in narration</th>
+<th>Source</th>
+<th>Kind</th>
+</tr></thead><tbody>
+<tr>
+<td>E1</td>
+<td>GPT-3 175B, r = 4 on Wq and Wv: checkpoint 350 GB → 35 MB (≈10,000×)</td>
+<td>Sec. 4.2</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>100 tasks: 350 GB + 35 MB × 100 ≈ 354 GB vs 100 × 350 GB ≈ 35 TB</td>
+<td>Sec. 4.2, footnote 4</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E3</td>
+<td>Trainable parameters reduced 10,000×, GPU memory 3×</td>
+<td>Abstract</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E4</td>
+<td>Training VRAM 1.2 TB → 350 GB on GPT-3 175B</td>
+<td>Sec. 4.2</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E5</td>
+<td>Training throughput 32.5 → 43.1 tokens/s per V100 (paper: &quot;25% speedup&quot;)</td>
+<td>Sec. 4.2, footnote 5</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E6</td>
+<td>Table 1 (GPT-2 medium, Quadro RTX8000, batch 1, len 128, 100 trials): FT/LoRA 19.8 ms, AdapterL 23.9 (+20.7%), AdapterH 25.8 (+30.3%)</td>
+<td>Table 1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E7</td>
+<td>Prefix tuning reserves sequence length, hard to optimize</td>
+<td>Sec. 3</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E8</td>
+<td>Table 4, GPT-3 175B WikiSQL / MNLI-m / SAMSum R1/R2/RL: FT (175,255.8M) 73.8 / 89.5 / 52.0/28.0/44.5; BitFit (14.2M) 71.3 / 91.0; PreEmbed (3.2M) 63.1 / 88.6; PreLayer (20.2M) 70.1 / 89.5; AdapterH (7.1M) 71.9 / 89.8; AdapterH (40.1M) 73.2 / 91.5 / 53.2/29.0/45.1; LoRA (4.7M) 73.4 / 91.7 / 53.8/29.8/45.9; LoRA (37.7M) 74.0 / 91.6 / 53.4/29.2/45.1</td>
+<td>Table 4</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E9</td>
+<td>Fluctuation: WikiSQL ±0.5, MNLI-m ±0.1, SAMSum ±0.2/±0.2/±0.1</td>
+<td>Table 4 caption</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E10</td>
+<td>&quot;LoRA matches or exceeds the fine-tuning baseline on all three datasets&quot;</td>
+<td>Sec. 5.5</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E11</td>
+<td>Prefix methods drop beyond 256 (embedding) / 32 (layer) special tokens; LoRA better scalability</td>
+<td>Sec. 5.5, Fig. 2</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E12</td>
+<td>Hypothesis: weight change has low &quot;intrinsic rank&quot;; prior work Li et al. 2018a, Aghajanyan et al. 2020</td>
+<td>Sec. 1, 4.1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E13</td>
+<td>h = W0 x + B A x; B ∈ R^(d×r), A ∈ R^(r×k); A Gaussian, B zero; scale α/r</td>
+<td>Sec. 4.1, Eq. 3</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E14</td>
+<td>GPT-3 Wq 12,288 × 12,288 = 150,994,944; r = 4: 4 × 24,576 = 98,304; ratio 1,536</td>
+<td>d_model = 12,288 (GPT-3 175B)</td>
+<td>our arithmetic</td>
+</tr>
+<tr>
+<td>E15</td>
+<td>Merge W = W0 + BA → no additional inference latency; switch task by subtracting BA and adding B′A′</td>
+<td>Sec. 4.1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E16</td>
+<td>Table 5, 18M budget (≈35 MB FP16): WikiSQL Wq 70.4, Wk 70.0, Wv 73.0, Wo 73.2, Wq+Wv 73.7, all 73.7; MNLI 91.0/90.8/91.0/91.3/91.3/91.7</td>
+<td>Table 5</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E17</td>
+<td>Table 6, Wq+Wv WikiSQL r = 1/2/4/8/64: 73.4/73.3/73.7/73.8/73.5; MNLI 91.3/91.4/91.3/91.6/91.4; Wq alone MNLI 90.7/90.9/91.1/90.7/90.7</td>
+<td>Table 6</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E18</td>
+<td>Table 2 GLUE avg: RoBERTa-large FT* (355M) 88.9 vs LoRA (0.8M) 89.0; DeBERTa-XXL FT* (1,500M) 91.1 vs LoRA (4.7M) 91.3; * = numbers from prior work</td>
+<td>Table 2</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E19</td>
+<td>Ar=8 and Ar=64 share a 1-dim subspace with normalized similarity &gt; 0.5; other directions mostly noise</td>
+<td>Sec. 7.2, Fig. 3</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E20</td>
+<td>Table 7 (layer 48, r = 4): ‖UᵀWqVᵀ‖F along ΔWq 0.32, Wq 21.67, random 0.02; ‖Wq‖F 61.95; ‖ΔWq‖F 6.91; amplification 21.5 ≈ 6.91/0.32</td>
+<td>Sec. 7.3, Table 7</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E21</td>
+<td>Limitations: merging prevents batching different tasks in one forward pass; only attention weights adapted, MLP/LayerNorm/biases frozen; weight choice by heuristic</td>
+<td>Sec. 4.2, Sec. 8</td>
+<td>paper</td>
+</tr>
+</tbody></table></div>
+<h2>Schematic content</h2>
+<ul>
+<li>Ch2 weight grid and prefix tokens; Ch3 direction plane and matrix shapes (not to scale); Ch4 merge squares; Ch7 S01 direction tiles summarise Fig. 3 (labelled schematic).</li>
+</ul>
+    </article>
+  </div>
+</body>
+</html>

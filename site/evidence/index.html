@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence &amp; Fact-Check · HackerPapers</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">Evidence &amp; Fact-Check</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Scientific Honesty &amp; Citations</div>
+      <h1>Evidence &amp; Fact-Check Index (80 Episodes)</h1>
+      <p style="margin-top:10px;color:#94a3b8">Every number, paper citation, self-run experiment, and schematic disclaimer behind HackerPapers episodes.</p>
+    </div>
+    <div class="grid">
+      <a class="card" href="aqlm.html"><div class="card-slug">aqlm</div><div class="card-title">AQLM explainer: evidence ledger</div></a>
+<a class="card" href="attention.html"><div class="card-slug">attention</div><div class="card-title">EVIDENCE.md — Attention Is All You Need (arXiv:1706.03762)</div></a>
+<a class="card" href="awq.html"><div class="card-slug">awq</div><div class="card-title">Evidence ledger: AWQ (arXiv 2306.00978v6, MLSys 2024 Best Paper)</div></a>
+<a class="card" href="batchnorm.html"><div class="card-slug">batchnorm</div><div class="card-title">Evidence Ledger — Batch Normalization (2015)</div></a>
+<a class="card" href="bitnet158.html"><div class="card-slug">bitnet158</div><div class="card-title">BitNet b1.58 explainer: evidence ledger</div></a>
+<a class="card" href="cai.html"><div class="card-slug">cai</div><div class="card-title">EVIDENCE — Constitutional AI: Harmlessness from AI Feedback (Bai, Kadavath, … Kaplan · Anthropic · arXiv 2212.08073v1, Dec 2022)</div></a>
+<a class="card" href="chinchilla.html"><div class="card-slug">chinchilla</div><div class="card-title">Chinchilla explainer: evidence ledger</div></a>
+<a class="card" href="cot.html"><div class="card-slug">cot</div><div class="card-title">EVIDENCE — Chain-of-Thought Prompting (Wei, Wang, Schuurmans, Bosma, Ichter, Xia, Chi, Le, Zhou · Google Research, Brain Team · NeurIPS 2022)</div></a>
+<a class="card" href="deepnet.html"><div class="card-slug">deepnet</div><div class="card-title">Evidence Ledger — DeepNet / DeepNorm</div></a>
+<a class="card" href="deepseekmoe.html"><div class="card-slug">deepseekmoe</div><div class="card-title">Evidence ledger: DeepSeekMoE (arXiv 2401.06066)</div></a>
+<a class="card" href="distserve.html"><div class="card-slug">distserve</div><div class="card-title">Evidence ledger: DistServe</div></a>
+<a class="card" href="dpo.html"><div class="card-slug">dpo</div><div class="card-title">EVIDENCE — DPO (Rafailov, Sharma, Mitchell, Ermon, Manning, Finn · Stanford · NeurIPS 2023 · arXiv 2305.18290v3)</div></a>
+<a class="card" href="dsv2.html"><div class="card-slug">dsv2</div><div class="card-title">Evidence ledger: DeepSeek-V2 (arXiv 2405.04434v5)</div></a>
+<a class="card" href="dsv3.html"><div class="card-slug">dsv3</div><div class="card-title">Evidence ledger: DeepSeek-V3 Technical Report (arXiv 2412.19437v2)</div></a>
+<a class="card" href="dyt.html"><div class="card-slug">dyt</div><div class="card-title">Evidence Ledger — DyT / Transformers without Normalization</div></a>
+<a class="card" href="eagle.html"><div class="card-slug">eagle</div><div class="card-title">EAGLE — Evidence ledger</div></a>
+<a class="card" href="flashattention-deep.html"><div class="card-slug">flashattention-deep</div><div class="card-title">Evidence ledger: FlashAttention deep dive</div></a>
+<a class="card" href="flashattention2.html"><div class="card-slug">flashattention2</div><div class="card-title">Evidence ledger: FlashAttention-2 (Dao 2023, arXiv 2307.08691v1)</div></a>
+<a class="card" href="flashattention3.html"><div class="card-slug">flashattention3</div><div class="card-title">Evidence ledger: FlashAttention-3 (Shah, Bikshandi, Zhang, Thakkar, Ramani, Dao 2024, arXiv 2407.08608v2)</div></a>
+<a class="card" href="genagents.html"><div class="card-slug">genagents</div><div class="card-title">EVIDENCE — Generative Agents: Interactive Simulacra of Human Behavior</div></a>
+<a class="card" href="gpt3.html"><div class="card-slug">gpt3</div><div class="card-title">EVIDENCE — Language Models are Few-Shot Learners (GPT-3)</div></a>
+<a class="card" href="gptq.html"><div class="card-slug">gptq</div><div class="card-title">Evidence ledger: GPTQ (arXiv 2210.17323, ICLR 2023)</div></a>
+<a class="card" href="gqa.html"><div class="card-slug">gqa</div><div class="card-title">Evidence ledger: GQA</div></a>
+<a class="card" href="h2o.html"><div class="card-slug">h2o</div><div class="card-title">H2O explainer: evidence ledger</div></a>
+<a class="card" href="inference-engine.html"><div class="card-slug">inference-engine</div><div class="card-title">Evidence ledger: Inside an LLM inference engine</div></a>
+<a class="card" href="instructgpt.html"><div class="card-slug">instructgpt</div><div class="card-title">EVIDENCE — InstructGPT (Ouyang, Wu, Jiang et al. · OpenAI · arXiv 2203.02155v1, 4 Mar 2022)</div></a>
+<a class="card" href="intact.html"><div class="card-slug">intact</div><div class="card-title">Evidence ledger: INTACT (arXiv 2607.26056)</div></a>
+<a class="card" href="jamba.html"><div class="card-slug">jamba</div><div class="card-title">EVIDENCE — Jamba (Lieber, Lenz et al. · AI21 Labs · arXiv 2403.19887v2, 3 Jul 2024)</div></a>
+<a class="card" href="kivi.html"><div class="card-slug">kivi</div><div class="card-title">KIVI explainer: evidence ledger</div></a>
+<a class="card" href="lats.html"><div class="card-slug">lats</div><div class="card-title">EVIDENCE — Language Agent Tree Search (LATS)</div></a>
+<a class="card" href="learnedindex.html"><div class="card-slug">learnedindex</div><div class="card-title">EVIDENCE: The Case for Learned Index Structures</div></a>
+<a class="card" href="lewm.html"><div class="card-slug">lewm</div><div class="card-title">Evidence ledger: LeWorldModel (arXiv 2603.19312)</div></a>
+<a class="card" href="llmint8.html"><div class="card-slug">llmint8</div><div class="card-title">EVIDENCE — LLM.int8() (Dettmers, Lewis, Belkada, Zettlemoyer · NeurIPS 2022 · arXiv 2208.07339v2)</div></a>
+<a class="card" href="lora.html"><div class="card-slug">lora</div><div class="card-title">Evidence ledger: LoRA (arXiv 2106.09685v2)</div></a>
+<a class="card" href="lottery.html"><div class="card-slug">lottery</div><div class="card-title">EVIDENCE — The Lottery Ticket Hypothesis: Finding Sparse, Trainable Neural Networks</div></a>
+<a class="card" href="mamba.html"><div class="card-slug">mamba</div><div class="card-title">Evidence ledger: Mamba (arXiv 2312.00752v2)</div></a>
+<a class="card" href="mamba2.html"><div class="card-slug">mamba2</div><div class="card-title">Mamba-2 explainer: evidence ledger</div></a>
+<a class="card" href="measure-intelligence.html"><div class="card-slug">measure-intelligence</div><div class="card-title">EVIDENCE: On the Measure of Intelligence (Chollet 2019)</div></a>
+<a class="card" href="medusa.html"><div class="card-slug">medusa</div><div class="card-title">Medusa — Evidence ledger</div></a>
+<a class="card" href="megatron.html"><div class="card-slug">megatron</div><div class="card-title">Megatron-LM explainer: evidence ledger</div></a>
+<a class="card" href="mixtral.html"><div class="card-slug">mixtral</div><div class="card-title">Evidence ledger: Mixtral 8x7B</div></a>
+<a class="card" href="nsa.html"><div class="card-slug">nsa</div><div class="card-title">Evidence ledger: Native Sparse Attention (arXiv 2502.11089v2)</div></a>
+<a class="card" href="omniquant.html"><div class="card-slug">omniquant</div><div class="card-title">OmniQuant explainer: evidence ledger</div></a>
+<a class="card" href="orca.html"><div class="card-slug">orca</div><div class="card-title">EVIDENCE — Orca (Yu, Jeong, Kim, Kim, Chun · Seoul National University, FriendliAI · OSDI 2022)</div></a>
+<a class="card" href="pagedattention.html"><div class="card-slug">pagedattention</div><div class="card-title">Evidence ledger: PagedAttention / vLLM</div></a>
+<a class="card" href="prenorm-transformer.html"><div class="card-slug">prenorm-transformer</div><div class="card-title">Evidence Ledger — Pre-LN vs Post-LN Transformer</div></a>
+<a class="card" href="prm.html"><div class="card-slug">prm</div><div class="card-title">EVIDENCE — Let&#x27;s Verify Step by Step (Lightman, Kosaraju, Burda, Edwards, Baker, Lee, Leike, Schulman, Sutskever, Cobbe · OpenAI · arXiv 2305.20050, May 2023)</div></a>
+<a class="card" href="qlora.html"><div class="card-slug">qlora</div><div class="card-title">Evidence ledger: QLoRA (arXiv 2305.14314v1)</div></a>
+<a class="card" href="quarot.html"><div class="card-slug">quarot</div><div class="card-title">QuaRot explainer: evidence ledger</div></a>
+<a class="card" href="quest.html"><div class="card-slug">quest</div><div class="card-title">Quest explainer: evidence ledger</div></a>
+<a class="card" href="quietstar.html"><div class="card-slug">quietstar</div><div class="card-title">EVIDENCE — Quiet-STaR: Language Models Can Teach Themselves to Think Before Speaking</div></a>
+<a class="card" href="quipsharp.html"><div class="card-slug">quipsharp</div><div class="card-title">QuIP# explainer: evidence ledger</div></a>
+<a class="card" href="react.html"><div class="card-slug">react</div><div class="card-title">EVIDENCE — ReAct: Synergizing Reasoning and Acting in Language Models</div></a>
+<a class="card" href="reflexion.html"><div class="card-slug">reflexion</div><div class="card-title">EVIDENCE — Reflexion: Language Agents with Verbal Reinforcement Learning</div></a>
+<a class="card" href="resnet.html"><div class="card-slug">resnet</div><div class="card-title">EVIDENCE: Deep Residual Learning for Image Recognition</div></a>
+<a class="card" href="ringattn.html"><div class="card-slug">ringattn</div><div class="card-title">EVIDENCE — Ring Attention (Liu, Zaharia, Abbeel · arXiv 2310.01889v4, 27 Nov 2023)</div></a>
+<a class="card" href="rope.html"><div class="card-slug">rope</div><div class="card-title">RoPE / RoFormer — Evidence ledger</div></a>
+<a class="card" href="sarathi.html"><div class="card-slug">sarathi</div><div class="card-title">EVIDENCE — Sarathi-Serve (Agrawal, Kedia, Panwar, Mohan, Kwatra, Gulavani, Tumanov, Ramjee · MSR India, Georgia Tech · OSDI 2024 · arXiv 2403.02310v3)</div></a>
+<a class="card" href="scaling-laws.html"><div class="card-slug">scaling-laws</div><div class="card-title">EVIDENCE — Scaling Laws for Neural Language Models (Kaplan, McCandlish et al. · OpenAI, JHU · arXiv 2001.08361, Jan 2020)</div></a>
+<a class="card" href="selfconsistency.html"><div class="card-slug">selfconsistency</div><div class="card-title">EVIDENCE — Self-Consistency Improves Chain of Thought Reasoning (Wang, Wei, Schuurmans, Le, Chi, Narang, Chowdhery, Zhou · Google Research, Brain Team · ICLR 2023)</div></a>
+<a class="card" href="selfrefine.html"><div class="card-slug">selfrefine</div><div class="card-title">EVIDENCE — Self-Refine: Iterative Refinement with Self-Feedback</div></a>
+<a class="card" href="sglang.html"><div class="card-slug">sglang</div><div class="card-title">Evidence ledger: SGLang (arXiv 2312.07104v2)</div></a>
+<a class="card" href="smoothquant.html"><div class="card-slug">smoothquant</div><div class="card-title">EVIDENCE — SmoothQuant (Xiao, Lin, Seznec, Wu, Demouth, Han · ICML 2023 · arXiv 2211.10438v7)</div></a>
+<a class="card" href="snapkv.html"><div class="card-slug">snapkv</div><div class="card-title">SnapKV explainer: evidence ledger</div></a>
+<a class="card" href="sparks.html"><div class="card-slug">sparks</div><div class="card-title">EVIDENCE — Sparks of Artificial General Intelligence: Early experiments with GPT-4</div></a>
+<a class="card" href="specdec.html"><div class="card-slug">specdec</div><div class="card-title">Evidence ledger: Speculative Decoding</div></a>
+<a class="card" href="spinquant.html"><div class="card-slug">spinquant</div><div class="card-title">SpinQuant explainer: evidence ledger</div></a>
+<a class="card" href="splitwise.html"><div class="card-slug">splitwise</div><div class="card-title">EVIDENCE — Splitwise (Patel, Choukse, Zhang, Shah, Goiri, Maleki, Bianchini · UW, Microsoft · arXiv 2311.18677v2)</div></a>
+<a class="card" href="star.html"><div class="card-slug">star</div><div class="card-title">EVIDENCE — STaR: Self-Taught Reasoner, Bootstrapping Reasoning With Reasoning</div></a>
+<a class="card" href="streamingllm.html"><div class="card-slug">streamingllm</div><div class="card-title">StreamingLLM — Evidence ledger</div></a>
+<a class="card" href="switch.html"><div class="card-slug">switch</div><div class="card-title">Evidence ledger: Switch Transformer</div></a>
+<a class="card" href="tinystories.html"><div class="card-slug">tinystories</div><div class="card-title">TinyStories episode — evidence</div></a>
+<a class="card" href="toolformer.html"><div class="card-slug">toolformer</div><div class="card-title">EVIDENCE — Toolformer: Language Models Can Teach Themselves to Use Tools</div></a>
+<a class="card" href="tot.html"><div class="card-slug">tot</div><div class="card-title">EVIDENCE — Tree of Thoughts: Deliberate Problem Solving with Large Language Models</div></a>
+<a class="card" href="ulysses.html"><div class="card-slug">ulysses</div><div class="card-title">EVIDENCE — DeepSpeed-Ulysses (Jacobs et al. · arXiv 2309.14509v2, 4 Oct 2023)</div></a>
+<a class="card" href="voyager.html"><div class="card-slug">voyager</div><div class="card-title">EVIDENCE — Voyager: An Open-Ended Embodied Agent with Large Language Models</div></a>
+<a class="card" href="word2vec.html"><div class="card-slug">word2vec</div><div class="card-title">EVIDENCE: Efficient Estimation of Word Representations in Vector Space</div></a>
+<a class="card" href="yarn.html"><div class="card-slug">yarn</div><div class="card-title">YaRN — Evidence ledger</div></a>
+<a class="card" href="zero.html"><div class="card-slug">zero</div><div class="card-title">ZeRO explainer: evidence ledger</div></a>
+<a class="card" href="zeroshotcot.html"><div class="card-slug">zeroshotcot</div><div class="card-title">EVIDENCE — Large Language Models are Zero-Shot Reasoners (Zero-shot-CoT)</div></a>
+    </div>
+  </div>
+</body>
+</html>

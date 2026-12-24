@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence ledger: DeepSeek-V2 (arXiv 2405.04434v5) · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">dsv2</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Evidence ledger: DeepSeek-V2 (arXiv 2405.04434v5)</h1>
+    </div>
+    <article class="content">
+      <p>Source: DeepSeek-AI, &quot;DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model&quot;, <a href="https://arxiv.org/abs/2405.04434" target="_blank" rel="noopener">https://arxiv.org/abs/2405.04434</a> (local copy <code>source/dsv2.pdf</code>, text <code>source/flat.txt</code>).</p>
+<div class="table-wrap"><table><thead><tr>
+<th>#</th>
+<th>Claim on screen / in narration</th>
+<th>Source</th>
+<th>Kind</th>
+</tr></thead><tbody>
+<tr>
+<td>E1</td>
+<td>236B total params, 21B active per token, 128K context</td>
+<td>Abstract, Sec. 1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>Pretrained on 8.1T tokens</td>
+<td>Abstract, Sec. 3.1.2</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E3</td>
+<td>MHA caches 2·n_h·d_h·l elements per token</td>
+<td>Sec. 2.1.1, Table 1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E4</td>
+<td>n_h = 128, d_h = 128, 60 layers, hidden 5120, d_c = 512, d_c&#x27; = 1536, d_h^R = 64</td>
+<td>Sec. 3.1.2</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E5</td>
+<td>MHA per layer at V2 shapes = 2×128×128 = 32,768; MLA = 512 + 64 = 576; ratio 56.9 ≈ 57×</td>
+<td>derived from E3, E4</td>
+<td>our arithmetic</td>
+</tr>
+<tr>
+<td>E6</td>
+<td>MHA at V2 shapes: 1,966,080 numbers/token ≈ 3.9 MB BF16; × 131,072 tokens ≈ 515 GB</td>
+<td>derived from E4</td>
+<td>our arithmetic, hypothetical model</td>
+</tr>
+<tr>
+<td>E7</td>
+<td>GQA/MQA lose quality: 7B dense, 1.33T tokens, MMLU MHA 45.2 / GQA-8 41.2 / MQA 37.9</td>
+<td>App. D.1, Table 8</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E8</td>
+<td>Latent c_KV = W_DKV h; k = W_UK c; v = W_UV c; only c cached</td>
+<td>Sec. 2.1.2, Eq. 9–11</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E9</td>
+<td>W_UK absorbed into W_Q, W_UV into W_O at inference</td>
+<td>Sec. 2.1.2</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E10</td>
+<td>RoPE incompatible with low-rank compression; position-dependent matrix sits between W_Q and W_UK</td>
+<td>Sec. 2.1.3</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E11</td>
+<td>Decoupled RoPE: per-head rotary queries + one shared 64-dim rotary key, cached; cache = (d_c + d_h^R)·l</td>
+<td>Sec. 2.1.3, Eq. 14–18</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E12</td>
+<td>Equals GQA with 2.25 groups; stronger than MHA</td>
+<td>Sec. 2.1.4, Table 1</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E13</td>
+<td>Large MoE (~250B, 420B tokens): KV 860.2K vs 34.6K (4%); MMLU 57.5 vs 59.0; BBH 46.6 vs 50.7</td>
+<td>App. D.2, Table 9</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E14</td>
+<td>Small MoE (~16B): 14% of cache; MLA higher on 3 of 4 (C-Eval 51.6 vs 50.9 lower)</td>
+<td>Table 9</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E15</td>
+<td>2 shared + 160 routed experts, 6 active, expert hidden 1536; all FFNs except the first are MoE</td>
+<td>Sec. 3.1.2</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E16</td>
+<td>Device-limited routing, D = 8, M = 3, ≈ unrestricted top-K for M ≥ 3</td>
+<td>Sec. 2.2.2, 3.1.2</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E17</td>
+<td>Three balance losses, α1 = 0.003, α2 = 0.05, α3 = 0.02</td>
+<td>Sec. 2.2.3, 3.1.2</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E18</td>
+<td>Training: 300.6K vs 172.8K GPU-hours per trillion tokens on H800, −42.5%</td>
+<td>Sec. 3.2.3</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E19</td>
+<td>KV −93.3% vs DeepSeek 67B; deployed with FP8 weights and 6-bit KV quantization</td>
+<td>Abstract, Sec. 3.2.3</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E20</td>
+<td>Architecture-only share ≈ −82%: 67B GQA 95 layers × 8 KV heads × 128 × 2 = 194,560 vs 34,560 elements; with 16-bit vs 6-bit bytes = −93.34%, reproduces the paper&#x27;s figure</td>
+<td>DeepSeek LLM 67B config (DeepSeek-AI 2024, arXiv 2401.02954) + E4</td>
+<td>our reconstruction (assumption stated on screen)</td>
+</tr>
+<tr>
+<td>E21</td>
+<td>&gt;50K tokens/s on one 8×H800 node = 5.76× DeepSeek 67B; prompt &gt;100K tokens/s; 67B ≈ 8.7K derived</td>
+<td>Sec. 3.2.3</td>
+<td>paper; 8.7K derived</td>
+</tr>
+<tr>
+<td>E22</td>
+<td>Table 2 MMLU: V2 78.5, LLaMA 3 70B 78.9, Mixtral 8x22B 77.6, Qwen1.5 72B 77.2, DeepSeek 67B 71.3; MATH 43.6 / 42.2 / 42.5 / 41.4 / 18.7</td>
+<td>Table 2</td>
+<td>paper (internal eval framework)</td>
+</tr>
+<tr>
+<td>E23</td>
+<td>C-Eval 81.7 vs Qwen 83.7; TriviaQA 79.9 vs Mixtral 82.1; HellaSwag 84.2 vs 86.6</td>
+<td>Table 2</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E24</td>
+<td>Chat RL: MT-Bench 8.97, AlpacaEval 2.0 LC 38.9, AlignBench 7.91</td>
+<td>Sec. 1, 4.3</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E25</td>
+<td>YaRN 4K → 128K, applied to the decoupled shared key</td>
+<td>Sec. 3.1.4</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E26</td>
+<td>Data filtering lowers culture-specific MMLU subsets (Humanity-Moral)</td>
+<td>App. E</td>
+<td>paper</td>
+</tr>
+<tr>
+<td>E27</td>
+<td>Mainly Chinese/English data; standard LLM limitations</td>
+<td>Sec. 5</td>
+<td>paper</td>
+</tr>
+</tbody></table></div>
+<p>Schematic content (labelled on screen as such or self-evidently illustrative): token row and KV stacks (ch2), vector cell drawings and head columns (ch3), rotation circle (ch4), expert grid layout and load bars (ch5).</p>
+    </article>
+  </div>
+</body>
+</html>
