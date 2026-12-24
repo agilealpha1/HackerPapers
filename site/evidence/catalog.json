@@ -100,6 +100,11 @@
     "url": "https://agilealpha1.github.io/HackerPapers/evidence/genagents.html"
   },
   {
+    "slug": "generalization",
+    "title": "Evidence",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/generalization.html"
+  },
+  {
     "slug": "gpt3",
     "title": "EVIDENCE — Language Models are Few-Shot Learners (GPT-3)",
     "url": "https://agilealpha1.github.io/HackerPapers/evidence/gpt3.html"
@@ -358,6 +363,11 @@
     "slug": "switch",
     "title": "Evidence ledger: Switch Transformer",
     "url": "https://agilealpha1.github.io/HackerPapers/evidence/switch.html"
+  },
+  {
+    "slug": "textbooks",
+    "title": "Textbooks Are All You Need — evidence",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/textbooks.html"
   },
   {
     "slug": "tinystories",

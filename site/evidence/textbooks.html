@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Textbooks Are All You Need — evidence · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">textbooks</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Textbooks Are All You Need — evidence</h1>
+      <div style="margin-top:16px"><a href="https://github.com/agilealpha1/HackerPapers/tree/main/experiments/textbooks" target="_blank" rel="noopener" style="display:inline-block;background:#172033;border:1px solid #58c4dd;color:#58c4dd;padding:8px 16px;border-radius:10px;text-decoration:none;font-weight:700;font-size:14px">View Experiment Code &amp; Raw Data on GitHub &rarr;</a></div>
+    </div>
+    <article class="content">
+      <p>Paper: Suriya Gunasekar, Yi Zhang, Jyoti Aneja, Caio César Teodoro Mendes, Allie Del Giorno, Sivakanth Gopi, Mojan Javaheripi, Piero Kauffmann, Gustavo de Rosa, Olli Saarikivi, Adil Salim, Shital Shah, Harkirat Singh Behl, Xin Wang, Sébastien Bubeck, Ronen Eldan, Adam Tauman Kalai, Yin Tat Lee, Yuanzhi Li. &quot;Textbooks Are All You Need.&quot; Microsoft Research, arXiv 2306.11644v2, 2023. <a href="https://arxiv.org/abs/2306.11644" target="_blank" rel="noopener">https://arxiv.org/abs/2306.11644</a> Local copy: source/paper/2306.11644.pdf, text in source/paper/p.txt, page images in references/. All paper facts with section numbers: source/NOTES.md.</p>
+<h2>Claims from the paper (by chapter)</h2>
+<ul>
+<li>ch1: StarCoder 15.5B params, 1T tokens, HumanEval 33.6%; phi-1 1.3B, 7B tokens, 50.6% (Table 1, self-reported numbers). &quot;Not a new architecture&quot;: standard decoder transformer (Sec. 2.3).</li>
+<li>ch2: data quality as a new axis, following TinyStories (Eldan and Li, posted about a month earlier) (Sec. 1). Scaling-law curve drawn from Kaplan et al. 2020, eq. 1.3, L = (C / 3.1e8)^-0.050.</li>
+<li>ch3: four problems with web code (not self-contained, boilerplate, logic buried, skewed topics) and the goal &quot;clear, self-contained, instructive, and balanced&quot; (Sec. 2). Code examples from Sec. 2.1.</li>
+<li>ch4: The Stack + StackOverflow, 35M files, 35B tokens; GPT-4 rates ~100k samples for educational value; random forest classifier; ~6B tokens kept. 350M model: 12.19% → 17.68% → 20.12% (Sec. 2.1). Synthetic textbooks under 1B tokens and CodeExercises ~180M tokens (879.5K exercises), both written by GPT-3.5 (Sec. 2.2).</li>
+<li>ch5: phi-1-base 29% after under 4 days on 8 A100s; 50.6% after 7 hours of finetuning (Fig. 2.1, Sec. 2.3). Only WizardCoder (57.3%) above it among open models in Table 1. Pygame and Tkinter examples (Sec. 3).</li>
+<li>ch6: 13-gram overlap: 4 HumanEval matches, all false positives (Sec. 5.1). Pruning by embedding and AST distance; at τ = 0.8 retrained phi-1 45.1% vs StarCoder-Prompted 41.5%; on the 48 non-similar problems StarCoder-Prompted 31.2% vs phi-1 27.1% (Table 3). Table 2: 50 new problems, GPT-4 graded, phi-1 52% vs StarCoder 51%.</li>
+<li>ch8: limits (Sec. 6, Appendix B): Python only, little library knowledge, &quot;performance substantially degrades when there are grammatical mistakes&quot; in the prompt; synthetic data generation not released; quality labels from GPT-4.</li>
+</ul>
+<h2>Our own test (scripts/_colab_humaneval.py → sim/*.json, he_data.py → openfilm/he_data.js)</h2>
+<ul>
+<li>Run: one Colab Tesla T4, Hugging Face transformers, fp16, 24 Dec 2026. Models: microsoft/phi-1 (1,418,270,720 parameters as loaded) and Salesforce/codegen-2B-mono (2,779,356,160).</li>
+<li>Benchmark: openai/openai_humaneval, all 164 tasks. Greedy decoding, one try per task (pass@1), at most 384 new tokens, stop at a new top-level def/class/print/assert/comment. Each completion is run with the task&#x27;s official test in a subprocess (10 s timeout), inside the Colab VM only.</li>
+<li>Typos: for each task, letters inside words of at least 4 letters in the docstring description are swapped with probability 0.3 (seeded per task); the function signature and the examples (from the first &gt;&gt;&gt; or &quot;example&quot; line) are untouched.</li>
+</ul>
+<div class="table-wrap"><table><thead><tr>
+<th>model</th>
+<th>clean prompts</th>
+<th>with typos</th>
+<th>lost to typos</th>
+<th>gained</th>
+</tr></thead><tbody>
+<tr>
+<td>phi-1</td>
+<td>86 / 164 (52.4%)</td>
+<td>72 / 164 (43.9%)</td>
+<td>20</td>
+<td>6</td>
+</tr>
+<tr>
+<td>CodeGen-2B-mono</td>
+<td>41 / 164 (25.0%)</td>
+<td>39 / 164 (23.8%)</td>
+<td>6</td>
+<td>4</td>
+</tr>
+</tbody></table></div>
+<ul>
+<li>Paper: phi-1 50.6% (83/164). Our 86/164 is close; small differences can come from the stop rules and the token limit. CodeGen-Mono 2.7B is not in Table 1; closest listed: CodeGen-Mono-350M 12.8%, 16.1B 29.3%.</li>
+<li>Example shown in ch7: HumanEval/18 (how_many_times), solved with the clean prompt, failed with typos (&quot;Fnid how many tiems a given subtsring ...&quot;).</li>
+<li>Reading: phi-1 stays far ahead, but loses more tasks to typos (−14 net vs −2), in line with the paper&#x27;s own Sec. 6 limitation. One run, one seed for the typos: a small test, not a benchmark.</li>
+</ul>
+<h2>Visuals</h2>
+<ul>
+<li>ch1 Blender hero: 1 block = 1 billion training tokens. 7 books (phi-1, 7B) vs 1,000 blocks (StarCoder, 1T). Heap shape from a seeded sandpile simulation (each block dropped at the centre slides downhill while a neighbour is 2+ lower); blocks fall in deposition order. Book and block have the same volume.</li>
+<li>ch7 Three.js: 164 tiles per model, real per-task pass/fail from sim/*.json; red = passed clean, failed with typos.</li>
+<li>Web companion web/textbooks-anatomy(-light).html: same per-task data, interactive.</li>
+</ul>
+    </article>
+  </div>
+</body>
+</html>

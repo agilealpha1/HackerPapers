@@ -1,0 +1,17 @@
+# HackerPapers Public Experiments
+
+This folder is the **mother directory** for all independent, reproducible experiments, simulations, and raw JSON results behind HackerPapers explainer videos.
+
+Every subfolder is automatically sanitized (zero local paths, zero tokens, zero private repos) and paired with its corresponding dark-mode [Evidence & Fact-Check](https://agilealpha1.github.io/HackerPapers/evidence/) page.
+
+| Paper Folder | Title | Assets | Fact-Check |
+| :--- | :--- | :--- | :--- |
+| [`brainchatgpt`](./brainchatgpt/) | brainchatgpt | 1 scripts · 0 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/brainchatgpt.html) |
+| [`generalization`](./generalization/) | Evidence | 1 scripts · 7 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/generalization.html) |
+| [`learnedindex`](./learnedindex/) | The Case for Learned Index Structures | 1 scripts · 2 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/learnedindex.html) |
+| [`measure-intelligence`](./measure-intelligence/) | On the Measure of Intelligence (Chollet 2019) | 2 scripts · 2 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/measure-intelligence.html) |
+| [`ntm`](./ntm/) | Neural Turing Machines — evidence | 2 scripts · 1 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/ntm.html) |
+| [`resnet`](./resnet/) | Deep Residual Learning for Image Recognition | 2 scripts · 16 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/resnet.html) |
+| [`textbooks`](./textbooks/) | Textbooks Are All You Need — evidence | 1 scripts · 4 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/textbooks.html) |
+| [`tinystories`](./tinystories/) | TinyStories episode — evidence | 1 scripts · 2 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/tinystories.html) |
+| [`word2vec`](./word2vec/) | Efficient Estimation of Word Representations in Vector Space | 4 scripts · 4 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/word2vec.html) |
