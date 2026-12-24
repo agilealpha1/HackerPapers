@@ -120,8 +120,12 @@ mark.q { background: var(--mark); color: var(--mark-ink); padding: 1px 3px; bord
 .ib:hover { border-color: var(--ink-3); color: var(--ink); }
 .ib.video { background: #c00; color: #fff; border-color: #c00; font-weight: 600; }
 .ib.video:hover { background: #a00; color: #fff; border-color: #a00; }
+.ib.short { background: #262933; color: #ffcf56; border-color: #3e4354; font-weight: 600; }
+.ib.short:hover { background: #181b22; color: #ffe08a; border-color: #ffcf56; }
 .btn.video { background: #c00; color: #fff; border-color: #c00; display: inline-flex; align-items: center; gap: 6px; font-weight: 600; }
 .btn.video:hover { background: #a00; color: #fff; border-color: #a00; }
+.btn.short { background: #262933; color: #ffcf56; border-color: #3e4354; display: inline-flex; align-items: center; gap: 6px; font-weight: 600; }
+.btn.short:hover { background: #181b22; color: #ffe08a; border-color: #ffcf56; }
 .ib[aria-pressed="true"] { background: var(--accent); color: var(--surface); border-color: var(--accent); }
 .badge.lasting { color: var(--good); border-color: color-mix(in srgb, var(--good) 40%, transparent); }
 .badge.spike { color: var(--warn); border-color: color-mix(in srgb, var(--warn) 40%, transparent); }
@@ -363,7 +367,10 @@ function links(p) {
 }
 const safeCode = u => /^https:\/\/(github\.com|gitlab\.com)\/[\w.-]+\/[\w.-]+$/.test(u) ? u : null;
 const ytUrl = p => p?.yt && /^[\w-]{11}$/.test(p.yt) ? `https://www.youtube.com/watch?v=${p.yt}` : null;
+const ytShortUrl = p => p?.yt_short && /^[\w-]{11}$/.test(p.yt_short) ? `https://www.youtube.com/shorts/${p.yt_short}` : null;
+const hasAnyVideo = p => !!(ytUrl(p) || ytShortUrl(p));
 const YT_ICO = '<svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>';
+const SHORT_ICO = '<svg viewBox="0 0 24 24" width="13" height="13" fill="currentColor" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg>';
 
 // ---------- routing (#name only)
 const TABS = [
@@ -430,7 +437,8 @@ function entry(p, i) {
         ${p.deb ? '<span class="badge deb" title="Recommended and contested on HN">Debated</span>' : ''}
         ${p.level !== 'intermediate' ? `<span class="badge lvl-${p.level}">${p.level === 'beginner' ? 'Beginner' : 'Advanced'}</span>` : ''}
         <span class="acts">
-          ${ytUrl(p) ? `<a class="ib video" href="${esc(ytUrl(p))}" target="_blank" rel="noopener" title="Watch video explainer on YouTube">${YT_ICO}<span>YouTube</span></a>` : ''}
+          ${ytUrl(p) ? `<a class="ib video" href="${esc(ytUrl(p))}" target="_blank" rel="noopener" title="Watch full 4K deep-dive video on YouTube">${YT_ICO}<span>Long Video</span></a>` : ''}
+          ${ytShortUrl(p) ? `<a class="ib short" href="${esc(ytShortUrl(p))}" target="_blank" rel="noopener" title="Watch quick YouTube Short">${SHORT_ICO}<span>Short</span></a>` : ''}
           ${L.pdf ? `<a class="ib" href="${esc(L.pdf)}" target="_blank" rel="noopener">PDF</a>` : ''}
           <button class="ib" type="button" data-act="save" aria-pressed="${isSaved}">${isSaved ? 'Saved' : 'Save'}</button>
           <button class="ib" type="button" data-act="read" aria-pressed="${isRead}">${isRead ? 'Read' : 'Mark read'}</button>
@@ -440,10 +448,11 @@ function entry(p, i) {
 }
 
 const SORTS = [['best', 'Best'], ['new', 'Newest'], ['recs', 'Most recs'], ['cites', 'Citations']];
-const FILTERS = [['video', 'Has video'], ['code', 'Has code'], ['beginner', 'Beginner'], ['lasting', 'Lasting']];
+const FILTERS = [['longvid', 'Long video'], ['shortvid', 'Short'], ['code', 'Has code'], ['beginner', 'Beginner'], ['lasting', 'Lasting']];
 function applyOpts(items, own) {
   let out = items;
-  if (LOPT.video && own !== 'video') out = out.filter(p => ytUrl(p));
+  if (LOPT.longvid && own !== 'longvid') out = out.filter(p => ytUrl(p));
+  if (LOPT.shortvid && own !== 'shortvid') out = out.filter(p => ytShortUrl(p));
   if (LOPT.code && own !== 'code') out = out.filter(p => p.code);
   if (LOPT.beginner && own !== 'beginner') out = out.filter(p => p.level === 'beginner');
   if (LOPT.lasting && own !== 'lasting') out = out.filter(p => p.lasting === 'lasting');
@@ -618,7 +627,8 @@ async function paperPage(slug) {
     <h1 class="ptitle">${esc(d.title)}</h1>
     ${authors ? `<div class="pauthors">${authors}</div>` : ''}
     <div class="pbar">
-      ${ytUrl(d) ? `<a class="btn video" href="${esc(ytUrl(d))}" target="_blank" rel="noopener">${YT_ICO}<span>Watch on YouTube</span></a>` : ''}
+      ${ytUrl(d) ? `<a class="btn video" href="${esc(ytUrl(d))}" target="_blank" rel="noopener">${YT_ICO}<span>Long Video</span></a>` : ''}
+      ${ytShortUrl(d) ? `<a class="btn short" href="${esc(ytShortUrl(d))}" target="_blank" rel="noopener">${SHORT_ICO}<span>Short</span></a>` : ''}
       ${L.pdf ? `<a class="btn primary" href="${esc(L.pdf)}" target="_blank" rel="noopener">Read the PDF</a>` : ''}
       ${L.page ? `<a class="btn" href="${esc(L.page)}" target="_blank" rel="noopener">${esc(L.label)}</a>` : ''}
       ${code.map(u => `<a class="btn" href="${esc(u)}" target="_blank" rel="noopener">Code${d.code_src === 'hn' ? ' (linked on HN)' : d.code_src === 'author' ? ' (posted by the author)' : d.code_src === 'hf' ? ' (via Hugging Face)' : ''}</a>`).join('')}
@@ -628,7 +638,7 @@ async function paperPage(slug) {
     </div>
     <div class="pgrid">
       <div>
-        ${ytUrl(d) ? `<section class="sec"><h2>Video explainer <span class="muted" style="text-transform:none;letter-spacing:0">· <a href="${esc(ytUrl(d))}" target="_blank" rel="noopener">Watch on YouTube</a> · <a href="https://www.youtube.com/playlist?list=PLfsIRpf6AUP8" target="_blank" rel="noopener">Full 4K Courses</a></span></h2><div class="yt-embed"><iframe src="https://www.youtube.com/embed/${esc(d.yt)}" title="${esc(d.title)} video explainer" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div></section>` : ''}
+        ${hasAnyVideo(d) ? `<section class="sec"><h2>${ytUrl(d) ? '4K Video explainer' : 'Short explainer'} <span class="muted" style="text-transform:none;letter-spacing:0">${ytUrl(d) ? `· <a href="${esc(ytUrl(d))}" target="_blank" rel="noopener">Watch Long Video</a>` : ''}${ytShortUrl(d) ? ` · <a href="${esc(ytShortUrl(d))}" target="_blank" rel="noopener">Watch Short</a>` : ''} · <a href="https://www.youtube.com/playlist?list=PLfsIRpf6AUP8" target="_blank" rel="noopener">Full 4K Courses</a></span></h2><div class="yt-embed"><iframe src="https://www.youtube.com/embed/${esc(d.yt || d.yt_short)}" title="${esc(d.title)} video explainer" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div></section>` : ''}
         ${d.tldr ? `<section class="sec"><h2>TL;DR <span class="muted" style="text-transform:none;letter-spacing:0">(first lines of the abstract)</span></h2><p class="lede">${esc(d.tldr)}</p></section>` : ''}
         ${d.xp ? `<section class="sec"><h2>${d.pick ? 'Editor’s pick' : 'On HN'}</h2><p class="why">${d.pick ? 'HN hasn’t linked this paper yet.' : `HN linked it ${d.n_hn} time${d.n_hn === 1 ? '' : 's'}, below the two-recommender bar for the main feeds.`} It’s here because it’s part of ${(d.paths || []).map(x => `the <a href="#path-${esc(x.id)}">${esc(x.name)}</a> reading path`).join(' and ') || 'a curated reading path'}.</p></section>` : `<section class="sec"><h2>Why HN recommends it</h2>
           <p class="why">${d.pos} HN people recommended it${d.strong ? `, ${d.strong} of them strongly` : ''}, across ${d.months} month${d.months === 1 ? '' : 's'} (${esc(d.first)} to ${esc(d.last)})${topicNames.length ? `. Usually comes up in threads on ${esc(topicNames.slice(0, 2).join(' and ').toLowerCase())}` : ''}.</p>
@@ -736,7 +746,7 @@ function pathPage(id) {
   list = full ? all : all.filter(p => info[p.id]?.core);
   if (pathPage.last !== id + full) { sel = -1; pathPage.last = id + full; }
   const step = p => { const f = info[p.id], hn = f ? (f.hn ? `${f.hn} HN mention${f.hn === 1 ? '' : 's'}${f.people > 1 ? ` by ${f.people} people` : ''}` : 'Not on HN yet') : `${p.pos} HN recs`, why = f?.why || p.why;
-    return `<li data-n="${nOf[p.id]}" data-i="${list.indexOf(p)}" data-id="${esc(p.id)}"${list.indexOf(p) === sel ? ' class="sel"' : ''}><div><h3 class="t"><a href="#paper-${p.slug}">${esc(p.title)}</a>${ytUrl(p) ? ` <a class="ib video" style="vertical-align:middle;margin-left:6px" href="${esc(ytUrl(p))}" target="_blank" rel="noopener" title="Watch video explainer on YouTube">${YT_ICO}<span>YouTube</span></a>` : ''}</h3>
+    return `<li data-n="${nOf[p.id]}" data-i="${list.indexOf(p)}" data-id="${esc(p.id)}"${list.indexOf(p) === sel ? ' class="sel"' : ''}><div><h3 class="t"><a href="#paper-${p.slug}">${esc(p.title)}</a>${ytUrl(p) ? ` <a class="ib video" style="vertical-align:middle;margin-left:6px" href="${esc(ytUrl(p))}" target="_blank" rel="noopener" title="Watch full 4K deep-dive video">${YT_ICO}<span>Long Video</span></a>` : ''}${ytShortUrl(p) ? ` <a class="ib short" style="vertical-align:middle;margin-left:4px" href="${esc(ytShortUrl(p))}" target="_blank" rel="noopener" title="Watch quick YouTube Short">${SHORT_ICO}<span>Short</span></a>` : ''}</h3>
       <div class="meta">${f?.pick ? `<span class="bpick">Editor’s pick</span>` : ''}<span>${esc(p.au)}</span><span>${p.year}</span><span>${hn}</span>${read[p.id] ? '<span class="done">✓ read</span>' : ''}</div>
       ${why ? `<p class="tl">${esc(why)}</p>` : p.q ? `<p class="qline"><mark class="q">“${esc(p.q)}”</mark></p>` : ''}</div></li>`; };
   let body;
@@ -870,7 +880,7 @@ function render() {
         items = P.slice().sort((a, b) => (b.last || '').localeCompare(a.last || '') || (b.score - a.score));
         return renderList(items, { title: t[1], intro: t[2], tabs: true, opts: false });
       }
-      if (t[0] === 'video') items = ALL.filter(p => ytUrl(p)).sort((a, b) => (b.year - a.year) || (b.score - a.score));
+      if (t[0] === 'video') items = ALL.filter(p => hasAnyVideo(p)).sort((a, b) => ((ytUrl(b) ? 1 : 0) - (ytUrl(a) ? 1 : 0)) || (b.year - a.year) || (b.score - a.score));
       if (t[0] === 'classics') items = P.filter(p => p.classic).sort((a, b) => b.base - a.base);
       if (t[0] === 'trending') items = P.filter(p => p.trending).sort((a, b) => b.trend - a.trend);
       if (t[0] === 'code') items = P.filter(p => p.code);

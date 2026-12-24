@@ -1,180 +1,541 @@
 {
-  "arxiv:1706.03762": "https://www.youtube.com/watch?v=C4qyRfgRFvA",
-  "arxiv:2005.14165": "https://www.youtube.com/watch?v=YB6aS_srUrA",
-  "arxiv:2205.14135": "https://www.youtube.com/watch?v=ogI-exP3qrk",
-  "arxiv:1803.03635": "https://www.youtube.com/watch?v=7thRRnjNCUA",
-  "arxiv:2303.12712": "https://www.youtube.com/watch?v=jS7fE0YMar0",
-  "arxiv:2304.03442": "https://www.youtube.com/watch?v=p8o_VwIggEY",
-  "arxiv:2305.18290": "https://www.youtube.com/shorts/p7li7KUUSXA",
-  "arxiv:2411.15124": "https://www.youtube.com/shorts/Mu1Bw_DUx24",
-  "arxiv:2501.12948": "https://www.youtube.com/watch?v=oSEA25rRr7w",
-  "arxiv:2203.02155": "https://www.youtube.com/shorts/TcDo0BTZAaE",
-  "arxiv:2602.11988": "https://www.youtube.com/shorts/b88rpWQxudc",
-  "arxiv:1206.5533": "https://www.youtube.com/watch?v=ig7y231DKD8",
-  "arxiv:1301.3666": "https://www.youtube.com/watch?v=ou6MeWSBoXM",
-  "arxiv:1310.4546": "https://www.youtube.com/watch?v=WiG87F70jjM",
-  "arxiv:1312.6184": "https://www.youtube.com/watch?v=3Ub90dp1Mks",
-  "arxiv:1402.3722": "https://www.youtube.com/watch?v=u9_o7hhDKFA",
-  "arxiv:1404.5997": "https://www.youtube.com/watch?v=o4UKyc9hriA",
-  "arxiv:1412.5567": "https://www.youtube.com/watch?v=8XzxRJDowB4",
-  "arxiv:1412.6572": "https://www.youtube.com/watch?v=YmvRSXH8UC4",
-  "arxiv:1502.01710": "https://www.youtube.com/watch?v=tdzbnbom6vI",
-  "arxiv:1502.01852": "https://www.youtube.com/watch?v=tRhDcn4Sdfs",
-  "arxiv:1502.02766": "https://www.youtube.com/watch?v=4a52MaegUTY",
-  "arxiv:1502.03167": "https://www.youtube.com/watch?v=20VUBspHa2o",
-  "arxiv:1503.01007": "https://www.youtube.com/watch?v=LnQboOxAFjk",
-  "arxiv:1503.03832": "https://www.youtube.com/watch?v=FhmBuqUp_YA",
-  "arxiv:1506.01497": "https://www.youtube.com/watch?v=AjK5lfJy88E",
-  "arxiv:1506.02640": "https://www.youtube.com/watch?v=CiXHbMLN5I8",
-  "arxiv:1506.03340": "https://www.youtube.com/watch?v=IbkZilGw2I0",
-  "arxiv:1508.07909": "https://www.youtube.com/watch?v=pmoZtVPkh_g",
-  "arxiv:1602.01783": "https://www.youtube.com/watch?v=l0_i8CcZB9I",
-  "arxiv:1603.05279": "https://www.youtube.com/watch?v=_AwBxlPRyh4",
-  "arxiv:1603.08155": "https://www.youtube.com/watch?v=rfRuGVwltNo",
-  "arxiv:1603.09382": "https://www.youtube.com/watch?v=gIhqjxzm5po",
-  "arxiv:1604.00289": "https://www.youtube.com/watch?v=UoqmSu3kma4",
-  "arxiv:1604.0731": "https://www.youtube.com/watch?v=_DvdFZ_6tfM",
-  "arxiv:1606.04474": "https://www.youtube.com/watch?v=urfCci0sEXw",
-  "arxiv:1606.07772": "https://www.youtube.com/watch?v=aGpR-xHn-Zk",
-  "arxiv:1607.01759": "https://www.youtube.com/watch?v=mkYJQpt7wwc",
-  "arxiv:1608.06993": "https://www.youtube.com/watch?v=0PJT1Z5s4c8",
-  "arxiv:1609.02943": "https://www.youtube.com/watch?v=V5n7MGFnqW8",
-  "arxiv:1609.03499": "https://www.youtube.com/watch?v=RyBqjT6JqPY",
-  "arxiv:1610.08401": "https://www.youtube.com/watch?v=P_vpDhDPvqI",
-  "arxiv:1611.01578": "https://www.youtube.com/watch?v=9XXfJ2bMSwE",
-  "arxiv:1611.02779": "https://www.youtube.com/watch?v=998--nJL4yQ",
-  "arxiv:1701.08734": "https://www.youtube.com/watch?v=seT3Ry1wpFs",
-  "arxiv:1711.10455": "https://www.youtube.com/watch?v=UlPniOEb_FY",
-  "arxiv:1712.09665": "https://www.youtube.com/watch?v=hj_N7rs6zLk",
-  "arxiv:1712.09913": "https://www.youtube.com/watch?v=qpQKL8KjKQk",
-  "arxiv:1801.04016": "https://www.youtube.com/watch?v=GcT7vSegrQw",
-  "arxiv:1802.03426": "https://www.youtube.com/watch?v=eNN47fTjKiE",
-  "arxiv:1802.07228": "https://www.youtube.com/watch?v=Y4rFU9LX1VY",
-  "arxiv:1803.04585": "https://www.youtube.com/watch?v=HDRf4MurxwY",
-  "arxiv:1806.07366": "https://www.youtube.com/watch?v=2_WE2wn_Ze0",
-  "arxiv:1806.09460": "https://www.youtube.com/watch?v=onGzYpe3uTk",
-  "arxiv:1807.03819": "https://www.youtube.com/watch?v=MsEbsKjeXLE",
-  "arxiv:1809.02942": "https://www.youtube.com/watch?v=zjK4Hr-EEx0",
-  "arxiv:1901.00596": "https://www.youtube.com/watch?v=6TMZHU3ARQo",
-  "arxiv:1904.12320": "https://www.youtube.com/watch?v=OwHmxTEvMgw",
-  "arxiv:1905.11946": "https://www.youtube.com/watch?v=IFsfHt10JSA",
-  "arxiv:1906.05433": "https://www.youtube.com/watch?v=8S7x_lGrD5s",
-  "arxiv:1907.06902": "https://www.youtube.com/watch?v=tk-JSBcDkJU",
-  "arxiv:1912.04958": "https://www.youtube.com/watch?v=JYUq3uy2UV8",
-  "arxiv:2002.04745": "https://www.youtube.com/watch?v=JXB67IbzaWs",
-  "arxiv:2004.10934": "https://www.youtube.com/watch?v=xBYuoEJrH78",
-  "arxiv:2006.04182": "https://www.youtube.com/watch?v=tGM_xo_EF8U",
-  "arxiv:2008.02217": "https://www.youtube.com/watch?v=Rd7wpGYaErk",
-  "arxiv:2010.01709": "https://www.youtube.com/watch?v=s9PJiPHAD2k",
-  "arxiv:2104.12871": "https://www.youtube.com/watch?v=VU4cu5-LdEs",
-  "arxiv:2104.13478": "https://www.youtube.com/watch?v=31gRcKE2T-k",
-  "arxiv:2105.04026": "https://www.youtube.com/watch?v=SoSJ4AGdvLg",
-  "arxiv:2105.05233": "https://www.youtube.com/watch?v=nFWLL7yiZys",
-  "arxiv:2106.09685": "https://www.youtube.com/watch?v=MXph62p8P0M",
-  "arxiv:2112.04035": "https://www.youtube.com/watch?v=IKG9qm0dZc0",
-  "arxiv:2201.03545": "https://www.youtube.com/watch?v=4EJpb904JE8",
-  "arxiv:2204.06974": "https://www.youtube.com/watch?v=lB62qSeTjqg",
-  "arxiv:2206.08896": "https://www.youtube.com/watch?v=V0RN2GPcCiQ",
-  "arxiv:2206.11795": "https://www.youtube.com/watch?v=v8mxWt4oSIc",
-  "arxiv:2207.02098": "https://www.youtube.com/watch?v=nSxmIbfj1G4",
-  "arxiv:2207.05221": "https://www.youtube.com/watch?v=-cKqTRo-SN8",
-  "arxiv:2207.08815": "https://www.youtube.com/watch?v=CGjwpsOU5B8",
-  "arxiv:2208.01066": "https://www.youtube.com/watch?v=dF_wfC4Vo9A",
-  "arxiv:2210.03629": "https://www.youtube.com/watch?v=dPEEL8bsFRg",
-  "arxiv:2211.17192": "https://www.youtube.com/watch?v=mxEmILRyzUY",
-  "arxiv:2212.03827": "https://www.youtube.com/watch?v=F0f4Gy4rmBk",
-  "arxiv:2212.09720": "https://www.youtube.com/watch?v=y4IllB-PmOI",
-  "arxiv:2301.13188": "https://www.youtube.com/watch?v=nN5aR_1B4qw",
-  "arxiv:2302.12173": "https://www.youtube.com/watch?v=xSg4trp9oKs",
-  "arxiv:2302.13971": "https://www.youtube.com/watch?v=gCW2O36R8hk",
-  "arxiv:2302.14045": "https://www.youtube.com/watch?v=3COBCLopHBo",
-  "arxiv:2303.11156": "https://www.youtube.com/watch?v=GdgyGQVHtz4",
-  "arxiv:2303.11366": "https://www.youtube.com/watch?v=zDnmg4Bh4tY",
-  "arxiv:2303.17564": "https://www.youtube.com/watch?v=OGAgXfMrfC8",
-  "arxiv:2303.18223": "https://www.youtube.com/watch?v=wG7crrdIaUs",
-  "arxiv:2305.11206": "https://www.youtube.com/watch?v=cOgjydZ4YEU",
-  "arxiv:2305.13048": "https://www.youtube.com/watch?v=4gbcrI4zC_s",
-  "arxiv:2305.13245": "https://www.youtube.com/watch?v=ZeREkaCuem0",
-  "arxiv:2305.14314": "https://www.youtube.com/watch?v=ha0TlbSYzO8",
-  "arxiv:2305.16264": "https://www.youtube.com/watch?v=1vXisuNM6iY",
-  "arxiv:2306.00978": "https://www.youtube.com/watch?v=IjvZ6s1Bhw0",
-  "arxiv:2307.01850": "https://www.youtube.com/watch?v=kwn5gfBBySg",
-  "arxiv:2307.03172": "https://www.youtube.com/watch?v=j6ajDmOXEu4",
-  "arxiv:2307.08621": "https://www.youtube.com/watch?v=aaNNezVPxA8",
-  "arxiv:2307.08691": "https://www.youtube.com/watch?v=EpUOGBYDbk8",
-  "arxiv:2307.09288": "https://www.youtube.com/watch?v=GyZ2N0SUxcM",
-  "arxiv:2307.11760": "https://www.youtube.com/watch?v=5C7tB_GTsTs",
-  "arxiv:2308.08708": "https://www.youtube.com/watch?v=y1Lm9TNSWyo",
-  "arxiv:2309.06180": "https://www.youtube.com/watch?v=34UKG1f_v6s",
-  "arxiv:2309.16588": "https://www.youtube.com/watch?v=GKHV3XiSR8g",
-  "arxiv:2310.01425": "https://www.youtube.com/watch?v=Qj-JQMY2tXM",
-  "arxiv:2310.02226": "https://www.youtube.com/watch?v=pKU-SORWM3w",
-  "arxiv:2310.06816": "https://www.youtube.com/watch?v=MJDYB3Ny2EA",
-  "arxiv:2310.13548": "https://www.youtube.com/watch?v=u6u4NYBwW4w",
-  "arxiv:2312.11514": "https://www.youtube.com/watch?v=sFA34X-tXwk",
-  "arxiv:2401.03910": "https://www.youtube.com/watch?v=1jVzGV8LFRk",
-  "arxiv:2401.04088": "https://www.youtube.com/watch?v=MU5rA6TR_UQ",
-  "arxiv:2401.05566": "https://www.youtube.com/watch?v=YzrqUZY_oYM",
-  "arxiv:2401.17377": "https://www.youtube.com/watch?v=hxoHHk5qBmo",
-  "arxiv:2402.14873": "https://www.youtube.com/watch?v=rIfBSFiwsag",
-  "arxiv:2403.05440": "https://www.youtube.com/watch?v=4DQnlV1HMNA",
-  "arxiv:2403.09629": "https://www.youtube.com/watch?v=qhpIMs1QxR4",
-  "arxiv:2403.14606": "https://www.youtube.com/watch?v=kcM7JkNkvCM",
-  "arxiv:2404.02258": "https://www.youtube.com/watch?v=nkNqDAkANew",
-  "arxiv:2404.04125": "https://www.youtube.com/watch?v=IAWSYQyxyns",
-  "arxiv:2404.17625": "https://www.youtube.com/watch?v=hUMZRfZkNQU",
-  "arxiv:2406.03372": "https://www.youtube.com/watch?v=Eckir1HjJ_w",
-  "arxiv:2407.08608": "https://www.youtube.com/watch?v=xpJUImc3hG4",
-  "arxiv:2501.09223": "https://www.youtube.com/watch?v=TqLE6vhfLJU",
-  "arxiv:2502.05167": "https://www.youtube.com/watch?v=e3htq9PYsW8",
-  "arxiv:2502.12110": "https://www.youtube.com/watch?v=GxM3S9Q8XSw",
-  "arxiv:2502.17424": "https://www.youtube.com/watch?v=WtzY2iQl8CE",
-  "arxiv:2503.10622": "https://www.youtube.com/watch?v=M_2vQB5ghS0",
-  "arxiv:2503.21934": "https://www.youtube.com/watch?v=4JsKwTPU_ZY",
-  "arxiv:2504.13171": "https://www.youtube.com/watch?v=ACejFVx4dt4",
-  "arxiv:2504.13837": "https://www.youtube.com/watch?v=PVuqDIehESQ",
-  "arxiv:2505.03335": "https://www.youtube.com/watch?v=FE_75OG6q84",
-  "arxiv:2505.06120": "https://www.youtube.com/watch?v=f1D_sDF0GwI",
-  "arxiv:2505.09388": "https://www.youtube.com/watch?v=1ZOJLIGDTZ0",
-  "arxiv:2505.12540": "https://www.youtube.com/watch?v=pj31tT-S48M",
-  "arxiv:2505.23735": "https://www.youtube.com/watch?v=7DMT-cW-1JE",
-  "arxiv:2506.02153": "https://www.youtube.com/watch?v=acGsLxfGp3o",
-  "arxiv:2506.05209": "https://www.youtube.com/watch?v=ByXBDgSzGus",
-  "arxiv:2506.08837": "https://www.youtube.com/watch?v=wjUkyxe9bT4",
-  "arxiv:2506.13131": "https://www.youtube.com/watch?v=GRJArCpGFMI",
-  "arxiv:2506.20057": "https://www.youtube.com/watch?v=T-UNgcnPpUc",
-  "arxiv:2506.21734": "https://www.youtube.com/watch?v=HaHc6X-jn1A",
-  "arxiv:2507.19457": "https://www.youtube.com/watch?v=2dWxvg-VDPM",
-  "arxiv:2508.06471": "https://www.youtube.com/watch?v=N158IGaakD8",
-  "arxiv:2509.04664": "https://www.youtube.com/watch?v=wcKlxXr05ho",
-  "arxiv:2510.01171": "https://www.youtube.com/watch?v=VEQkonBociE",
-  "arxiv:2510.03215": "https://www.youtube.com/watch?v=M25KxE7hQC4",
-  "arxiv:2510.04871": "https://www.youtube.com/watch?v=DR-k_BzNUuI",
-  "arxiv:2510.15511": "https://www.youtube.com/watch?v=aPAjDNKlvME",
-  "arxiv:2510.25741": "https://www.youtube.com/watch?v=RAzyMgt6qxg",
-  "arxiv:2510.26692": "https://www.youtube.com/watch?v=X_EncmTenyc",
-  "arxiv:2511.07885": "https://www.youtube.com/watch?v=wvSeNJoqizg",
-  "arxiv:2512.05117": "https://www.youtube.com/watch?v=hQi5O_m_QEo",
-  "arxiv:2512.1498": "https://www.youtube.com/watch?v=tAN-_XN1LWk",
-  "arxiv:2512.19428": "https://www.youtube.com/watch?v=yxeDpQaqOQ4",
-  "arxiv:2512.24880": "https://www.youtube.com/watch?v=QPhCrptpjzQ",
-  "arxiv:2601.03220": "https://www.youtube.com/watch?v=m7ZwaAlzGTg",
-  "arxiv:2601.20245": "https://www.youtube.com/watch?v=rUKl71mh0-k",
-  "arxiv:2602.10177": "https://www.youtube.com/watch?v=oOvx6zcm2NE",
-  "arxiv:2603.21687": "https://www.youtube.com/watch?v=BTvliLz7FII",
-  "arxiv:2603.24755": "https://www.youtube.com/watch?v=mdKouxMzfa8",
-  "arxiv:2604.01193": "https://www.youtube.com/watch?v=dAjpMx8UMQE",
-  "arxiv:2605.05242": "https://www.youtube.com/watch?v=39JflrxB6OM",
-  "arxiv:2606.00206": "https://www.youtube.com/watch?v=57IkJZrL5r0",
-  "arxiv:2606.16140": "https://www.youtube.com/watch?v=d3fKQKRJh_E",
-  "arxiv:2609.16247": "https://www.youtube.com/watch?v=rhKyKrkNaIk",
-  "arxiv:2610.13928": "https://www.youtube.com/watch?v=Jng29ifBNAo",
-  "arxiv:2610.29162": "https://www.youtube.com/watch?v=INUb8iaOBUg",
-  "arxiv:2401.06066": "https://www.youtube.com/watch?v=iWW_Aj3WroA",
-  "arxiv:2405.04434": "https://www.youtube.com/watch?v=iWW_Aj3WroA",
-  "arxiv:2412.19437": "https://www.youtube.com/watch?v=iWW_Aj3WroA",
-  "arxiv:2502.11089": "https://www.youtube.com/watch?v=iWW_Aj3WroA",
-  "arxiv:2312.07104": "https://www.youtube.com/watch?v=rrXquuIsNyo",
-  "arxiv:2403.02310": "https://www.youtube.com/watch?v=rrXquuIsNyo",
-  "arxiv:2401.09670": "https://www.youtube.com/watch?v=WozJZ8b_Bu8"
+  "arxiv:1706.03762": {
+    "long": "https://www.youtube.com/watch?v=C4qyRfgRFvA"
+  },
+  "arxiv:2005.14165": {
+    "long": "https://www.youtube.com/watch?v=YB6aS_srUrA"
+  },
+  "arxiv:2205.14135": {
+    "long": "https://www.youtube.com/watch?v=ogI-exP3qrk",
+    "short": "https://www.youtube.com/shorts/cEmTFknPf5s"
+  },
+  "arxiv:1803.03635": {
+    "long": "https://www.youtube.com/watch?v=7thRRnjNCUA"
+  },
+  "arxiv:2303.12712": {
+    "long": "https://www.youtube.com/watch?v=jS7fE0YMar0"
+  },
+  "arxiv:2304.03442": {
+    "long": "https://www.youtube.com/watch?v=p8o_VwIggEY"
+  },
+  "arxiv:2305.18290": {
+    "short": "https://www.youtube.com/shorts/p7li7KUUSXA"
+  },
+  "arxiv:2411.15124": {
+    "short": "https://www.youtube.com/shorts/Mu1Bw_DUx24"
+  },
+  "arxiv:2501.12948": {
+    "long": "https://www.youtube.com/watch?v=oSEA25rRr7w"
+  },
+  "arxiv:2203.02155": {
+    "short": "https://www.youtube.com/shorts/TcDo0BTZAaE"
+  },
+  "arxiv:2602.11988": {
+    "short": "https://www.youtube.com/shorts/b88rpWQxudc"
+  },
+  "arxiv:1206.5533": {
+    "short": "https://www.youtube.com/shorts/ig7y231DKD8"
+  },
+  "arxiv:1301.3666": {
+    "short": "https://www.youtube.com/shorts/ou6MeWSBoXM"
+  },
+  "arxiv:1310.4546": {
+    "short": "https://www.youtube.com/shorts/WiG87F70jjM"
+  },
+  "arxiv:1312.6184": {
+    "short": "https://www.youtube.com/shorts/3Ub90dp1Mks"
+  },
+  "arxiv:1402.3722": {
+    "short": "https://www.youtube.com/shorts/u9_o7hhDKFA"
+  },
+  "arxiv:1404.5997": {
+    "short": "https://www.youtube.com/shorts/o4UKyc9hriA"
+  },
+  "arxiv:1412.5567": {
+    "short": "https://www.youtube.com/shorts/8XzxRJDowB4"
+  },
+  "arxiv:1412.6572": {
+    "short": "https://www.youtube.com/shorts/YmvRSXH8UC4"
+  },
+  "arxiv:1502.01710": {
+    "short": "https://www.youtube.com/shorts/tdzbnbom6vI"
+  },
+  "arxiv:1502.01852": {
+    "short": "https://www.youtube.com/shorts/tRhDcn4Sdfs"
+  },
+  "arxiv:1502.02766": {
+    "short": "https://www.youtube.com/shorts/4a52MaegUTY"
+  },
+  "arxiv:1502.03167": {
+    "long": "https://www.youtube.com/watch?v=20VUBspHa2o"
+  },
+  "arxiv:1503.01007": {
+    "short": "https://www.youtube.com/shorts/LnQboOxAFjk"
+  },
+  "arxiv:1503.03832": {
+    "short": "https://www.youtube.com/shorts/FhmBuqUp_YA"
+  },
+  "arxiv:1506.01497": {
+    "short": "https://www.youtube.com/shorts/AjK5lfJy88E"
+  },
+  "arxiv:1506.02640": {
+    "short": "https://www.youtube.com/shorts/CiXHbMLN5I8"
+  },
+  "arxiv:1506.03340": {
+    "short": "https://www.youtube.com/shorts/IbkZilGw2I0"
+  },
+  "arxiv:1508.07909": {
+    "short": "https://www.youtube.com/shorts/pmoZtVPkh_g"
+  },
+  "arxiv:1602.01783": {
+    "short": "https://www.youtube.com/shorts/l0_i8CcZB9I"
+  },
+  "arxiv:1603.05279": {
+    "short": "https://www.youtube.com/shorts/_AwBxlPRyh4"
+  },
+  "arxiv:1603.08155": {
+    "short": "https://www.youtube.com/shorts/rfRuGVwltNo"
+  },
+  "arxiv:1603.09382": {
+    "short": "https://www.youtube.com/shorts/gIhqjxzm5po"
+  },
+  "arxiv:1604.00289": {
+    "short": "https://www.youtube.com/shorts/UoqmSu3kma4"
+  },
+  "arxiv:1604.0731": {
+    "short": "https://www.youtube.com/shorts/_DvdFZ_6tfM"
+  },
+  "arxiv:1606.04474": {
+    "short": "https://www.youtube.com/shorts/urfCci0sEXw"
+  },
+  "arxiv:1606.07772": {
+    "short": "https://www.youtube.com/shorts/aGpR-xHn-Zk"
+  },
+  "arxiv:1607.01759": {
+    "short": "https://www.youtube.com/shorts/mkYJQpt7wwc"
+  },
+  "arxiv:1608.06993": {
+    "short": "https://www.youtube.com/shorts/0PJT1Z5s4c8"
+  },
+  "arxiv:1609.02943": {
+    "short": "https://www.youtube.com/shorts/V5n7MGFnqW8"
+  },
+  "arxiv:1609.03499": {
+    "short": "https://www.youtube.com/shorts/RyBqjT6JqPY"
+  },
+  "arxiv:1610.08401": {
+    "short": "https://www.youtube.com/shorts/P_vpDhDPvqI"
+  },
+  "arxiv:1611.01578": {
+    "short": "https://www.youtube.com/shorts/9XXfJ2bMSwE"
+  },
+  "arxiv:1611.02779": {
+    "short": "https://www.youtube.com/shorts/998--nJL4yQ"
+  },
+  "arxiv:1701.08734": {
+    "short": "https://www.youtube.com/shorts/seT3Ry1wpFs"
+  },
+  "arxiv:1711.10455": {
+    "short": "https://www.youtube.com/shorts/UlPniOEb_FY"
+  },
+  "arxiv:1712.09665": {
+    "short": "https://www.youtube.com/shorts/hj_N7rs6zLk"
+  },
+  "arxiv:1712.09913": {
+    "short": "https://www.youtube.com/shorts/qpQKL8KjKQk"
+  },
+  "arxiv:1801.04016": {
+    "short": "https://www.youtube.com/shorts/GcT7vSegrQw"
+  },
+  "arxiv:1802.03426": {
+    "short": "https://www.youtube.com/shorts/eNN47fTjKiE"
+  },
+  "arxiv:1802.07228": {
+    "short": "https://www.youtube.com/shorts/Y4rFU9LX1VY"
+  },
+  "arxiv:1803.04585": {
+    "short": "https://www.youtube.com/shorts/HDRf4MurxwY"
+  },
+  "arxiv:1806.07366": {
+    "short": "https://www.youtube.com/shorts/2_WE2wn_Ze0"
+  },
+  "arxiv:1806.09460": {
+    "short": "https://www.youtube.com/shorts/onGzYpe3uTk"
+  },
+  "arxiv:1807.03819": {
+    "short": "https://www.youtube.com/shorts/MsEbsKjeXLE"
+  },
+  "arxiv:1809.02942": {
+    "short": "https://www.youtube.com/shorts/zjK4Hr-EEx0"
+  },
+  "arxiv:1901.00596": {
+    "short": "https://www.youtube.com/shorts/6TMZHU3ARQo"
+  },
+  "arxiv:1904.12320": {
+    "short": "https://www.youtube.com/shorts/OwHmxTEvMgw"
+  },
+  "arxiv:1905.11946": {
+    "short": "https://www.youtube.com/shorts/IFsfHt10JSA"
+  },
+  "arxiv:1906.05433": {
+    "short": "https://www.youtube.com/shorts/8S7x_lGrD5s"
+  },
+  "arxiv:1907.06902": {
+    "short": "https://www.youtube.com/shorts/tk-JSBcDkJU"
+  },
+  "arxiv:1912.04958": {
+    "short": "https://www.youtube.com/shorts/JYUq3uy2UV8"
+  },
+  "arxiv:2002.04745": {
+    "long": "https://www.youtube.com/watch?v=JXB67IbzaWs"
+  },
+  "arxiv:2004.10934": {
+    "short": "https://www.youtube.com/shorts/xBYuoEJrH78"
+  },
+  "arxiv:2006.04182": {
+    "short": "https://www.youtube.com/shorts/tGM_xo_EF8U"
+  },
+  "arxiv:2008.02217": {
+    "short": "https://www.youtube.com/shorts/Rd7wpGYaErk"
+  },
+  "arxiv:2010.01709": {
+    "short": "https://www.youtube.com/shorts/s9PJiPHAD2k"
+  },
+  "arxiv:2104.12871": {
+    "short": "https://www.youtube.com/shorts/VU4cu5-LdEs"
+  },
+  "arxiv:2104.13478": {
+    "short": "https://www.youtube.com/shorts/31gRcKE2T-k"
+  },
+  "arxiv:2105.04026": {
+    "short": "https://www.youtube.com/shorts/SoSJ4AGdvLg"
+  },
+  "arxiv:2105.05233": {
+    "short": "https://www.youtube.com/shorts/nFWLL7yiZys"
+  },
+  "arxiv:2106.09685": {
+    "long": "https://www.youtube.com/watch?v=MXph62p8P0M",
+    "short": "https://www.youtube.com/shorts/bimf1wQy9as"
+  },
+  "arxiv:2112.04035": {
+    "short": "https://www.youtube.com/shorts/IKG9qm0dZc0"
+  },
+  "arxiv:2201.03545": {
+    "short": "https://www.youtube.com/shorts/4EJpb904JE8"
+  },
+  "arxiv:2204.06974": {
+    "short": "https://www.youtube.com/shorts/lB62qSeTjqg"
+  },
+  "arxiv:2206.08896": {
+    "short": "https://www.youtube.com/shorts/V0RN2GPcCiQ"
+  },
+  "arxiv:2206.11795": {
+    "short": "https://www.youtube.com/shorts/v8mxWt4oSIc"
+  },
+  "arxiv:2207.02098": {
+    "short": "https://www.youtube.com/shorts/nSxmIbfj1G4"
+  },
+  "arxiv:2207.05221": {
+    "short": "https://www.youtube.com/shorts/-cKqTRo-SN8"
+  },
+  "arxiv:2207.08815": {
+    "short": "https://www.youtube.com/shorts/CGjwpsOU5B8"
+  },
+  "arxiv:2208.01066": {
+    "short": "https://www.youtube.com/shorts/dF_wfC4Vo9A"
+  },
+  "arxiv:2210.03629": {
+    "short": "https://www.youtube.com/shorts/dPEEL8bsFRg"
+  },
+  "arxiv:2211.17192": {
+    "long": "https://www.youtube.com/watch?v=mxEmILRyzUY"
+  },
+  "arxiv:2212.03827": {
+    "short": "https://www.youtube.com/shorts/F0f4Gy4rmBk"
+  },
+  "arxiv:2212.09720": {
+    "short": "https://www.youtube.com/shorts/y4IllB-PmOI"
+  },
+  "arxiv:2301.13188": {
+    "short": "https://www.youtube.com/shorts/nN5aR_1B4qw"
+  },
+  "arxiv:2302.12173": {
+    "short": "https://www.youtube.com/shorts/xSg4trp9oKs"
+  },
+  "arxiv:2302.13971": {
+    "short": "https://www.youtube.com/shorts/gCW2O36R8hk"
+  },
+  "arxiv:2302.14045": {
+    "short": "https://www.youtube.com/shorts/3COBCLopHBo"
+  },
+  "arxiv:2303.11156": {
+    "short": "https://www.youtube.com/shorts/GdgyGQVHtz4"
+  },
+  "arxiv:2303.11366": {
+    "short": "https://www.youtube.com/shorts/zDnmg4Bh4tY"
+  },
+  "arxiv:2303.17564": {
+    "short": "https://www.youtube.com/shorts/OGAgXfMrfC8"
+  },
+  "arxiv:2303.18223": {
+    "short": "https://www.youtube.com/shorts/wG7crrdIaUs"
+  },
+  "arxiv:2305.11206": {
+    "short": "https://www.youtube.com/shorts/cOgjydZ4YEU"
+  },
+  "arxiv:2305.13048": {
+    "short": "https://www.youtube.com/shorts/4gbcrI4zC_s"
+  },
+  "arxiv:2305.13245": {
+    "long": "https://www.youtube.com/watch?v=ZeREkaCuem0"
+  },
+  "arxiv:2305.14314": {
+    "short": "https://www.youtube.com/shorts/ha0TlbSYzO8"
+  },
+  "arxiv:2305.16264": {
+    "short": "https://www.youtube.com/shorts/1vXisuNM6iY"
+  },
+  "arxiv:2306.00978": {
+    "long": "https://www.youtube.com/watch?v=IjvZ6s1Bhw0"
+  },
+  "arxiv:2307.01850": {
+    "short": "https://www.youtube.com/shorts/kwn5gfBBySg"
+  },
+  "arxiv:2307.03172": {
+    "short": "https://www.youtube.com/shorts/j6ajDmOXEu4"
+  },
+  "arxiv:2307.08621": {
+    "short": "https://www.youtube.com/shorts/aaNNezVPxA8"
+  },
+  "arxiv:2307.08691": {
+    "long": "https://www.youtube.com/watch?v=EpUOGBYDbk8"
+  },
+  "arxiv:2307.09288": {
+    "short": "https://www.youtube.com/shorts/GyZ2N0SUxcM"
+  },
+  "arxiv:2307.11760": {
+    "short": "https://www.youtube.com/shorts/5C7tB_GTsTs"
+  },
+  "arxiv:2308.08708": {
+    "short": "https://www.youtube.com/shorts/y1Lm9TNSWyo"
+  },
+  "arxiv:2309.06180": {
+    "long": "https://www.youtube.com/watch?v=34UKG1f_v6s",
+    "short": "https://www.youtube.com/shorts/Z49dFIYJMMM"
+  },
+  "arxiv:2309.16588": {
+    "short": "https://www.youtube.com/shorts/GKHV3XiSR8g"
+  },
+  "arxiv:2310.01425": {
+    "short": "https://www.youtube.com/shorts/Qj-JQMY2tXM"
+  },
+  "arxiv:2310.02226": {
+    "short": "https://www.youtube.com/shorts/pKU-SORWM3w"
+  },
+  "arxiv:2310.06816": {
+    "short": "https://www.youtube.com/shorts/MJDYB3Ny2EA"
+  },
+  "arxiv:2310.13548": {
+    "short": "https://www.youtube.com/shorts/u6u4NYBwW4w"
+  },
+  "arxiv:2312.11514": {
+    "short": "https://www.youtube.com/shorts/sFA34X-tXwk"
+  },
+  "arxiv:2401.03910": {
+    "short": "https://www.youtube.com/shorts/1jVzGV8LFRk"
+  },
+  "arxiv:2401.04088": {
+    "short": "https://www.youtube.com/shorts/MU5rA6TR_UQ"
+  },
+  "arxiv:2401.05566": {
+    "short": "https://www.youtube.com/shorts/YzrqUZY_oYM"
+  },
+  "arxiv:2401.17377": {
+    "short": "https://www.youtube.com/shorts/hxoHHk5qBmo"
+  },
+  "arxiv:2402.14873": {
+    "short": "https://www.youtube.com/shorts/rIfBSFiwsag"
+  },
+  "arxiv:2403.05440": {
+    "short": "https://www.youtube.com/shorts/4DQnlV1HMNA"
+  },
+  "arxiv:2403.09629": {
+    "short": "https://www.youtube.com/shorts/qhpIMs1QxR4"
+  },
+  "arxiv:2403.14606": {
+    "short": "https://www.youtube.com/shorts/kcM7JkNkvCM"
+  },
+  "arxiv:2404.02258": {
+    "short": "https://www.youtube.com/shorts/nkNqDAkANew"
+  },
+  "arxiv:2404.04125": {
+    "short": "https://www.youtube.com/shorts/IAWSYQyxyns"
+  },
+  "arxiv:2404.17625": {
+    "short": "https://www.youtube.com/shorts/hUMZRfZkNQU"
+  },
+  "arxiv:2406.03372": {
+    "short": "https://www.youtube.com/shorts/Eckir1HjJ_w"
+  },
+  "arxiv:2407.08608": {
+    "long": "https://www.youtube.com/watch?v=xpJUImc3hG4"
+  },
+  "arxiv:2501.09223": {
+    "short": "https://www.youtube.com/shorts/TqLE6vhfLJU"
+  },
+  "arxiv:2502.05167": {
+    "short": "https://www.youtube.com/shorts/e3htq9PYsW8"
+  },
+  "arxiv:2502.12110": {
+    "short": "https://www.youtube.com/shorts/GxM3S9Q8XSw"
+  },
+  "arxiv:2502.17424": {
+    "short": "https://www.youtube.com/shorts/WtzY2iQl8CE"
+  },
+  "arxiv:2503.10622": {
+    "long": "https://www.youtube.com/watch?v=M_2vQB5ghS0"
+  },
+  "arxiv:2503.21934": {
+    "short": "https://www.youtube.com/shorts/4JsKwTPU_ZY"
+  },
+  "arxiv:2504.13171": {
+    "short": "https://www.youtube.com/shorts/ACejFVx4dt4"
+  },
+  "arxiv:2504.13837": {
+    "short": "https://www.youtube.com/shorts/PVuqDIehESQ"
+  },
+  "arxiv:2505.03335": {
+    "short": "https://www.youtube.com/shorts/FE_75OG6q84"
+  },
+  "arxiv:2505.06120": {
+    "short": "https://www.youtube.com/shorts/f1D_sDF0GwI"
+  },
+  "arxiv:2505.09388": {
+    "short": "https://www.youtube.com/shorts/1ZOJLIGDTZ0"
+  },
+  "arxiv:2505.12540": {
+    "short": "https://www.youtube.com/shorts/pj31tT-S48M"
+  },
+  "arxiv:2505.23735": {
+    "short": "https://www.youtube.com/shorts/7DMT-cW-1JE"
+  },
+  "arxiv:2506.02153": {
+    "short": "https://www.youtube.com/shorts/acGsLxfGp3o"
+  },
+  "arxiv:2506.05209": {
+    "short": "https://www.youtube.com/shorts/ByXBDgSzGus"
+  },
+  "arxiv:2506.08837": {
+    "short": "https://www.youtube.com/shorts/wjUkyxe9bT4"
+  },
+  "arxiv:2506.13131": {
+    "short": "https://www.youtube.com/shorts/GRJArCpGFMI"
+  },
+  "arxiv:2506.20057": {
+    "short": "https://www.youtube.com/shorts/T-UNgcnPpUc"
+  },
+  "arxiv:2506.21734": {
+    "short": "https://www.youtube.com/shorts/HaHc6X-jn1A"
+  },
+  "arxiv:2507.19457": {
+    "short": "https://www.youtube.com/shorts/2dWxvg-VDPM"
+  },
+  "arxiv:2508.06471": {
+    "short": "https://www.youtube.com/shorts/N158IGaakD8"
+  },
+  "arxiv:2509.04664": {
+    "short": "https://www.youtube.com/shorts/wcKlxXr05ho"
+  },
+  "arxiv:2510.01171": {
+    "short": "https://www.youtube.com/shorts/VEQkonBociE"
+  },
+  "arxiv:2510.03215": {
+    "short": "https://www.youtube.com/shorts/M25KxE7hQC4"
+  },
+  "arxiv:2510.04871": {
+    "short": "https://www.youtube.com/shorts/DR-k_BzNUuI"
+  },
+  "arxiv:2510.15511": {
+    "short": "https://www.youtube.com/shorts/aPAjDNKlvME"
+  },
+  "arxiv:2510.25741": {
+    "short": "https://www.youtube.com/shorts/RAzyMgt6qxg"
+  },
+  "arxiv:2510.26692": {
+    "short": "https://www.youtube.com/shorts/X_EncmTenyc"
+  },
+  "arxiv:2511.07885": {
+    "short": "https://www.youtube.com/shorts/wvSeNJoqizg"
+  },
+  "arxiv:2512.05117": {
+    "short": "https://www.youtube.com/shorts/hQi5O_m_QEo"
+  },
+  "arxiv:2512.1498": {
+    "short": "https://www.youtube.com/shorts/tAN-_XN1LWk"
+  },
+  "arxiv:2512.19428": {
+    "short": "https://www.youtube.com/shorts/yxeDpQaqOQ4"
+  },
+  "arxiv:2512.24880": {
+    "short": "https://www.youtube.com/shorts/QPhCrptpjzQ"
+  },
+  "arxiv:2601.03220": {
+    "short": "https://www.youtube.com/shorts/m7ZwaAlzGTg"
+  },
+  "arxiv:2601.20245": {
+    "short": "https://www.youtube.com/shorts/rUKl71mh0-k"
+  },
+  "arxiv:2602.10177": {
+    "short": "https://www.youtube.com/shorts/oOvx6zcm2NE"
+  },
+  "arxiv:2603.21687": {
+    "short": "https://www.youtube.com/shorts/BTvliLz7FII"
+  },
+  "arxiv:2603.24755": {
+    "short": "https://www.youtube.com/shorts/mdKouxMzfa8"
+  },
+  "arxiv:2604.01193": {
+    "short": "https://www.youtube.com/shorts/dAjpMx8UMQE"
+  },
+  "arxiv:2605.05242": {
+    "short": "https://www.youtube.com/shorts/39JflrxB6OM"
+  },
+  "arxiv:2606.00206": {
+    "short": "https://www.youtube.com/shorts/57IkJZrL5r0"
+  },
+  "arxiv:2606.16140": {
+    "short": "https://www.youtube.com/shorts/d3fKQKRJh_E"
+  },
+  "arxiv:2609.16247": {
+    "short": "https://www.youtube.com/shorts/rhKyKrkNaIk"
+  },
+  "arxiv:2610.13928": {
+    "short": "https://www.youtube.com/shorts/Jng29ifBNAo"
+  },
+  "arxiv:2610.29162": {
+    "short": "https://www.youtube.com/shorts/INUb8iaOBUg"
+  },
+  "arxiv:2401.06066": {
+    "long": "https://www.youtube.com/watch?v=iWW_Aj3WroA"
+  },
+  "arxiv:2405.04434": {
+    "long": "https://www.youtube.com/watch?v=iWW_Aj3WroA"
+  },
+  "arxiv:2412.19437": {
+    "long": "https://www.youtube.com/watch?v=iWW_Aj3WroA"
+  },
+  "arxiv:2502.11089": {
+    "long": "https://www.youtube.com/watch?v=iWW_Aj3WroA"
+  },
+  "arxiv:2312.07104": {
+    "long": "https://www.youtube.com/watch?v=rrXquuIsNyo",
+    "short": "https://www.youtube.com/shorts/pFV47x5Q6sE"
+  },
+  "arxiv:2403.02310": {
+    "long": "https://www.youtube.com/watch?v=rrXquuIsNyo",
+    "short": "https://www.youtube.com/shorts/pFV47x5Q6sE"
+  },
+  "arxiv:2401.09670": {
+    "long": "https://www.youtube.com/watch?v=WozJZ8b_Bu8"
+  }
 }

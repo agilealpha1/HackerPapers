@@ -321,17 +321,31 @@ CUR_P = os.path.join(ROOT, 'data', 'curated_paths.json')
 CURATED = json.load(open(CUR_P, encoding='utf-8')) if os.path.exists(CUR_P) else []
 CUR_IDS = {s['id'] for c in CURATED for s in c['steps']}
 
-# channel videos per paper (data/paper_videos.json: {"arxiv:1706.03762": "https://www.youtube.com/watch?v=..." or 11-char id})
+# channel videos per paper (data/paper_videos.json: {"arxiv:1706.03762": {"long": "...", "short": "..."} or legacy url/id})
 YT_RE = re.compile(r'(?:youtu\.be/|youtube\.com/(?:watch\?[^"\s]*v=|shorts/|embed/))([A-Za-z0-9_-]{11})|^([A-Za-z0-9_-]{11})$')
 PAPER_YT = {}
+PAPER_YT_SHORT = {}
 _pvp = os.path.join(ROOT, 'data', 'paper_videos.json')
 if os.path.exists(_pvp):
     with open(_pvp, encoding='utf-8') as _f:
         for _k, _v in json.load(_f).items():
             _pid = _k.strip() if ':' in _k else f'arxiv:{_k.strip()}'
-            _m = YT_RE.search(str(_v or '').strip())
-            if _m:
-                PAPER_YT[_pid] = _m.group(1) or _m.group(2)
+            if isinstance(_v, dict):
+                _ml = YT_RE.search(str(_v.get('long') or '').strip())
+                _ms = YT_RE.search(str(_v.get('short') or '').strip())
+                if _ml:
+                    PAPER_YT[_pid] = _ml.group(1) or _ml.group(2)
+                if _ms:
+                    PAPER_YT_SHORT[_pid] = _ms.group(1) or _ms.group(2)
+            else:
+                _s = str(_v or '').strip()
+                _m = YT_RE.search(_s)
+                if _m:
+                    _vid = _m.group(1) or _m.group(2)
+                    if '/shorts/' in _s:
+                        PAPER_YT_SHORT[_pid] = _vid
+                    else:
+                        PAPER_YT[_pid] = _vid
 
 # ---------------------------------------------------------------- per-paper records
 papers = []
@@ -701,11 +715,15 @@ index = []
 for p in papers:
     if p['id'] in PAPER_YT:
         p['yt'] = PAPER_YT[p['id']]
+    if p['id'] in PAPER_YT_SHORT:
+        p['yt_short'] = PAPER_YT_SHORT[p['id']]
     r = {k: p[k] for k in light_keys}
     r['au'] = (p['authors'][0] + (' et al.' if p['n_authors'] > 1 else '')) if p['authors'] else ''
     r['code'] = bool(p['code'])
     if p.get('yt'):
         r['yt'] = p['yt']
+    if p.get('yt_short'):
+        r['yt_short'] = p['yt_short']
     r['q'] = p['quote']['text'] if p['quote'] else ''
     if p['quote'] and p['quote'].get('why'):
         r['why'] = p['quote']['why']
