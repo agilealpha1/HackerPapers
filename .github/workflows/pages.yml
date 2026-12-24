@@ -98,6 +98,7 @@ jobs:
           python pipeline/export_open_data.py
           python pipeline/make_static.py --out site_dist
           if [ -d site/labs ]; then cp -r site/labs site_dist/labs; fi
+          if [ -d site/evidence ]; then cp -r site/evidence site_dist/evidence; fi
           touch site_dist/.nojekyll
 
       - name: Upload Pages artifact
