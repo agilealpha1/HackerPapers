@@ -210,6 +210,11 @@
     "url": "https://agilealpha1.github.io/HackerPapers/evidence/nsa.html"
   },
   {
+    "slug": "ntm",
+    "title": "Neural Turing Machines — evidence",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/ntm.html"
+  },
+  {
     "slug": "omniquant",
     "title": "OmniQuant explainer: evidence ledger",
     "url": "https://agilealpha1.github.io/HackerPapers/evidence/omniquant.html"

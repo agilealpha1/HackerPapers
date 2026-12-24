@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Neural Turing Machines — evidence · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">ntm</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Neural Turing Machines — evidence</h1>
+      
+    </div>
+    <article class="content">
+      <p>Paper: Alex Graves, Greg Wayne, Ivo Danihelka. &quot;Neural Turing Machines.&quot; Google DeepMind, arXiv 1410.5401v2, 10 Dec 2014. <a href="https://arxiv.org/abs/1410.5401" target="_blank" rel="noopener">https://arxiv.org/abs/1410.5401</a> Local copy: source/paper/1410.5401.pdf, text in source/paper/p.txt, page images in references/.</p>
+<h2>Claims from the paper (by chapter)</h2>
+<ul>
+<li>ch1: copy task trained on lengths up to 20; NTM copies length 120 with a few local errors and one duplicated vector; LSTM &quot;rapidly degrades beyond length 20&quot; (Sec. 4.1, Figs. 4–5).</li>
+<li>ch2: three mechanisms of programs (Sec. 1, after Von Neumann 1945); ML &quot;largely neglected&quot; flow control and external memory (Sec. 1); 3 and 4 in registers added to make 7 (Sec. 1, Minsky 1967); RNNs Turing-complete (Siegelmann and Sontag 1995); quote &quot;what is possible in principle is not always what is simple in practice&quot; (Sec. 1); Turing&#x27;s tape analogy (Sec. 1).</li>
+<li>ch3: controller + memory matrix, read and write heads (Sec. 3, Fig. 1); memory 128 × 20 in all experiments (Tables 1–2); controller ≈ CPU, memory ≈ RAM, LSTM hidden state ≈ registers (Sec. 3.4).</li>
+<li>ch4: weightings sum to 1 (eq. 1); read = weighted sum (eq. 2); write = erase then add, inspired by LSTM gates (eqs. 3–4); &quot;blurry&quot; operations make it differentiable (Sec. 3).</li>
+<li>ch5: content addressing with cosine similarity and key strength (eqs. 5–6); interpolation gate (eq. 7); circular shift (eq. 8) with the 0.1/0.8/0.1 blur example; sharpening with γ ≥ 1 (eq. 9); &quot;without the focus-sharpening mechanism ... the weightings would probably lose precision over time&quot; (Sec. 4.1).</li>
+<li>ch6: copy task setup (8-bit vectors, length 1–20, delimiter, no input during answer); NTM learns much faster (Fig. 3); learned routine pseudocode (Sec. 4.1); &quot;create and iterate through arrays&quot;; parameter counts 17,162 (NTM feedforward) and 1,352,969 (LSTM 3 × 256) (Tables 1, 3); memory limit 128 locations (footnote 2).</li>
+<li>ch8: &quot;preliminary&quot; (abstract, Sec. 4); repeat copy cannot predict the end marker beyond the eleventh repeat (Fig. 8).</li>
+</ul>
+<h2>Outside sources</h2>
+<ul>
+<li>Collier and Beel 2018, &quot;Implementing Neural Turing Machines&quot;, arXiv 1807.08518: abstract says open-source NTM implementations &quot;are unstable during training and/or fail to replicate the reported performance of NTMs&quot;; constant small memory initialisation converges about 2× faster. We used constant 1e-6 memory initialisation following this.</li>
+<li>Graves et al. 2016, &quot;Hybrid computing using a neural network with dynamic external memory&quot;, Nature 538 (the Differentiable Neural Computer), by DeepMind including Graves and Wayne.</li>
+</ul>
+<h2>Our own test (scripts/_colab_ntm.py → sim/ntm.json)</h2>
+<ul>
+<li>Run: one Colab Tesla T4, PyTorch, batch 32, Adam lr 1e-3, gradient values clipped to ±10 (paper: RMSProp; we changed the optimiser). Started 24 Dec 2026.</li>
+<li>Task: as in Sec. 4.1. Random 8-bit vectors, length 1–20 (uniform), then a delimiter step, then no input while the network answers. Loss: cross-entropy on the answer, in bits per list.</li>
+<li>NTM (our implementation of Secs. 3.1–3.3): LSTM controller with 100 units, memory 128 × 20 initialised to the constant 1e-6 (after Collier and Beel 2018), one read head and one write head, shifts −1/0/+1, sharpening γ = 1 + softplus. 62,880 parameters. (Paper&#x27;s NTM-LSTM for copy: 67,561.)</li>
+<li>LSTM baseline: 3 stacked layers of 256 units, as in the paper&#x27;s Table 3. 1,328,136 parameters (paper: 1,352,969; small differences in bias and output layers).</li>
+<li>Stopping rule: train until the last five logged averages (each over 200 batches) were all below 0.02 bits per list, or until a time budget (NTM 55 min, LSTM 35 min). Both stopped by the error rule: NTM after 396,800 lists (32.3 min), LSTM after 3,219,200 lists (9.5 min). Fewer lists, but more wall time for the NTM: its steps are slower.</li>
+<li>Only one NTM seed was needed (the script would have tried a second seed if the first failed at length 20).</li>
+<li>Test: 200 new random lists per length, outputs rounded at 0.5, wrong bits counted per list.</li>
+</ul>
+<div class="table-wrap"><table><thead><tr>
+<th>length</th>
+<th>NTM wrong bits (perfect lists)</th>
+<th>LSTM wrong bits (perfect lists)</th>
+</tr></thead><tbody>
+<tr>
+<td>10</td>
+<td>0 (100%)</td>
+<td>0 (100%)</td>
+</tr>
+<tr>
+<td>20</td>
+<td>0 (100%)</td>
+<td>0.04 (96%)</td>
+</tr>
+<tr>
+<td>30</td>
+<td>0 (100%)</td>
+<td>40.0 (0%)</td>
+</tr>
+<tr>
+<td>50</td>
+<td>0 (100%)</td>
+<td>131.2 (0%)</td>
+</tr>
+<tr>
+<td>80</td>
+<td>0 (100%)</td>
+<td>257.9 (0%)</td>
+</tr>
+<tr>
+<td>100</td>
+<td>30.5 (87%)</td>
+<td>342.2 (0%)</td>
+</tr>
+<tr>
+<td>120</td>
+<td>83.9 (72.5%)</td>
+<td>425.2 (0%)</td>
+</tr>
+</tbody></table></div>
+<ul>
+<li>Memory trace (one length-20 list): write weights peak at slot t for input step t (weights 0.99–1.0); at the delimiter the read head jumps to slot 0 and then reads slots 0, 1, …, 19 with weights ≥ 0.98; the output matches the input exactly. Before the delimiter the read head drifts weakly (weights 0.2–0.6) over slots 118–127; not shown in the 3D view (window: slots 0–43).</li>
+<li>Caveat: one seed, one GPU, one short task; small reimplementation, not the authors&#x27; code. The failures at 100 and 120 are not explained here.</li>
+</ul>
+<h2>Illustrations (not data)</h2>
+<ul>
+<li>ch3 memory colours: random values. ch4 slot values: random; weights and read/erase/add computed live with eqs. 1–4. ch5: 16 random slots; weights computed live with eqs. 5–9.</li>
+<li>ch6 routine animation: the paper&#x27;s pseudocode played step by step on a random 9-pattern list (not network output).</li>
+<li>ch1 Blender hero: the same routine on seeded random bits (blender/hero.py, openfilm/hero_bits.js); not network output.</li>
+</ul>
+    </article>
+  </div>
+</body>
+</html>
