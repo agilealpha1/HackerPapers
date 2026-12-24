@@ -1,0 +1,7245 @@
+{
+ "training": {
+  "tasks": 400,
+  "solved": 42,
+  "fit_but_wrong": 2,
+  "programs_tried": 310475,
+  "minutes": 0.49,
+  "results": [
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1369,
+    "sec": 0.294,
+    "id": "007bbfb7"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "fill enclosed \u2192 swap colours",
+    "first_fit": "fill enclosed \u2192 swap colours",
+    "tried": 695,
+    "sec": 0.238,
+    "id": "00d62c1b"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1523,
+    "sec": 0.246,
+    "id": "017c7c7b"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1143,
+    "sec": 0.237,
+    "id": "025d127b"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 520,
+    "sec": 0.153,
+    "id": "045e512c"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1100,
+    "sec": 0.236,
+    "id": "0520fde7"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 752,
+    "sec": 0.256,
+    "id": "05269061"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 722,
+    "sec": 0.223,
+    "id": "05f2a901"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 153,
+    "sec": 0.179,
+    "id": "06df4c85"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 356,
+    "sec": 0.192,
+    "id": "08ed6ac7"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 506,
+    "sec": 0.471,
+    "id": "09629e4f"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 976,
+    "sec": 0.27,
+    "id": "0962bcdd"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 182,
+    "sec": 0.083,
+    "id": "0a938d79"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 355,
+    "sec": 0.173,
+    "id": "0b148d64"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 695,
+    "sec": 0.252,
+    "id": "0ca9ddb6"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "swap colours",
+    "first_fit": "swap colours",
+    "tried": 353,
+    "sec": 0.189,
+    "id": "0d3d703e"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 227,
+    "sec": 0.292,
+    "id": "0dfd9992"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 557,
+    "sec": 0.154,
+    "id": "0e206a2e"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 725,
+    "sec": 0.179,
+    "id": "10fcaaa3"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1594,
+    "sec": 0.484,
+    "id": "11852cab"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 72,
+    "sec": 0.113,
+    "id": "1190e5a7"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 710,
+    "sec": 0.253,
+    "id": "137eaa0f"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 650,
+    "sec": 0.216,
+    "id": "150deff5"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 570,
+    "sec": 0.198,
+    "id": "178fcbfb"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 214,
+    "sec": 0.115,
+    "id": "1a07d186"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1202,
+    "sec": 0.487,
+    "id": "1b2d62fb"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1368,
+    "sec": 0.495,
+    "id": "1b60fb0c"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1021,
+    "sec": 0.273,
+    "id": "1bfc4729"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 325,
+    "sec": 0.22,
+    "id": "1c786137"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1057,
+    "sec": 0.339,
+    "id": "1caeab9d"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "crop to content",
+    "first_fit": "crop to content",
+    "tried": 559,
+    "sec": 0.222,
+    "id": "1cf80156"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "gravity down",
+    "first_fit": "gravity down",
+    "tried": 768,
+    "sec": 0.213,
+    "id": "1e0a9b12"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 123,
+    "sec": 0.091,
+    "id": "1e32b0e9"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 843,
+    "sec": 0.323,
+    "id": "1f0c79e5"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1420,
+    "sec": 0.493,
+    "id": "1f642eb9"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "largest object",
+    "first_fit": "largest object",
+    "tried": 136,
+    "sec": 0.396,
+    "id": "1f85a75f"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1242,
+    "sec": 0.414,
+    "id": "1f876c06"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 643,
+    "sec": 0.321,
+    "id": "1fad071e"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "crop to content \u2192 left half \u2192 top half",
+    "first_fit": "crop to content \u2192 left half \u2192 top half",
+    "tried": 1383,
+    "sec": 0.405,
+    "id": "2013d3e2"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1245,
+    "sec": 0.484,
+    "id": "2204b7a8"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1522,
+    "sec": 0.511,
+    "id": "22168020"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 959,
+    "sec": 0.372,
+    "id": "22233c11"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 938,
+    "sec": 0.4,
+    "id": "2281f1f4"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1758,
+    "sec": 0.64,
+    "id": "228f6490"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1357,
+    "sec": 0.444,
+    "id": "22eb0ac0"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 937,
+    "sec": 0.201,
+    "id": "234bbc79"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 560,
+    "sec": 0.191,
+    "id": "23581191"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1093,
+    "sec": 0.578,
+    "id": "239be575"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "smallest object",
+    "first_fit": "smallest object",
+    "tried": 268,
+    "sec": 0.195,
+    "id": "23b5c85d"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 398,
+    "sec": 0.345,
+    "id": "253bf280"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 280,
+    "sec": 0.09,
+    "id": "25d487eb"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 787,
+    "sec": 0.249,
+    "id": "25d8a9c8"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 928,
+    "sec": 0.23,
+    "id": "25ff71a9"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 282,
+    "sec": 0.383,
+    "id": "264363fd"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 52,
+    "sec": 0.045,
+    "id": "272f95fa"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1242,
+    "sec": 0.477,
+    "id": "27a28665"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "crop to content \u2192 tile 2x2 \u2192 top half",
+    "first_fit": "crop to content \u2192 tile 2x2 \u2192 top half",
+    "tried": 1356,
+    "sec": 0.297,
+    "id": "28bf18c6"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1,
+    "sec": 0.002,
+    "id": "28e73c20"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 464,
+    "sec": 0.287,
+    "id": "29623171"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 587,
+    "sec": 0.112,
+    "id": "29c11459"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 673,
+    "sec": 0.559,
+    "id": "29ec7d0e"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1612,
+    "sec": 0.511,
+    "id": "2bcee788"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1484,
+    "sec": 0.473,
+    "id": "2bee17df"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 47,
+    "sec": 0.061,
+    "id": "2c608aff"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 538,
+    "sec": 0.27,
+    "id": "2dc579da"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 334,
+    "sec": 0.119,
+    "id": "2dd70a9a"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 886,
+    "sec": 0.237,
+    "id": "2dee498d"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1515,
+    "sec": 0.564,
+    "id": "31aa019c"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1593,
+    "sec": 0.39,
+    "id": "321b1fc6"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 403,
+    "sec": 0.194,
+    "id": "32597951"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1183,
+    "sec": 0.2,
+    "id": "3345333e"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 901,
+    "sec": 0.38,
+    "id": "3428a4f5"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 939,
+    "sec": 0.269,
+    "id": "3618c87e"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 950,
+    "sec": 0.914,
+    "id": "3631a71a"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 429,
+    "sec": 0.239,
+    "id": "363442ee"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 940,
+    "sec": 0.378,
+    "id": "36d67576"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 466,
+    "sec": 0.213,
+    "id": "36fdfd69"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "rotate 180 \u2192 gravity down \u2192 rotate 180",
+    "first_fit": "rotate 180 \u2192 gravity down \u2192 rotate 180",
+    "tried": 1636,
+    "sec": 0.622,
+    "id": "3906de3d"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1501,
+    "sec": 0.563,
+    "id": "39a8645d"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 129,
+    "sec": 0.235,
+    "id": "39e1d7f9"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 970,
+    "sec": 0.203,
+    "id": "3aa6fb7a"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 461,
+    "sec": 0.107,
+    "id": "3ac3eb23"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "mirror 4 ways",
+    "first_fit": "mirror 4 ways",
+    "tried": 231,
+    "sec": 0.252,
+    "id": "3af2c5a8"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 55,
+    "sec": 0.064,
+    "id": "3bd67248"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 475,
+    "sec": 0.152,
+    "id": "3bdb4ada"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 981,
+    "sec": 0.295,
+    "id": "3befdf3e"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "rotate 180",
+    "first_fit": "rotate 180",
+    "tried": 938,
+    "sec": 0.261,
+    "id": "3c9b0459"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 320,
+    "sec": 0.094,
+    "id": "3de23699"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 827,
+    "sec": 0.364,
+    "id": "3e980e27"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 728,
+    "sec": 0.194,
+    "id": "3eda0437"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 676,
+    "sec": 0.333,
+    "id": "3f7978a0"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 497,
+    "sec": 0.175,
+    "id": "40853293"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1108,
+    "sec": 0.51,
+    "id": "4093f84a"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 195,
+    "sec": 0.295,
+    "id": "41e4d17e"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 454,
+    "sec": 0.185,
+    "id": "4258a5f9"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 124,
+    "sec": 0.148,
+    "id": "4290ef0e"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 299,
+    "sec": 0.112,
+    "id": "42a50994"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 183,
+    "sec": 0.098,
+    "id": "4347f46a"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1699,
+    "sec": 0.544,
+    "id": "444801d8"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 2034,
+    "sec": 0.594,
+    "id": "445eab21"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 337,
+    "sec": 0.106,
+    "id": "447fd412"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1692,
+    "sec": 0.603,
+    "id": "44d8ac46"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1494,
+    "sec": 0.388,
+    "id": "44f52bb0"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1214,
+    "sec": 0.152,
+    "id": "4522001f"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 594,
+    "sec": 0.285,
+    "id": "4612dd53"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 917,
+    "sec": 0.199,
+    "id": "46442a0e"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1103,
+    "sec": 0.315,
+    "id": "469497ad"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1335,
+    "sec": 0.426,
+    "id": "46f33fce"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 506,
+    "sec": 0.223,
+    "id": "47c1f68c"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 350,
+    "sec": 0.547,
+    "id": "484b58aa"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1762,
+    "sec": 0.533,
+    "id": "48d8fb45"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 894,
+    "sec": 0.215,
+    "id": "4938f0c2"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "top half \u2192 mirror down",
+    "first_fit": "top half \u2192 mirror down",
+    "tried": 460,
+    "sec": 0.148,
+    "id": "496994bd"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1061,
+    "sec": 0.231,
+    "id": "49d1d64f"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 366,
+    "sec": 0.137,
+    "id": "4be741c5"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "flip up-down \u2192 mirror down",
+    "first_fit": "flip up-down \u2192 mirror down",
+    "tried": 1389,
+    "sec": 0.315,
+    "id": "4c4377d9"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 950,
+    "sec": 0.356,
+    "id": "4c5c2cf0"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 286,
+    "sec": 0.237,
+    "id": "50846271"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1189,
+    "sec": 0.387,
+    "id": "508bd3b6"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 570,
+    "sec": 0.376,
+    "id": "50cb2852"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 833,
+    "sec": 0.357,
+    "id": "5117e062"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 288,
+    "sec": 0.076,
+    "id": "5168d44c"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 927,
+    "sec": 0.318,
+    "id": "539a4f51"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1135,
+    "sec": 0.385,
+    "id": "53b68214"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 208,
+    "sec": 0.326,
+    "id": "543a7ed5"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 657,
+    "sec": 0.165,
+    "id": "54d82841"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 715,
+    "sec": 0.26,
+    "id": "54d9e175"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 429,
+    "sec": 0.317,
+    "id": "5521c0d9"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "rotate 90 \u2192 smallest object \u2192 scale x3 \u2192 swap colours",
+    "first_fit": "smallest object \u2192 scale x3 \u2192 swap colours",
+    "tried": 1130,
+    "sec": 0.263,
+    "id": "5582e5ca"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 745,
+    "sec": 0.313,
+    "id": "5614dbcf"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 420,
+    "sec": 0.09,
+    "id": "56dc2b01"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 544,
+    "sec": 0.207,
+    "id": "56ff96f3"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 557,
+    "sec": 0.186,
+    "id": "57aa92db"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 472,
+    "sec": 0.287,
+    "id": "5ad4f10b"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1057,
+    "sec": 0.569,
+    "id": "5bd6f4ac"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1204,
+    "sec": 0.427,
+    "id": "5c0a986e"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 76,
+    "sec": 0.078,
+    "id": "5c2c9af4"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 450,
+    "sec": 0.174,
+    "id": "5daaa586"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 759,
+    "sec": 0.219,
+    "id": "60b61512"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "rotate 180",
+    "first_fit": "rotate 180",
+    "tried": 1205,
+    "sec": 0.173,
+    "id": "6150a2bd"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 40,
+    "sec": 0.029,
+    "id": "623ea044"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "mirror 4 ways",
+    "first_fit": "mirror 4 ways",
+    "tried": 1359,
+    "sec": 0.239,
+    "id": "62c24649"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1947,
+    "sec": 0.57,
+    "id": "63613498"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1569,
+    "sec": 0.411,
+    "id": "6430c8c4"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 69,
+    "sec": 0.065,
+    "id": "6455b5f5"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 612,
+    "sec": 0.249,
+    "id": "662c240a"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1002,
+    "sec": 0.266,
+    "id": "67385a82"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 293,
+    "sec": 0.128,
+    "id": "673ef223"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 469,
+    "sec": 0.383,
+    "id": "6773b310"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "flip left-right",
+    "first_fit": "flip left-right",
+    "tried": 743,
+    "sec": 0.266,
+    "id": "67a3c6ac"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 998,
+    "sec": 0.221,
+    "id": "67a423a3"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "mirror 4 ways",
+    "first_fit": "mirror 4 ways",
+    "tried": 894,
+    "sec": 0.266,
+    "id": "67e8384a"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1660,
+    "sec": 0.442,
+    "id": "681b3aeb"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 906,
+    "sec": 0.372,
+    "id": "6855a6e4"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "flip up-down",
+    "first_fit": "flip up-down",
+    "tried": 731,
+    "sec": 0.34,
+    "id": "68b16354"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1097,
+    "sec": 0.386,
+    "id": "694f12f3"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 732,
+    "sec": 0.266,
+    "id": "6a1e5592"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 77,
+    "sec": 0.107,
+    "id": "6aa20dc0"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 276,
+    "sec": 0.166,
+    "id": "6b9890af"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1443,
+    "sec": 0.437,
+    "id": "6c434453"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 345,
+    "sec": 0.092,
+    "id": "6cdd2623"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 592,
+    "sec": 0.33,
+    "id": "6cf79266"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 507,
+    "sec": 0.431,
+    "id": "6d0160f0"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "mirror right",
+    "first_fit": "mirror right",
+    "tried": 1112,
+    "sec": 0.295,
+    "id": "6d0aefbc"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 752,
+    "sec": 0.242,
+    "id": "6d58a25d"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 452,
+    "sec": 0.197,
+    "id": "6d75e8bb"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1042,
+    "sec": 0.305,
+    "id": "6e02f1e3"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1260,
+    "sec": 0.3,
+    "id": "6e19193c"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1397,
+    "sec": 0.457,
+    "id": "6e82a1ae"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 204,
+    "sec": 0.184,
+    "id": "6ecd11f4"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 20,
+    "sec": 0.021,
+    "id": "6f8cd79b"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "mirror down",
+    "first_fit": "mirror down",
+    "tried": 947,
+    "sec": 0.283,
+    "id": "6fa7a44f"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 241,
+    "sec": 0.111,
+    "id": "72322fa7"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1629,
+    "sec": 0.502,
+    "id": "72ca375d"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 204,
+    "sec": 0.261,
+    "id": "73251a56"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 83,
+    "sec": 0.038,
+    "id": "7447852a"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "flip left-right \u2192 crop to content",
+    "first_fit": "flip left-right \u2192 crop to content",
+    "tried": 410,
+    "sec": 0.119,
+    "id": "7468f01a"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 480,
+    "sec": 0.201,
+    "id": "746b3537"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "transpose",
+    "first_fit": "transpose",
+    "tried": 930,
+    "sec": 0.266,
+    "id": "74dd1130"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 2176,
+    "sec": 0.74,
+    "id": "75b8110e"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1346,
+    "sec": 0.32,
+    "id": "760b3cac"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1175,
+    "sec": 0.442,
+    "id": "776ffc46"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1251,
+    "sec": 0.462,
+    "id": "77fdfe62"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 393,
+    "sec": 0.24,
+    "id": "780d0b14"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 159,
+    "sec": 0.361,
+    "id": "7837ac64"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1385,
+    "sec": 0.554,
+    "id": "794b24be"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "fill enclosed \u2192 swap colours",
+    "first_fit": "fill enclosed \u2192 swap colours",
+    "tried": 89,
+    "sec": 0.149,
+    "id": "7b6016b9"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 551,
+    "sec": 0.167,
+    "id": "7b7f7511"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 902,
+    "sec": 0.419,
+    "id": "7c008303"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 990,
+    "sec": 0.357,
+    "id": "7ddcd7ec"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 324,
+    "sec": 0.216,
+    "id": "7df24a62"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 463,
+    "sec": 0.139,
+    "id": "7e0986d6"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 204,
+    "sec": 0.063,
+    "id": "7f4411dc"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1283,
+    "sec": 0.229,
+    "id": "7fe24cdd"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 254,
+    "sec": 0.113,
+    "id": "80af3007"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 696,
+    "sec": 0.333,
+    "id": "810b9b61"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1202,
+    "sec": 0.396,
+    "id": "82819916"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 103,
+    "sec": 0.194,
+    "id": "83302e8f"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 257,
+    "sec": 0.103,
+    "id": "834ec97d"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 490,
+    "sec": 0.264,
+    "id": "8403a5d5"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 961,
+    "sec": 0.473,
+    "id": "846bdb03"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 196,
+    "sec": 0.181,
+    "id": "855e0971"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 149,
+    "sec": 0.125,
+    "id": "85c4e7cd"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 249,
+    "sec": 0.163,
+    "id": "868de0fa"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 263,
+    "sec": 0.298,
+    "id": "8731374e"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 794,
+    "sec": 0.204,
+    "id": "88a10436"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1049,
+    "sec": 0.295,
+    "id": "88a62173"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 274,
+    "sec": 0.258,
+    "id": "890034e9"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 345,
+    "sec": 0.114,
+    "id": "8a004b2b"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "mirror down",
+    "first_fit": "mirror down",
+    "tried": 1348,
+    "sec": 0.196,
+    "id": "8be77c9e"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1307,
+    "sec": 0.179,
+    "id": "8d5021e8"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1305,
+    "sec": 0.389,
+    "id": "8d510a79"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 172,
+    "sec": 0.105,
+    "id": "8e1813be"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 524,
+    "sec": 0.136,
+    "id": "8e5a5113"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 158,
+    "sec": 0.067,
+    "id": "8eb1be9a"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 704,
+    "sec": 0.328,
+    "id": "8efcae92"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 808,
+    "sec": 0.266,
+    "id": "8f2ea7aa"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 153,
+    "sec": 0.173,
+    "id": "90c28cc7"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 555,
+    "sec": 0.302,
+    "id": "90f3ed37"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 423,
+    "sec": 0.139,
+    "id": "913fb3ed"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1319,
+    "sec": 0.25,
+    "id": "91413438"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1052,
+    "sec": 0.28,
+    "id": "91714a58"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "scale x3",
+    "first_fit": "scale x3",
+    "tried": 1218,
+    "sec": 0.162,
+    "id": "9172f3a0"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 698,
+    "sec": 0.376,
+    "id": "928ad970"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1484,
+    "sec": 0.306,
+    "id": "93b581b8"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1005,
+    "sec": 0.535,
+    "id": "941d9a10"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 2497,
+    "sec": 0.498,
+    "id": "94f9d214"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1498,
+    "sec": 0.513,
+    "id": "952a094c"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "keep main colour \u2192 swap colours",
+    "first_fit": "keep main colour \u2192 swap colours",
+    "tried": 839,
+    "sec": 0.259,
+    "id": "9565186b"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 397,
+    "sec": 0.234,
+    "id": "95990924"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 814,
+    "sec": 0.266,
+    "id": "963e52fc"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 798,
+    "sec": 0.207,
+    "id": "97999447"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 289,
+    "sec": 0.171,
+    "id": "97a05b5b"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 367,
+    "sec": 0.138,
+    "id": "98cf29f8"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1435,
+    "sec": 0.391,
+    "id": "995c5fa3"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1573,
+    "sec": 0.425,
+    "id": "99b1bc43"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 734,
+    "sec": 0.215,
+    "id": "99fa7670"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 486,
+    "sec": 0.15,
+    "id": "9aec4887"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 750,
+    "sec": 0.273,
+    "id": "9af7a82c"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 283,
+    "sec": 0.098,
+    "id": "9d9215db"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "transpose",
+    "first_fit": "transpose",
+    "tried": 740,
+    "sec": 0.227,
+    "id": "9dfd6313"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 738,
+    "sec": 0.369,
+    "id": "9ecd008a"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 468,
+    "sec": 0.156,
+    "id": "9edfc990"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 121,
+    "sec": 0.125,
+    "id": "9f236235"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 906,
+    "sec": 0.45,
+    "id": "a1570a43"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 219,
+    "sec": 0.095,
+    "id": "a2fd1cf0"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1982,
+    "sec": 0.871,
+    "id": "a3325580"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 390,
+    "sec": 0.145,
+    "id": "a3df8b1e"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "tile 2x2 \u2192 top half",
+    "first_fit": "tile 2x2 \u2192 top half",
+    "tried": 1408,
+    "sec": 0.269,
+    "id": "a416b8f3"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1380,
+    "sec": 0.334,
+    "id": "a48eeaf7"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "fill enclosed \u2192 swap colours",
+    "first_fit": "fill enclosed \u2192 swap colours",
+    "tried": 536,
+    "sec": 0.229,
+    "id": "a5313dff"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 186,
+    "sec": 0.086,
+    "id": "a5f85a15"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 906,
+    "sec": 0.23,
+    "id": "a61ba2ce"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 379,
+    "sec": 0.203,
+    "id": "a61f2674"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 546,
+    "sec": 0.464,
+    "id": "a64e4611"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 280,
+    "sec": 0.197,
+    "id": "a65b410d"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 599,
+    "sec": 0.708,
+    "id": "a68b268e"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 513,
+    "sec": 0.274,
+    "id": "a699fb00"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 417,
+    "sec": 0.276,
+    "id": "a740d043"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1468,
+    "sec": 0.542,
+    "id": "a78176bb"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 750,
+    "sec": 0.197,
+    "id": "a79310a0"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 971,
+    "sec": 0.227,
+    "id": "a85d4709"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "keep main colour \u2192 crop to content",
+    "first_fit": "keep main colour \u2192 crop to content",
+    "tried": 1005,
+    "sec": 0.23,
+    "id": "a87f7484"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 791,
+    "sec": 0.186,
+    "id": "a8c38be5"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 521,
+    "sec": 0.275,
+    "id": "a8d7556c"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 701,
+    "sec": 0.189,
+    "id": "a9f96cdd"
+   },
+   {
+    "solved": false,
+    "fit_demos": true,
+    "program": null,
+    "first_fit": "swap colours",
+    "tried": 911,
+    "sec": 0.246,
+    "id": "aabf363d"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 476,
+    "sec": 0.242,
+    "id": "aba27056"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1344,
+    "sec": 0.237,
+    "id": "ac0a08a4"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 595,
+    "sec": 0.387,
+    "id": "ae3edfdc"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 930,
+    "sec": 0.569,
+    "id": "ae4f1146"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1050,
+    "sec": 0.298,
+    "id": "aedd82e4"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 968,
+    "sec": 0.38,
+    "id": "af902bf9"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 296,
+    "sec": 0.294,
+    "id": "b0c4d837"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1328,
+    "sec": 0.251,
+    "id": "b190f7f5"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "swap colours",
+    "first_fit": "swap colours",
+    "tried": 1002,
+    "sec": 0.231,
+    "id": "b1948b0a"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1598,
+    "sec": 0.517,
+    "id": "b230c067"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 244,
+    "sec": 0.076,
+    "id": "b27ca6d3"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 90,
+    "sec": 0.101,
+    "id": "b2862040"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 545,
+    "sec": 0.273,
+    "id": "b527c5c6"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 629,
+    "sec": 0.273,
+    "id": "b548a754"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 451,
+    "sec": 0.174,
+    "id": "b60334d2"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1131,
+    "sec": 0.387,
+    "id": "b6afb2da"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 160,
+    "sec": 0.054,
+    "id": "b7249182"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 778,
+    "sec": 0.285,
+    "id": "b775ac94"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 449,
+    "sec": 0.185,
+    "id": "b782dc8a"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 690,
+    "sec": 0.28,
+    "id": "b8825c91"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 378,
+    "sec": 0.15,
+    "id": "b8cdaf2b"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1337,
+    "sec": 0.344,
+    "id": "b91ae062"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 531,
+    "sec": 0.301,
+    "id": "b94a9452"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 284,
+    "sec": 0.141,
+    "id": "b9b7f026"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 68,
+    "sec": 0.044,
+    "id": "ba26e723"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 472,
+    "sec": 0.235,
+    "id": "ba97ae07"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1186,
+    "sec": 0.412,
+    "id": "bb43febb"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 192,
+    "sec": 0.066,
+    "id": "bbc9ae5d"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 935,
+    "sec": 0.356,
+    "id": "bc1d5164"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 556,
+    "sec": 0.15,
+    "id": "bd4472b8"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 750,
+    "sec": 0.287,
+    "id": "bda2d7a6"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1396,
+    "sec": 0.238,
+    "id": "bdad9b1f"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "largest object",
+    "first_fit": "largest object",
+    "tried": 968,
+    "sec": 0.281,
+    "id": "be94b721"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 369,
+    "sec": 0.149,
+    "id": "beb8660c"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1405,
+    "sec": 0.41,
+    "id": "c0f76784"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 201,
+    "sec": 0.137,
+    "id": "c1d99e64"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 899,
+    "sec": 0.225,
+    "id": "c3e719e8"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 773,
+    "sec": 0.381,
+    "id": "c3f564a4"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 190,
+    "sec": 0.102,
+    "id": "c444b776"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "scale x2",
+    "first_fit": "scale x2",
+    "tried": 1229,
+    "sec": 0.254,
+    "id": "c59eb873"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 146,
+    "sec": 0.087,
+    "id": "c8cbb738"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "swap colours",
+    "first_fit": "swap colours",
+    "tried": 750,
+    "sec": 0.211,
+    "id": "c8f0f002"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 591,
+    "sec": 0.602,
+    "id": "c909285e"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "mirror right",
+    "first_fit": "mirror right",
+    "tried": 1172,
+    "sec": 0.191,
+    "id": "c9e6f938"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1387,
+    "sec": 0.402,
+    "id": "c9f8e694"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 59,
+    "sec": 0.04,
+    "id": "caa06a1f"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1351,
+    "sec": 0.44,
+    "id": "cbded52d"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1379,
+    "sec": 0.238,
+    "id": "cce03e0d"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1355,
+    "sec": 0.453,
+    "id": "cdecee7f"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 457,
+    "sec": 0.18,
+    "id": "ce22a75a"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1726,
+    "sec": 0.441,
+    "id": "ce4f8723"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 61,
+    "sec": 0.087,
+    "id": "ce602527"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 309,
+    "sec": 0.166,
+    "id": "ce9e57f2"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1825,
+    "sec": 0.509,
+    "id": "cf98881b"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1125,
+    "sec": 0.194,
+    "id": "d037b0a7"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 251,
+    "sec": 0.141,
+    "id": "d06dbe63"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 103,
+    "sec": 0.08,
+    "id": "d07ae81c"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 578,
+    "sec": 0.126,
+    "id": "d0f5fe59"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1477,
+    "sec": 0.379,
+    "id": "d10ecb37"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1225,
+    "sec": 0.21,
+    "id": "d13f3404"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 161,
+    "sec": 0.099,
+    "id": "d22278a0"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1020,
+    "sec": 0.266,
+    "id": "d23f8c26"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1394,
+    "sec": 0.505,
+    "id": "d2abd087"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 961,
+    "sec": 0.311,
+    "id": "d364b489"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 82,
+    "sec": 0.043,
+    "id": "d406998b"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1450,
+    "sec": 0.509,
+    "id": "d43fd935"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1435,
+    "sec": 0.733,
+    "id": "d4469b4b"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 638,
+    "sec": 0.247,
+    "id": "d4a91cb9"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1026,
+    "sec": 0.312,
+    "id": "d4f3cd78"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "swap colours",
+    "first_fit": "swap colours",
+    "tried": 777,
+    "sec": 0.267,
+    "id": "d511f180"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "fill enclosed \u2192 swap colours",
+    "first_fit": "fill enclosed \u2192 swap colours",
+    "tried": 224,
+    "sec": 0.117,
+    "id": "d5d6de2d"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1265,
+    "sec": 0.236,
+    "id": "d631b094"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 521,
+    "sec": 0.167,
+    "id": "d687bc17"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1464,
+    "sec": 0.558,
+    "id": "d6ad076f"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1345,
+    "sec": 0.472,
+    "id": "d89b689b"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 666,
+    "sec": 0.211,
+    "id": "d8c310e9"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 817,
+    "sec": 0.244,
+    "id": "d90796e8"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1232,
+    "sec": 0.326,
+    "id": "d9f24cd1"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "rotate 90 \u2192 smallest object \u2192 swap colours",
+    "first_fit": "smallest object",
+    "tried": 116,
+    "sec": 0.295,
+    "id": "d9fac9be"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1664,
+    "sec": 0.429,
+    "id": "dae9d2b5"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 233,
+    "sec": 0.118,
+    "id": "db3e9e38"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 102,
+    "sec": 0.108,
+    "id": "db93a21d"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 101,
+    "sec": 0.057,
+    "id": "dbc1a6ce"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 468,
+    "sec": 0.212,
+    "id": "dc0a314f"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 599,
+    "sec": 0.214,
+    "id": "dc1df850"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 627,
+    "sec": 0.285,
+    "id": "dc433765"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1376,
+    "sec": 0.565,
+    "id": "ddf7fa4f"
+   },
+   {
+    "solved": false,
+    "fit_demos": true,
+    "program": null,
+    "first_fit": "smallest object \u2192 swap colours",
+    "tried": 111,
+    "sec": 0.143,
+    "id": "de1cd16c"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1016,
+    "sec": 0.407,
+    "id": "ded97339"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 390,
+    "sec": 0.145,
+    "id": "e179c5f4"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 273,
+    "sec": 0.063,
+    "id": "e21d9049"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 249,
+    "sec": 0.14,
+    "id": "e26a3af2"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1185,
+    "sec": 0.482,
+    "id": "e3497940"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1542,
+    "sec": 0.475,
+    "id": "e40b9e2f"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1109,
+    "sec": 0.556,
+    "id": "e48d4e1a"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1783,
+    "sec": 0.699,
+    "id": "e5062a87"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 401,
+    "sec": 0.089,
+    "id": "e509e548"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1796,
+    "sec": 0.745,
+    "id": "e50d258f"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 180,
+    "sec": 0.163,
+    "id": "e6721834"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 66,
+    "sec": 0.063,
+    "id": "e73095fd"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1548,
+    "sec": 0.456,
+    "id": "e76a88a6"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1332,
+    "sec": 0.595,
+    "id": "e8593010"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 125,
+    "sec": 0.112,
+    "id": "e8dc4411"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 629,
+    "sec": 0.208,
+    "id": "e9614598"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 457,
+    "sec": 0.259,
+    "id": "e98196ab"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 316,
+    "sec": 0.096,
+    "id": "e9afcf9a"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1138,
+    "sec": 0.522,
+    "id": "ea32f347"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 70,
+    "sec": 0.067,
+    "id": "ea786f4a"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 98,
+    "sec": 0.029,
+    "id": "eb281b96"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 52,
+    "sec": 0.111,
+    "id": "eb5a1d5d"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 879,
+    "sec": 0.323,
+    "id": "ec883f72"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 164,
+    "sec": 0.085,
+    "id": "ecdecbb3"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "rotate 270",
+    "first_fit": "rotate 270",
+    "tried": 1279,
+    "sec": 0.261,
+    "id": "ed36ccf7"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1249,
+    "sec": 0.524,
+    "id": "ef135b50"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 205,
+    "sec": 0.078,
+    "id": "f15e1fac"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 315,
+    "sec": 0.211,
+    "id": "f1cefba8"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "crop to content \u2192 scale x2",
+    "first_fit": "crop to content \u2192 scale x2",
+    "tried": 786,
+    "sec": 0.306,
+    "id": "f25fbde4"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "flip up-down \u2192 crop to content \u2192 mirror down",
+    "first_fit": "flip up-down \u2192 crop to content \u2192 mirror down",
+    "tried": 1072,
+    "sec": 0.211,
+    "id": "f25ffba3"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 2018,
+    "sec": 0.553,
+    "id": "f2829549"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 267,
+    "sec": 0.132,
+    "id": "f35d900a"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 661,
+    "sec": 0.144,
+    "id": "f5b8619d"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 834,
+    "sec": 0.307,
+    "id": "f76d97a5"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 698,
+    "sec": 0.407,
+    "id": "f8a8fe49"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 281,
+    "sec": 0.18,
+    "id": "f8b3ba0a"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1362,
+    "sec": 0.429,
+    "id": "f8c80d96"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1730,
+    "sec": 0.412,
+    "id": "f8ff0b80"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1071,
+    "sec": 0.35,
+    "id": "f9012d9b"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1716,
+    "sec": 0.334,
+    "id": "fafffa47"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 348,
+    "sec": 0.134,
+    "id": "fcb5c309"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1668,
+    "sec": 0.463,
+    "id": "fcc82909"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 499,
+    "sec": 0.126,
+    "id": "feca6190"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 791,
+    "sec": 0.599,
+    "id": "ff28f65a"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 913,
+    "sec": 0.457,
+    "id": "ff805c23"
+   }
+  ]
+ },
+ "evaluation": {
+  "tasks": 400,
+  "solved": 6,
+  "fit_but_wrong": 2,
+  "programs_tried": 267784,
+  "minutes": 0.51,
+  "results": [
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1026,
+    "sec": 0.134,
+    "id": "00576224"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1695,
+    "sec": 0.82,
+    "id": "009d5c81"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 155,
+    "sec": 0.106,
+    "id": "00dbd492"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 921,
+    "sec": 0.406,
+    "id": "03560426"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 613,
+    "sec": 0.426,
+    "id": "05a7bcf2"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 466,
+    "sec": 0.257,
+    "id": "0607ce86"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 889,
+    "sec": 0.163,
+    "id": "0692e18c"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 497,
+    "sec": 0.15,
+    "id": "070dd51e"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 479,
+    "sec": 0.218,
+    "id": "08573cc6"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 419,
+    "sec": 0.688,
+    "id": "0934a4d8"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 689,
+    "sec": 0.43,
+    "id": "09c534e7"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 660,
+    "sec": 0.733,
+    "id": "0a1d4ef5"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 421,
+    "sec": 0.216,
+    "id": "0a2355a6"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 232,
+    "sec": 0.142,
+    "id": "0b17323b"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 197,
+    "sec": 0.116,
+    "id": "0bb8deee"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1711,
+    "sec": 0.536,
+    "id": "0becf7df"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "rotate 180 \u2192 mirror 4 ways",
+    "first_fit": "rotate 180 \u2192 mirror 4 ways",
+    "tried": 1191,
+    "sec": 0.255,
+    "id": "0c786b71"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1376,
+    "sec": 0.343,
+    "id": "0c9aba6e"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 175,
+    "sec": 0.142,
+    "id": "0d87d2a6"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 461,
+    "sec": 0.328,
+    "id": "0e671a1a"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 466,
+    "sec": 0.381,
+    "id": "0f63c0b9"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 426,
+    "sec": 0.136,
+    "id": "103eff5b"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 748,
+    "sec": 0.206,
+    "id": "11e1fe23"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 745,
+    "sec": 0.29,
+    "id": "12422b43"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 761,
+    "sec": 0.347,
+    "id": "12997ef3"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1075,
+    "sec": 0.412,
+    "id": "12eac192"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 287,
+    "sec": 0.147,
+    "id": "136b0064"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 152,
+    "sec": 0.105,
+    "id": "13713586"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1028,
+    "sec": 0.516,
+    "id": "137f0df0"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 197,
+    "sec": 0.275,
+    "id": "140c817e"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 397,
+    "sec": 0.213,
+    "id": "14754a24"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 142,
+    "sec": 0.233,
+    "id": "15113be4"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 505,
+    "sec": 0.188,
+    "id": "15663ba9"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 839,
+    "sec": 0.267,
+    "id": "15696249"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 741,
+    "sec": 0.371,
+    "id": "16b78196"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 265,
+    "sec": 0.108,
+    "id": "17b80ad2"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1022,
+    "sec": 0.294,
+    "id": "17cae0c1"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 690,
+    "sec": 0.264,
+    "id": "18419cfa"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 256,
+    "sec": 0.229,
+    "id": "184a9768"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 820,
+    "sec": 0.342,
+    "id": "195ba7dc"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 276,
+    "sec": 0.111,
+    "id": "1990f7a8"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 224,
+    "sec": 0.125,
+    "id": "19bb5feb"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 635,
+    "sec": 0.445,
+    "id": "1a2e2828"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 376,
+    "sec": 0.248,
+    "id": "1a6449f1"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1434,
+    "sec": 0.551,
+    "id": "1acc24af"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 682,
+    "sec": 0.595,
+    "id": "1c02dbbe"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 618,
+    "sec": 0.285,
+    "id": "1c0d0a4b"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 380,
+    "sec": 0.423,
+    "id": "1c56ad9f"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 145,
+    "sec": 0.329,
+    "id": "1d0a4b61"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 428,
+    "sec": 0.114,
+    "id": "1d398264"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 312,
+    "sec": 0.158,
+    "id": "1da012fc"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 730,
+    "sec": 0.449,
+    "id": "1e81d6f9"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 281,
+    "sec": 0.252,
+    "id": "1e97544e"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 266,
+    "sec": 0.189,
+    "id": "2037f2c7"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1068,
+    "sec": 0.185,
+    "id": "2072aba6"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 198,
+    "sec": 0.141,
+    "id": "20818e16"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 177,
+    "sec": 0.079,
+    "id": "20981f0e"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 185,
+    "sec": 0.13,
+    "id": "212895b5"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 319,
+    "sec": 0.164,
+    "id": "21f83797"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 271,
+    "sec": 0.108,
+    "id": "22a4bbc2"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 449,
+    "sec": 0.442,
+    "id": "25094a63"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 150,
+    "sec": 0.116,
+    "id": "2546ccf6"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 389,
+    "sec": 0.158,
+    "id": "256b0a75"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1096,
+    "sec": 0.898,
+    "id": "2685904e"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 776,
+    "sec": 0.345,
+    "id": "2697da3f"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 817,
+    "sec": 0.217,
+    "id": "2753e76c"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 415,
+    "sec": 0.252,
+    "id": "27a77e38"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 983,
+    "sec": 0.28,
+    "id": "27f8ce4f"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 689,
+    "sec": 0.236,
+    "id": "281123b4"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 445,
+    "sec": 0.243,
+    "id": "292dd178"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 524,
+    "sec": 0.25,
+    "id": "29700607"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1035,
+    "sec": 0.296,
+    "id": "2a5f8217"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 297,
+    "sec": 0.104,
+    "id": "2b01abd0"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 294,
+    "sec": 0.301,
+    "id": "2c0b0aff"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1125,
+    "sec": 0.286,
+    "id": "2c737e39"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 114,
+    "sec": 0.168,
+    "id": "2f0c5170"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 846,
+    "sec": 0.279,
+    "id": "310f3251"
+   },
+   {
+    "solved": false,
+    "fit_demos": true,
+    "program": null,
+    "first_fit": "smallest object \u2192 scale x3 \u2192 swap colours",
+    "tried": 1030,
+    "sec": 0.444,
+    "id": "3194b014"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 893,
+    "sec": 0.561,
+    "id": "319f2597"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1472,
+    "sec": 0.573,
+    "id": "31adaf00"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1903,
+    "sec": 0.606,
+    "id": "31d5ba1a"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 502,
+    "sec": 0.212,
+    "id": "32e9702f"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 4,
+    "sec": 0.005,
+    "id": "332efdb3"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 628,
+    "sec": 0.146,
+    "id": "3391f8c0"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 389,
+    "sec": 0.184,
+    "id": "33b52de3"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 319,
+    "sec": 0.253,
+    "id": "3490cc26"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1210,
+    "sec": 0.476,
+    "id": "34b99a2b"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 878,
+    "sec": 0.404,
+    "id": "351d6448"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 499,
+    "sec": 0.191,
+    "id": "358ba94e"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 329,
+    "sec": 0.15,
+    "id": "37d3e8b2"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 128,
+    "sec": 0.097,
+    "id": "3979b1a8"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 110,
+    "sec": 0.113,
+    "id": "3a301edc"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 880,
+    "sec": 0.454,
+    "id": "3b4c2228"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1941,
+    "sec": 0.679,
+    "id": "3d31c5b3"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 682,
+    "sec": 0.555,
+    "id": "3ed85e70"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 154,
+    "sec": 0.12,
+    "id": "3ee1011a"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 122,
+    "sec": 0.037,
+    "id": "3f23242b"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 321,
+    "sec": 0.386,
+    "id": "40f6cd08"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 722,
+    "sec": 0.304,
+    "id": "414297c0"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 480,
+    "sec": 0.319,
+    "id": "423a55dc"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 493,
+    "sec": 0.281,
+    "id": "42918530"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 167,
+    "sec": 0.101,
+    "id": "42a15761"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 376,
+    "sec": 0.17,
+    "id": "4364c1c4"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 304,
+    "sec": 0.121,
+    "id": "456873bc"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 795,
+    "sec": 0.254,
+    "id": "45737921"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 173,
+    "sec": 0.066,
+    "id": "45bbe264"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 894,
+    "sec": 0.435,
+    "id": "477d2879"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 462,
+    "sec": 0.691,
+    "id": "47996f11"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 926,
+    "sec": 0.197,
+    "id": "48131b3c"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 980,
+    "sec": 0.573,
+    "id": "4852f2fa"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 992,
+    "sec": 0.376,
+    "id": "48f8583b"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 735,
+    "sec": 1.008,
+    "id": "4aab4007"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1892,
+    "sec": 0.667,
+    "id": "4acc7107"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 439,
+    "sec": 0.221,
+    "id": "4b6b68e5"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 793,
+    "sec": 0.674,
+    "id": "4c177718"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 2127,
+    "sec": 0.404,
+    "id": "4cd1b7b2"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 439,
+    "sec": 0.187,
+    "id": "4e45f183"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1380,
+    "sec": 0.456,
+    "id": "4e469f39"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 620,
+    "sec": 0.269,
+    "id": "4f537728"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 140,
+    "sec": 0.227,
+    "id": "4ff4c9da"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 859,
+    "sec": 0.472,
+    "id": "505fff84"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1316,
+    "sec": 0.465,
+    "id": "506d28a5"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 77,
+    "sec": 0.047,
+    "id": "50a16a69"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 669,
+    "sec": 0.129,
+    "id": "50aad11f"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 408,
+    "sec": 0.238,
+    "id": "50f325b5"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 180,
+    "sec": 0.126,
+    "id": "516b51b7"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 191,
+    "sec": 0.127,
+    "id": "5207a7b5"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 310,
+    "sec": 0.204,
+    "id": "5289ad53"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 302,
+    "sec": 0.207,
+    "id": "52fd389e"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 711,
+    "sec": 0.722,
+    "id": "54db823b"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 178,
+    "sec": 0.055,
+    "id": "55059096"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 475,
+    "sec": 0.209,
+    "id": "551d5bf1"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 64,
+    "sec": 0.065,
+    "id": "55783887"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1012,
+    "sec": 0.578,
+    "id": "575b1a71"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 660,
+    "sec": 0.28,
+    "id": "5783df64"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 181,
+    "sec": 0.151,
+    "id": "5833af48"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 978,
+    "sec": 0.321,
+    "id": "58743b76"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 217,
+    "sec": 0.112,
+    "id": "58e15b12"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "flip left-right \u2192 mirror right \u2192 mirror right",
+    "first_fit": "flip left-right \u2192 mirror right \u2192 mirror right",
+    "tried": 1000,
+    "sec": 0.277,
+    "id": "59341089"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 132,
+    "sec": 0.093,
+    "id": "5a5a2103"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 193,
+    "sec": 0.074,
+    "id": "5af49b42"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 148,
+    "sec": 0.085,
+    "id": "5b526a93"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 316,
+    "sec": 0.133,
+    "id": "5b692c0f"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 2326,
+    "sec": 0.469,
+    "id": "5b6cbef5"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1640,
+    "sec": 0.79,
+    "id": "5d2a5c43"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1107,
+    "sec": 0.252,
+    "id": "5ffb2104"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 488,
+    "sec": 0.154,
+    "id": "604001fa"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 252,
+    "sec": 0.12,
+    "id": "60a26a3e"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "scale x2",
+    "first_fit": "scale x2",
+    "tried": 1251,
+    "sec": 0.197,
+    "id": "60c09cac"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1122,
+    "sec": 0.352,
+    "id": "626c0bcc"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 399,
+    "sec": 0.212,
+    "id": "62ab2642"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 680,
+    "sec": 0.179,
+    "id": "62b74c02"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 107,
+    "sec": 0.112,
+    "id": "639f5a19"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 263,
+    "sec": 0.098,
+    "id": "642248e4"
+   },
+   {
+    "solved": false,
+    "fit_demos": true,
+    "program": null,
+    "first_fit": "rotate 90 \u2192 smallest object \u2192 swap colours",
+    "tried": 77,
+    "sec": 0.359,
+    "id": "642d658d"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 648,
+    "sec": 0.229,
+    "id": "64a7c07e"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1725,
+    "sec": 0.223,
+    "id": "66e6c45b"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1764,
+    "sec": 0.41,
+    "id": "66f2d22f"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 315,
+    "sec": 0.093,
+    "id": "67636eac"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 633,
+    "sec": 0.264,
+    "id": "67b4a34d"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 564,
+    "sec": 0.245,
+    "id": "67c52801"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1540,
+    "sec": 0.347,
+    "id": "68b67ca3"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 751,
+    "sec": 0.382,
+    "id": "692cd3b6"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 13,
+    "sec": 0.025,
+    "id": "695367ec"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 693,
+    "sec": 0.266,
+    "id": "696d4842"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1114,
+    "sec": 0.514,
+    "id": "69889d6e"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1140,
+    "sec": 0.465,
+    "id": "6a11f6da"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 647,
+    "sec": 0.217,
+    "id": "6ad5bdfd"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1620,
+    "sec": 0.819,
+    "id": "6df30ad6"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1427,
+    "sec": 0.4,
+    "id": "6ea4a07e"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 987,
+    "sec": 0.228,
+    "id": "6f473927"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 60,
+    "sec": 0.086,
+    "id": "7039b2d7"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 244,
+    "sec": 0.106,
+    "id": "705a3229"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 772,
+    "sec": 0.418,
+    "id": "712bf12e"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 220,
+    "sec": 0.047,
+    "id": "72207abc"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 376,
+    "sec": 0.237,
+    "id": "72a961c9"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "crop to content \u2192 left half \u2192 top half",
+    "first_fit": "crop to content \u2192 left half \u2192 top half",
+    "tried": 1825,
+    "sec": 0.512,
+    "id": "73182012"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 483,
+    "sec": 0.192,
+    "id": "73c3b0d8"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 258,
+    "sec": 0.137,
+    "id": "73ccf9c2"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 255,
+    "sec": 0.071,
+    "id": "759f3fd3"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 498,
+    "sec": 0.145,
+    "id": "762cd429"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 569,
+    "sec": 0.199,
+    "id": "770cc55f"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1818,
+    "sec": 0.703,
+    "id": "782b5218"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 344,
+    "sec": 0.194,
+    "id": "79369cc6"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1697,
+    "sec": 0.531,
+    "id": "7953d61e"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 234,
+    "sec": 0.178,
+    "id": "79fb03f4"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 342,
+    "sec": 0.286,
+    "id": "7bb29440"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1639,
+    "sec": 0.681,
+    "id": "7c8af763"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 800,
+    "sec": 0.261,
+    "id": "7c9b52a0"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 329,
+    "sec": 0.166,
+    "id": "7d18a6fb"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 372,
+    "sec": 0.271,
+    "id": "7d1f7ee8"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 337,
+    "sec": 0.159,
+    "id": "7d419a02"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1456,
+    "sec": 0.485,
+    "id": "7e02026e"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1708,
+    "sec": 0.798,
+    "id": "7ee1c6ea"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 181,
+    "sec": 0.09,
+    "id": "817e6c09"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 150,
+    "sec": 0.132,
+    "id": "81c0276b"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "rotate 180 \u2192 mirror 4 ways",
+    "first_fit": "rotate 180 \u2192 mirror 4 ways",
+    "tried": 683,
+    "sec": 0.156,
+    "id": "833dafe3"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 700,
+    "sec": 0.173,
+    "id": "845d6e51"
+   },
+   {
+    "solved": true,
+    "fit_demos": true,
+    "program": "fill enclosed \u2192 swap colours",
+    "first_fit": "fill enclosed \u2192 swap colours",
+    "tried": 1967,
+    "sec": 0.912,
+    "id": "84db8fc4"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 558,
+    "sec": 0.183,
+    "id": "84f2aca1"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 500,
+    "sec": 0.263,
+    "id": "8597cfd7"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 614,
+    "sec": 0.533,
+    "id": "85b81ff1"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 647,
+    "sec": 0.305,
+    "id": "85fa5666"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1010,
+    "sec": 0.177,
+    "id": "8719f442"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 860,
+    "sec": 0.187,
+    "id": "88207623"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 316,
+    "sec": 0.215,
+    "id": "891232d6"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 684,
+    "sec": 0.281,
+    "id": "896d5239"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 31,
+    "sec": 0.097,
+    "id": "8a371977"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 762,
+    "sec": 0.254,
+    "id": "8b28cd80"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1901,
+    "sec": 0.659,
+    "id": "8ba14f53"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 223,
+    "sec": 0.139,
+    "id": "8cb8642d"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 220,
+    "sec": 0.188,
+    "id": "8dae5dfc"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1193,
+    "sec": 0.19,
+    "id": "8e2edd66"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1182,
+    "sec": 0.361,
+    "id": "8ee62060"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 796,
+    "sec": 0.228,
+    "id": "8fbca751"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 970,
+    "sec": 0.243,
+    "id": "90347967"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 725,
+    "sec": 0.289,
+    "id": "903d1b4a"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1270,
+    "sec": 0.92,
+    "id": "9110e3c5"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1669,
+    "sec": 0.478,
+    "id": "917bccba"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 559,
+    "sec": 0.519,
+    "id": "929ab4e9"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 239,
+    "sec": 0.225,
+    "id": "92e50de0"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 517,
+    "sec": 0.124,
+    "id": "9356391f"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 461,
+    "sec": 0.131,
+    "id": "93b4f4b3"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 403,
+    "sec": 0.205,
+    "id": "93c31fbe"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 259,
+    "sec": 0.186,
+    "id": "94133066"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1488,
+    "sec": 0.512,
+    "id": "94414823"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 483,
+    "sec": 0.131,
+    "id": "94be5b80"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 235,
+    "sec": 0.218,
+    "id": "95a58926"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 520,
+    "sec": 0.161,
+    "id": "963f59bc"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 220,
+    "sec": 0.121,
+    "id": "96a8c0cd"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 252,
+    "sec": 0.153,
+    "id": "97239e3d"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 230,
+    "sec": 0.147,
+    "id": "9772c176"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 890,
+    "sec": 1.218,
+    "id": "981571dc"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 311,
+    "sec": 0.122,
+    "id": "992798f6"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 211,
+    "sec": 0.114,
+    "id": "99306f82"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 828,
+    "sec": 0.404,
+    "id": "9a4bb226"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 444,
+    "sec": 0.142,
+    "id": "9b2a60aa"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 380,
+    "sec": 0.135,
+    "id": "9b365c51"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 345,
+    "sec": 0.485,
+    "id": "9b4c17c4"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1068,
+    "sec": 0.447,
+    "id": "9bebae7a"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1510,
+    "sec": 0.608,
+    "id": "9c1e755f"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 770,
+    "sec": 0.313,
+    "id": "9c56f360"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 210,
+    "sec": 0.202,
+    "id": "9caba7c3"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 328,
+    "sec": 0.066,
+    "id": "9ddd00f0"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 153,
+    "sec": 0.121,
+    "id": "9def23fe"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1128,
+    "sec": 0.523,
+    "id": "9f27f097"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 438,
+    "sec": 0.245,
+    "id": "a04b2602"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 457,
+    "sec": 0.236,
+    "id": "a096bf4d"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 65,
+    "sec": 0.109,
+    "id": "a3f84088"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1189,
+    "sec": 0.417,
+    "id": "a406ac07"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 139,
+    "sec": 0.171,
+    "id": "a57f2f04"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1117,
+    "sec": 0.329,
+    "id": "a59b95c0"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 377,
+    "sec": 0.167,
+    "id": "a680ac02"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1796,
+    "sec": 0.476,
+    "id": "a8610ef7"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 770,
+    "sec": 0.451,
+    "id": "a934301b"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 450,
+    "sec": 0.178,
+    "id": "aa18de87"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 873,
+    "sec": 0.572,
+    "id": "aa300dc3"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 159,
+    "sec": 0.118,
+    "id": "aa4ec2a5"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 385,
+    "sec": 0.267,
+    "id": "aab50785"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 369,
+    "sec": 0.227,
+    "id": "ac0c5833"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 373,
+    "sec": 0.124,
+    "id": "ac2e8ecf"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 289,
+    "sec": 0.142,
+    "id": "ac3e2b04"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 500,
+    "sec": 0.314,
+    "id": "ac605cbb"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1453,
+    "sec": 0.353,
+    "id": "ad7e01d0"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 859,
+    "sec": 0.277,
+    "id": "ae58858e"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 269,
+    "sec": 0.178,
+    "id": "aee291af"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 814,
+    "sec": 1.151,
+    "id": "af22c60d"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1320,
+    "sec": 0.497,
+    "id": "af24b4cc"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 774,
+    "sec": 0.181,
+    "id": "b0722778"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 671,
+    "sec": 0.473,
+    "id": "b0f4d537"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 758,
+    "sec": 0.405,
+    "id": "b15fca0b"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1716,
+    "sec": 0.592,
+    "id": "b1fc8b8e"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 667,
+    "sec": 0.337,
+    "id": "b20f7c8b"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 193,
+    "sec": 0.157,
+    "id": "b457fec5"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1356,
+    "sec": 0.425,
+    "id": "b4a43f3b"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 417,
+    "sec": 0.126,
+    "id": "b7999b51"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1145,
+    "sec": 0.296,
+    "id": "b7cb93ac"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 236,
+    "sec": 0.285,
+    "id": "b7f8a4d8"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 565,
+    "sec": 0.376,
+    "id": "b7fb29bc"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1250,
+    "sec": 0.501,
+    "id": "b942fd60"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 666,
+    "sec": 0.416,
+    "id": "b9630600"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 154,
+    "sec": 0.125,
+    "id": "ba9d41b8"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 372,
+    "sec": 0.121,
+    "id": "baf41dbf"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 851,
+    "sec": 0.283,
+    "id": "bb52a14b"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1948,
+    "sec": 0.785,
+    "id": "bbb1b8b6"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1653,
+    "sec": 0.456,
+    "id": "bc4146bd"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 784,
+    "sec": 0.243,
+    "id": "bcb3040b"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 503,
+    "sec": 0.177,
+    "id": "bd14c3bf"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1056,
+    "sec": 0.299,
+    "id": "be03b35f"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1078,
+    "sec": 0.286,
+    "id": "bf32578f"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 110,
+    "sec": 0.074,
+    "id": "bf699163"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 128,
+    "sec": 0.066,
+    "id": "bf89d739"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 613,
+    "sec": 0.23,
+    "id": "c074846d"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 26,
+    "sec": 0.007,
+    "id": "c1990cce"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 182,
+    "sec": 0.243,
+    "id": "c3202e5a"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1771,
+    "sec": 0.825,
+    "id": "c35c1b4c"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 732,
+    "sec": 0.217,
+    "id": "c48954c1"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 576,
+    "sec": 0.231,
+    "id": "c62e2108"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 391,
+    "sec": 0.153,
+    "id": "c64f1187"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 488,
+    "sec": 0.143,
+    "id": "c658a4bd"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 155,
+    "sec": 0.432,
+    "id": "c663677b"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1068,
+    "sec": 0.302,
+    "id": "c6e1b8da"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1439,
+    "sec": 0.381,
+    "id": "c7d4e6ad"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 543,
+    "sec": 0.319,
+    "id": "c87289bb"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1004,
+    "sec": 0.395,
+    "id": "c8b7cc0f"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 662,
+    "sec": 0.161,
+    "id": "c92b942c"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 101,
+    "sec": 0.054,
+    "id": "c97c0139"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 561,
+    "sec": 0.233,
+    "id": "ca8de6ea"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 498,
+    "sec": 0.886,
+    "id": "ca8f78db"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 815,
+    "sec": 0.267,
+    "id": "cad67732"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 319,
+    "sec": 0.216,
+    "id": "cb227835"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1292,
+    "sec": 0.378,
+    "id": "ccd554ac"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 782,
+    "sec": 0.305,
+    "id": "cd3c21df"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1339,
+    "sec": 0.612,
+    "id": "ce039d91"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 940,
+    "sec": 0.462,
+    "id": "ce8d95cc"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 611,
+    "sec": 0.395,
+    "id": "cf133acc"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1521,
+    "sec": 0.532,
+    "id": "cfb2ce5a"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1093,
+    "sec": 0.204,
+    "id": "d017b73f"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1997,
+    "sec": 0.406,
+    "id": "d19f7514"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 629,
+    "sec": 0.436,
+    "id": "d282b262"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 932,
+    "sec": 0.422,
+    "id": "d2acf2cb"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 324,
+    "sec": 0.12,
+    "id": "d304284e"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 598,
+    "sec": 0.296,
+    "id": "d37a1ef5"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 319,
+    "sec": 0.143,
+    "id": "d47aa2ff"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 351,
+    "sec": 0.134,
+    "id": "d492a647"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1044,
+    "sec": 0.448,
+    "id": "d4b1c2b1"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 276,
+    "sec": 0.217,
+    "id": "d4c90558"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 413,
+    "sec": 0.171,
+    "id": "d56f2372"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 788,
+    "sec": 0.478,
+    "id": "d5c634a2"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 561,
+    "sec": 0.219,
+    "id": "d931c21c"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 364,
+    "sec": 0.216,
+    "id": "d94c3b52"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1441,
+    "sec": 0.53,
+    "id": "da2b0fe3"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 356,
+    "sec": 0.167,
+    "id": "da515329"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 547,
+    "sec": 0.342,
+    "id": "dc2aa30b"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 411,
+    "sec": 0.158,
+    "id": "dc2e9a9d"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 571,
+    "sec": 0.343,
+    "id": "dd2401ed"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 413,
+    "sec": 0.703,
+    "id": "de493100"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 500,
+    "sec": 0.285,
+    "id": "df8cc377"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 481,
+    "sec": 0.458,
+    "id": "e0fb7511"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1374,
+    "sec": 0.399,
+    "id": "e133d23d"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 291,
+    "sec": 0.531,
+    "id": "e1baa8a4"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 337,
+    "sec": 0.28,
+    "id": "e1d2900e"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 850,
+    "sec": 0.635,
+    "id": "e2092e0c"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 601,
+    "sec": 0.284,
+    "id": "e21a174a"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 2246,
+    "sec": 0.585,
+    "id": "e345f17b"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 252,
+    "sec": 0.128,
+    "id": "e4075551"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 259,
+    "sec": 0.137,
+    "id": "e41c6fd3"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 259,
+    "sec": 0.498,
+    "id": "e57337a4"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 787,
+    "sec": 0.285,
+    "id": "e5790162"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 551,
+    "sec": 0.224,
+    "id": "e5c44e8f"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 128,
+    "sec": 0.101,
+    "id": "e619ca6e"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 735,
+    "sec": 0.221,
+    "id": "e633a9e5"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1083,
+    "sec": 1.078,
+    "id": "e66aafb8"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 213,
+    "sec": 0.191,
+    "id": "e681b708"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1006,
+    "sec": 0.393,
+    "id": "e69241bd"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 828,
+    "sec": 0.155,
+    "id": "e6de6e8f"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 554,
+    "sec": 0.254,
+    "id": "e74e1818"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 483,
+    "sec": 0.408,
+    "id": "e760a62e"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 162,
+    "sec": 0.069,
+    "id": "e7639916"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 838,
+    "sec": 0.398,
+    "id": "e78887d1"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1349,
+    "sec": 0.431,
+    "id": "e7a25a18"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 242,
+    "sec": 0.23,
+    "id": "e7b06bea"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 625,
+    "sec": 0.219,
+    "id": "e7dd8335"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 715,
+    "sec": 0.27,
+    "id": "e872b94a"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 214,
+    "sec": 0.181,
+    "id": "e88171ec"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 709,
+    "sec": 0.612,
+    "id": "e95e3d8e"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 529,
+    "sec": 0.482,
+    "id": "e99362f0"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 675,
+    "sec": 0.304,
+    "id": "e9ac8c9e"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 751,
+    "sec": 0.464,
+    "id": "e9b4f6fc"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 241,
+    "sec": 0.167,
+    "id": "e9bb6954"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 54,
+    "sec": 0.064,
+    "id": "e9c9d9a1"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 293,
+    "sec": 0.287,
+    "id": "ea959feb"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1987,
+    "sec": 1.164,
+    "id": "ea9794b1"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 776,
+    "sec": 0.301,
+    "id": "ecaa0ec1"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 874,
+    "sec": 0.419,
+    "id": "ed74f2f2"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1072,
+    "sec": 0.269,
+    "id": "ed98d772"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 503,
+    "sec": 0.169,
+    "id": "ef26cbf6"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 694,
+    "sec": 0.144,
+    "id": "f0afb749"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 939,
+    "sec": 0.64,
+    "id": "f0df5ff0"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 448,
+    "sec": 0.247,
+    "id": "f21745ec"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 198,
+    "sec": 0.246,
+    "id": "f3b10344"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1674,
+    "sec": 0.576,
+    "id": "f3cdc58f"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1030,
+    "sec": 0.782,
+    "id": "f3e62deb"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 611,
+    "sec": 0.6,
+    "id": "f4081712"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1040,
+    "sec": 0.415,
+    "id": "f45f5ca7"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 900,
+    "sec": 0.408,
+    "id": "f5aa3634"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 862,
+    "sec": 0.329,
+    "id": "f5c89df1"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 96,
+    "sec": 0.073,
+    "id": "f823c43c"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 235,
+    "sec": 0.102,
+    "id": "f83cb3f6"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 198,
+    "sec": 0.155,
+    "id": "f8be4b64"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 245,
+    "sec": 0.112,
+    "id": "f9a67cb5"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 521,
+    "sec": 0.721,
+    "id": "f9d67f8b"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1063,
+    "sec": 0.191,
+    "id": "fafd9572"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 617,
+    "sec": 0.162,
+    "id": "fb791726"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 170,
+    "sec": 0.061,
+    "id": "fc754716"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 241,
+    "sec": 0.238,
+    "id": "fd096ab6"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 44,
+    "sec": 0.054,
+    "id": "fd4b2b02"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 73,
+    "sec": 0.038,
+    "id": "fe9372f3"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 1104,
+    "sec": 0.251,
+    "id": "fea12743"
+   },
+   {
+    "solved": false,
+    "fit_demos": false,
+    "program": null,
+    "first_fit": null,
+    "tried": 218,
+    "sec": 0.091,
+    "id": "ff72ca3e"
+   }
+  ]
+ },
+ "ops": [
+  "rotate 90",
+  "rotate 180",
+  "rotate 270",
+  "flip left-right",
+  "flip up-down",
+  "transpose",
+  "crop to content",
+  "largest object",
+  "smallest object",
+  "scale x2",
+  "scale x3",
+  "tile 2x2",
+  "tile 3x3",
+  "mirror right",
+  "mirror down",
+  "mirror 4 ways",
+  "gravity down",
+  "fill enclosed",
+  "keep main colour",
+  "left half",
+  "right half",
+  "top half",
+  "bottom half"
+ ]
+}
