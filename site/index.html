@@ -368,6 +368,7 @@ const YT_ICO = '<svg viewBox="0 0 24 24" width="14" height="14" fill="currentCol
 // ---------- routing (#name only)
 const TABS = [
   ['top', 'Top papers', 'Ranked by how many HN people recommended each paper, across how many months, how strongly, and how recently.'],
+  ['video', 'With video', 'Papers with a HackerPapers YouTube video explainer embedded on the paper page.'],
   ['recent', 'Recently discussed', 'Papers with the latest Hacker News activity, ranked by their last HN mention.'],
   ['classics', 'All-time classics', 'Papers from three or more years ago that HN still recommends month after month.'],
   ['trending', 'Trending this year', 'Papers HN has recommended in the last twelve months, ranked by recent recommendations.'],
@@ -449,7 +450,7 @@ function applyOpts(items, own) {
   const by = { new: (a, b) => (b.year - a.year) || (b.last || '').localeCompare(a.last || ''), recs: (a, b) => (b.pos - a.pos) || (b.score - a.score), cites: (a, b) => ((b.cites || 0) - (a.cites || 0)) }[LOPT.sort];
   return by ? out.slice().sort(by) : out;
 }
-const TAB_FILTER = { code: 'code', beginner: 'beginner', lasting: 'lasting' };   // feed tab -> the filter it already is
+const TAB_FILTER = { video: 'video', code: 'code', beginner: 'beginner', lasting: 'lasting' };   // feed tab -> the filter it already is
 function renderList(items, { title, intro, tabs = false, emptyHtml = '', opts = true, bestLabel = 'Best', extra = '' }) {
   const own = TAB_FILTER[view.name], total = items.length;
   const active = opts ? FILTERS.filter(([k]) => k !== own && LOPT[k]) : [];
@@ -869,6 +870,7 @@ function render() {
         items = P.slice().sort((a, b) => (b.last || '').localeCompare(a.last || '') || (b.score - a.score));
         return renderList(items, { title: t[1], intro: t[2], tabs: true, opts: false });
       }
+      if (t[0] === 'video') items = ALL.filter(p => ytUrl(p)).sort((a, b) => (b.year - a.year) || (b.score - a.score));
       if (t[0] === 'classics') items = P.filter(p => p.classic).sort((a, b) => b.base - a.base);
       if (t[0] === 'trending') items = P.filter(p => p.trending).sort((a, b) => b.trend - a.trend);
       if (t[0] === 'code') items = P.filter(p => p.code);
