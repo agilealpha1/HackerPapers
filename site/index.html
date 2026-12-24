@@ -118,8 +118,10 @@ mark.q { background: var(--mark); color: var(--mark-ink); padding: 1px 3px; bord
 .acts { display: flex; gap: 6px; margin-left: auto; }
 .ib { border: 1px solid var(--rule); background: var(--surface); border-radius: 6px; padding: 3px 8px; cursor: pointer; font-size: 12px; color: var(--ink-2); text-decoration: none; display: inline-flex; gap: 5px; align-items: center; }
 .ib:hover { border-color: var(--ink-3); color: var(--ink); }
-.ib.video { background: #c00; color: #fff; border-color: #c00; }
+.ib.video { background: #c00; color: #fff; border-color: #c00; font-weight: 600; }
 .ib.video:hover { background: #a00; color: #fff; border-color: #a00; }
+.btn.video { background: #c00; color: #fff; border-color: #c00; display: inline-flex; align-items: center; gap: 6px; font-weight: 600; }
+.btn.video:hover { background: #a00; color: #fff; border-color: #a00; }
 .ib[aria-pressed="true"] { background: var(--accent); color: var(--surface); border-color: var(--accent); }
 .badge.lasting { color: var(--good); border-color: color-mix(in srgb, var(--good) 40%, transparent); }
 .badge.spike { color: var(--warn); border-color: color-mix(in srgb, var(--warn) 40%, transparent); }
@@ -361,6 +363,7 @@ function links(p) {
 }
 const safeCode = u => /^https:\/\/(github\.com|gitlab\.com)\/[\w.-]+\/[\w.-]+$/.test(u) ? u : null;
 const ytUrl = p => p?.yt && /^[\w-]{11}$/.test(p.yt) ? `https://www.youtube.com/watch?v=${p.yt}` : null;
+const YT_ICO = '<svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>';
 
 // ---------- routing (#name only)
 const TABS = [
@@ -426,7 +429,7 @@ function entry(p, i) {
         ${p.deb ? '<span class="badge deb" title="Recommended and contested on HN">Debated</span>' : ''}
         ${p.level !== 'intermediate' ? `<span class="badge lvl-${p.level}">${p.level === 'beginner' ? 'Beginner' : 'Advanced'}</span>` : ''}
         <span class="acts">
-          ${ytUrl(p) ? `<a class="ib video" href="${esc(ytUrl(p))}" target="_blank" rel="noopener">Video</a>` : ''}
+          ${ytUrl(p) ? `<a class="ib video" href="${esc(ytUrl(p))}" target="_blank" rel="noopener" title="Watch video explainer on YouTube">${YT_ICO}<span>YouTube</span></a>` : ''}
           ${L.pdf ? `<a class="ib" href="${esc(L.pdf)}" target="_blank" rel="noopener">PDF</a>` : ''}
           <button class="ib" type="button" data-act="save" aria-pressed="${isSaved}">${isSaved ? 'Saved' : 'Save'}</button>
           <button class="ib" type="button" data-act="read" aria-pressed="${isRead}">${isRead ? 'Read' : 'Mark read'}</button>
@@ -436,9 +439,10 @@ function entry(p, i) {
 }
 
 const SORTS = [['best', 'Best'], ['new', 'Newest'], ['recs', 'Most recs'], ['cites', 'Citations']];
-const FILTERS = [['code', 'Has code'], ['beginner', 'Beginner'], ['lasting', 'Lasting']];
+const FILTERS = [['video', 'Has video'], ['code', 'Has code'], ['beginner', 'Beginner'], ['lasting', 'Lasting']];
 function applyOpts(items, own) {
   let out = items;
+  if (LOPT.video && own !== 'video') out = out.filter(p => ytUrl(p));
   if (LOPT.code && own !== 'code') out = out.filter(p => p.code);
   if (LOPT.beginner && own !== 'beginner') out = out.filter(p => p.level === 'beginner');
   if (LOPT.lasting && own !== 'lasting') out = out.filter(p => p.lasting === 'lasting');
@@ -613,7 +617,7 @@ async function paperPage(slug) {
     <h1 class="ptitle">${esc(d.title)}</h1>
     ${authors ? `<div class="pauthors">${authors}</div>` : ''}
     <div class="pbar">
-      ${ytUrl(d) ? `<a class="btn" href="${esc(ytUrl(d))}" target="_blank" rel="noopener">Video</a>` : ''}
+      ${ytUrl(d) ? `<a class="btn video" href="${esc(ytUrl(d))}" target="_blank" rel="noopener">${YT_ICO}<span>Watch on YouTube</span></a>` : ''}
       ${L.pdf ? `<a class="btn primary" href="${esc(L.pdf)}" target="_blank" rel="noopener">Read the PDF</a>` : ''}
       ${L.page ? `<a class="btn" href="${esc(L.page)}" target="_blank" rel="noopener">${esc(L.label)}</a>` : ''}
       ${code.map(u => `<a class="btn" href="${esc(u)}" target="_blank" rel="noopener">Code${d.code_src === 'hn' ? ' (linked on HN)' : d.code_src === 'author' ? ' (posted by the author)' : d.code_src === 'hf' ? ' (via Hugging Face)' : ''}</a>`).join('')}
@@ -731,7 +735,7 @@ function pathPage(id) {
   list = full ? all : all.filter(p => info[p.id]?.core);
   if (pathPage.last !== id + full) { sel = -1; pathPage.last = id + full; }
   const step = p => { const f = info[p.id], hn = f ? (f.hn ? `${f.hn} HN mention${f.hn === 1 ? '' : 's'}${f.people > 1 ? ` by ${f.people} people` : ''}` : 'Not on HN yet') : `${p.pos} HN recs`, why = f?.why || p.why;
-    return `<li data-n="${nOf[p.id]}" data-i="${list.indexOf(p)}" data-id="${esc(p.id)}"${list.indexOf(p) === sel ? ' class="sel"' : ''}><div><h3 class="t"><a href="#paper-${p.slug}">${esc(p.title)}</a></h3>
+    return `<li data-n="${nOf[p.id]}" data-i="${list.indexOf(p)}" data-id="${esc(p.id)}"${list.indexOf(p) === sel ? ' class="sel"' : ''}><div><h3 class="t"><a href="#paper-${p.slug}">${esc(p.title)}</a>${ytUrl(p) ? ` <a class="ib video" style="vertical-align:middle;margin-left:6px" href="${esc(ytUrl(p))}" target="_blank" rel="noopener" title="Watch video explainer on YouTube">${YT_ICO}<span>YouTube</span></a>` : ''}</h3>
       <div class="meta">${f?.pick ? `<span class="bpick">Editor’s pick</span>` : ''}<span>${esc(p.au)}</span><span>${p.year}</span><span>${hn}</span>${read[p.id] ? '<span class="done">✓ read</span>' : ''}</div>
       ${why ? `<p class="tl">${esc(why)}</p>` : p.q ? `<p class="qline"><mark class="q">“${esc(p.q)}”</mark></p>` : ''}</div></li>`; };
   let body;
