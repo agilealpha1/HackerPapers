@@ -100,6 +100,11 @@
     "url": "https://agilealpha1.github.io/HackerPapers/evidence/flashattention3.html"
   },
   {
+    "slug": "formalalgo",
+    "title": "Evidence — Formal Algorithms for Transformers (Phuong & Hutter 2022, arXiv 2207.09238)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/formalalgo.html"
+  },
+  {
     "slug": "genagents",
     "title": "EVIDENCE — Generative Agents: Interactive Simulacra of Human Behavior",
     "url": "https://agilealpha1.github.io/HackerPapers/evidence/genagents.html"
@@ -213,6 +218,11 @@
     "slug": "mixtral",
     "title": "Evidence ledger: Mixtral 8x7B",
     "url": "https://agilealpha1.github.io/HackerPapers/evidence/mixtral.html"
+  },
+  {
+    "slug": "neuralstyle",
+    "title": "Evidence — A Neural Algorithm of Artistic Style (Gatys, Ecker, Bethge 2015, arXiv 1508.06576v2)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/neuralstyle.html"
   },
   {
     "slug": "nsa",
@@ -338,6 +348,11 @@
     "slug": "sparks",
     "title": "EVIDENCE — Sparks of Artificial General Intelligence: Early experiments with GPT-4",
     "url": "https://agilealpha1.github.io/HackerPapers/evidence/sparks.html"
+  },
+  {
+    "slug": "sparsemoe",
+    "title": "Evidence — Sparsely-Gated Mixture-of-Experts (Shazeer et al. 2017, arXiv 1701.06538v1)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/sparsemoe.html"
   },
   {
     "slug": "specdec",

@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence — A Neural Algorithm of Artistic Style (Gatys, Ecker, Bethge 2015, arXiv 1508.06576v2) · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">neuralstyle</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Evidence — A Neural Algorithm of Artistic Style (Gatys, Ecker, Bethge 2015, arXiv 1508.06576v2)</h1>
+      <div style="margin-top:16px"><a href="https://github.com/agilealpha1/HackerPapers/tree/main/experiments/neuralstyle" target="_blank" rel="noopener" style="display:inline-block;background:#172033;border:1px solid #58c4dd;color:#58c4dd;padding:8px 16px;border-radius:10px;text-decoration:none;font-weight:700;font-size:14px">View Experiment Code &amp; Raw Data on GitHub &rarr;</a></div>
+    </div>
+    <article class="content">
+      <p>Paper: source/paper/1508.06576.pdf (text: source/paper/p.txt). Page numbers are the PDF&#x27;s. Reading notes: source/NOTES.md.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Ch</th>
+<th>On screen / narration</th>
+<th>Source</th>
+</tr></thead><tbody>
+<tr>
+<td>1</td>
+<td>Neckarfront photo repainted as Turner, van Gogh, Munch, Picasso, Kandinsky</td>
+<td>Fig. 2, p. 5 (Picasso named only, not shown: still under copyright)</td>
+</tr>
+<tr>
+<td>1</td>
+<td>&quot;content and style ... are separable&quot;</td>
+<td>p. 4</td>
+</tr>
+<tr>
+<td>1</td>
+<td>hero: 5 VGG blocks, Gram field computed with eq. (3) on seeded maps</td>
+<td>blender/hero.py — illustrative</td>
+</tr>
+<tr>
+<td>2</td>
+<td>VGG-19, 16 conv + 5 pooling layers, no fully connected layers</td>
+<td>Methods, p. 9</td>
+</tr>
+<tr>
+<td>2</td>
+<td>64 filters in the first block, 512 in the deepest</td>
+<td>VGG-19 architecture (Simonyan &amp; Zisserman, ref. 22)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>reconstruction from white noise by gradient descent; eq. (1)</td>
+<td>p. 2, Methods p. 10</td>
+</tr>
+<tr>
+<td>3</td>
+<td>&quot;almost perfect&quot; from lower layers; higher layers keep objects and arrangement</td>
+<td>Fig. 1, p. 3; p. 2</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Gram matrix G_ij = Σ_k F_ik F_jk; texture work (ref. 8)</td>
+<td>eq. (3), p. 11; p. 2</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Three.js: 16 live filters; tile shuffle changes maps 64%, Gram 6.7%</td>
+<td>ch4_gram_full.html, computed in the page — illustrative</td>
+</tr>
+<tr>
+<td>5</td>
+<td>style reconstructions grow with more layers; best up to conv5_1</td>
+<td>Fig. 1, p. 3; p. 6</td>
+</tr>
+<tr>
+<td>5</td>
+<td>w_l = 1/5 over conv1_1 … conv5_1; eqs. (4)–(5)</td>
+<td>p. 11–12</td>
+</tr>
+<tr>
+<td>6</td>
+<td>L_total = α L_content + β L_style; content conv4_2</td>
+<td>eq. (7), p. 12</td>
+</tr>
+<tr>
+<td>6</td>
+<td>α/β = 1e-3 (B, C, D), 1e-4 (E, F)</td>
+<td>Fig. 2 caption, p. 12</td>
+</tr>
+<tr>
+<td>6</td>
+<td>&quot;cannot be completely disentangled&quot;</td>
+<td>p. 6</td>
+</tr>
+<tr>
+<td>8</td>
+<td>no optimiser, step count or image size given; no quantitative results</td>
+<td>whole paper (our reading)</td>
+</tr>
+<tr>
+<td>8</td>
+<td>feed-forward style networks, mean/variance matching</td>
+<td>later work (Johnson et al. 2016, Ulyanov et al. 2016, Huang &amp; Belongie 2017), not in this paper</td>
+</tr>
+</tbody></table></div>
+<h2>Our own test (not from the paper)</h2>
+<p>Code: <code>scripts/_colab_style_src.py</code> (inside <code>scripts/_colab_combined.py</code>), Tesla T4 on Google Colab, raw output <code>sim/result.json</code>, images <code>openfilm/media/ns/</code>.</p>
+<p>Setup: torchvision VGG-19 (IMAGENET1K_V1), max pooling swapped for average pooling as in the paper (p. 9), features taken after ReLU, images 384 px wide, L-BFGS 300 iterations from white noise (our choice: the paper names no optimiser). Photo: Tuebingen_Neckarfront.jpg (Andreas Praefcke, CC BY 3.0); paintings from Wikimedia Commons, public domain (Starry Night, The Scream, Kandinsky Composition VII). The Turner image did not load and is not used.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Test</th>
+<th>Result</th>
+<th>Shown in</th>
+</tr></thead><tbody>
+<tr>
+<td>Content reconstruction, pixel RMSE (% of range)</td>
+<td>conv1_1 0.0%, conv2_1 13.1%, conv3_1 20.6%, conv4_1 32.8%, conv5_1 39.5%</td>
+<td>ch3 S03, ch7 S01</td>
+</tr>
+<tr>
+<td>Style reconstruction, layer sets 1…5</td>
+<td>textures with no scene; final style losses 6.3e-5 … 3.7e-5</td>
+<td>ch5</td>
+</tr>
+<tr>
+<td>α/β sweep 1e-5 … 1e-1 (Starry Night)</td>
+<td>content loss 7.5e2 → 2.1e3, style loss 1.2e-2 → 6.0e-1</td>
+<td>ch6 S03</td>
+</tr>
+<tr>
+<td>Quadrant swap vs a different painting</td>
+<td>content distance (conv4_2) 124% of the painting&#x27;s; style distance (Gram) 3.5%</td>
+<td>ch7 S02</td>
+</tr>
+<tr>
+<td>Mix at α/β = 1e-3</td>
+<td>300 iterations, 12.5 s (all runs 12.3–13.2 s)</td>
+<td>ch7 S03</td>
+</tr>
+<tr>
+<td>Max pooling instead of average (α/β 1e-3)</td>
+<td>content loss 61,000 vs 1,570 with average pooling</td>
+<td>not shown</td>
+</tr>
+</tbody></table></div>
+<p>Caveats:</p>
+<ul>
+<li>300 iterations from white noise still leave visible grain; the paper&#x27;s figures probably ran longer, but it does not say. The page says &quot;still grainy&quot;.</li>
+<li>The narration rounds the style distance (3.5%) to &quot;four percent&quot;.</li>
+<li>Our sweep and swap test use one photo and one seed; the quadrant swap is our test of the separability claim, not the paper&#x27;s.</li>
+<li>Our losses use torchvision&#x27;s VGG-19 weights, not the caffe model the paper used.</li>
+</ul>
+    </article>
+  </div>
+</body>
+</html>

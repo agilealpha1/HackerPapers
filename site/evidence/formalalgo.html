@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence — Formal Algorithms for Transformers (Phuong &amp; Hutter 2022, arXiv 2207.09238) · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">formalalgo</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Evidence — Formal Algorithms for Transformers (Phuong &amp; Hutter 2022, arXiv 2207.09238)</h1>
+      <div style="margin-top:16px"><a href="https://github.com/agilealpha1/HackerPapers/tree/main/experiments/formalalgo" target="_blank" rel="noopener" style="display:inline-block;background:#172033;border:1px solid #58c4dd;color:#58c4dd;padding:8px 16px;border-radius:10px;text-decoration:none;font-weight:700;font-size:14px">View Experiment Code &amp; Raw Data on GitHub &rarr;</a></div>
+    </div>
+    <article class="content">
+      <p>Every on-screen number, with its source. &quot;Paper&quot; = the PDF in source/paper/; &quot;ours&quot; = our own test, not from the paper.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Chapter</th>
+<th>On screen</th>
+<th>Source</th>
+</tr></thead><tbody>
+<tr>
+<td>ch1</td>
+<td>“I can&#x27;t find a theorem in the paper.”</td>
+<td>Paper p. 1 (anecdote told by the authors)</td>
+</tr>
+<tr>
+<td>ch1</td>
+<td>2,000 lines (C implementation)</td>
+<td>Paper pp. 2–3: “the 2000-line self-contained C-implementation [Bel21]”</td>
+</tr>
+<tr>
+<td>ch1</td>
+<td>41 numbered lines (Alg. 4, 5, 6, 10, 13, 14)</td>
+<td>Counted by us in the PDF: 6 + 4 + 3 + 11 + 9 + 8; paper pp. 2–3 says “less than 50 lines” (p. 1: “about 50 lines”)</td>
+</tr>
+<tr>
+<td>ch2</td>
+<td>100+ page papers, a few lines of prose</td>
+<td>Paper Sec. 2, p. 2</td>
+</tr>
+<tr>
+<td>ch2</td>
+<td>six reasons for pseudocode</td>
+<td>Paper Sec. 2, p. 3</td>
+</tr>
+<tr>
+<td>ch2</td>
+<td>arrays start at 1, matrices act on columns</td>
+<td>Paper Sec. 3, p. 3</td>
+</tr>
+<tr>
+<td>ch3</td>
+<td>36 characters vs 7 words</td>
+<td>Paper Sec. 4, p. 4; subword split on screen is illustrative</td>
+</tr>
+<tr>
+<td>ch3</td>
+<td>Algorithms 1, 2, eq. (1)</td>
+<td>Paper p. 5; matrix values illustrative</td>
+</tr>
+<tr>
+<td>ch4</td>
+<td>Algorithm 4 (S = KᵀQ, mask, softmax over t_z)</td>
+<td>Paper p. 6, eqs. (2)–(3); toy values computed in the page (seeded)</td>
+</tr>
+<tr>
+<td>ch4</td>
+<td>real attention weights</td>
+<td>Ours: our trained model, layer/head chosen as the strongest previous-character head</td>
+</tr>
+<tr>
+<td>ch5</td>
+<td>21 / 12 / 11 lines; mask and LN placement</td>
+<td>Paper Algorithms 8–10, pp. 11–13; Sec. 6 pp. 7–8 (BERT vs GPT mostly the mask; Gopher RMSnorm; GPT-3 sparse attention)</td>
+</tr>
+<tr>
+<td>ch6</td>
+<td>Algorithm 13, 14; Adam most used; tricks list</td>
+<td>Paper pp. 8–9, 14; probabilities illustrative, temperature reshaping computed live</td>
+</tr>
+<tr>
+<td>ch7</td>
+<td>all numbers</td>
+<td>Ours: scripts/_colab_formal_src.py → sim/result.json (see below)</td>
+</tr>
+<tr>
+<td>ch8</td>
+<td>no results, no new model; i/l slip in Alg. 8 line 13</td>
+<td>Paper abstract, Sec. 1, Sec. 8; Algorithm 8 p. 11 (the slip is our reading of the listing)</td>
+</tr>
+</tbody></table></div>
+<h2>Our test</h2>
+<p>(filled in from sim/result.json) Script: scripts/_colab_formal_src.py (run on Tesla T4). Data: the paper&#x27;s own text, 42,953 characters, character level, vocabulary 139 (incl. mask/bos/eos). Split: blocks of 2048 chars, every 10th held out (2 of 20 blocks); no training chunk crosses a block edge. Model: Algorithm 10 with l_max = 128, L = 4, H = 4, d_e = 128, d_mlp = 512. Parameters 845,312 = formula from Algorithm 10&#x27;s parameter list (845,312).</p>
+<p>Core pseudocode (Algorithms 1-7, 10) as Python: 27 non-blank lines. Attention vs torch scaled_dot_product_attention (causal, random inputs): max |diff| 3.0e-08. Causality: changing characters 41-64 changes predictions 1-40 by 0.0 (exactly 0), predictions 41-64 by 5.4e-03. Random guessing: log2(136) = 7.09 bits per character.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Run</th>
+<th>updates</th>
+<th>time</th>
+<th>best held-out (bits/char)</th>
+<th>final held-out</th>
+<th>training text</th>
+</tr></thead><tbody>
+<tr>
+<td>alg13_0.0003</td>
+<td>64,000</td>
+<td>1731 s</td>
+<td>3.908</td>
+<td>8.501</td>
+<td>0.106</td>
+</tr>
+<tr>
+<td>alg13_0.001</td>
+<td>64,000</td>
+<td>1710 s</td>
+<td>3.967</td>
+<td>9.447</td>
+<td>0.084</td>
+</tr>
+<tr>
+<td>alg13_0.003</td>
+<td>64,000</td>
+<td>1709 s</td>
+<td>3.898</td>
+<td>8.894</td>
+<td>0.119</td>
+</tr>
+<tr>
+<td>adam_0.001</td>
+<td>2,000</td>
+<td>96 s</td>
+<td>3.813</td>
+<td>7.294</td>
+<td>0.103</td>
+</tr>
+</tbody></table></div>
+<p>All runs see 64,000 training sequences of 128 characters. Algorithm 13 runs: one sequence per update, plain SGD on the summed loss, as written. Adam: batches of 32, mean loss. Caveat: two held-out blocks (4,096 characters) only; one seed per setting. An earlier run with overlapping chunks (sim/result_overlap_split.json) leaked training text into validation and is not used.</p>
+    </article>
+  </div>
+</body>
+</html>

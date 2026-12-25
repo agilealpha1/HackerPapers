@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence — Sparsely-Gated Mixture-of-Experts (Shazeer et al. 2017, arXiv 1701.06538v1) · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">sparsemoe</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Evidence — Sparsely-Gated Mixture-of-Experts (Shazeer et al. 2017, arXiv 1701.06538v1)</h1>
+      <div style="margin-top:16px"><a href="https://github.com/agilealpha1/HackerPapers/tree/main/experiments/sparsemoe" target="_blank" rel="noopener" style="display:inline-block;background:#172033;border:1px solid #58c4dd;color:#58c4dd;padding:8px 16px;border-radius:10px;text-decoration:none;font-weight:700;font-size:14px">View Experiment Code &amp; Raw Data on GitHub &rarr;</a></div>
+    </div>
+    <article class="content">
+      <p>Paper: source/paper/1701.06538.pdf (text: source/paper/p.txt). Page numbers are the PDF&#x27;s.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Ch</th>
+<th>On screen / narration</th>
+<th>Source</th>
+</tr></thead><tbody>
+<tr>
+<td>1</td>
+<td>up to 137 billion parameters in one MoE layer</td>
+<td>Abstract, p. 1</td>
+</tr>
+<tr>
+<td>1</td>
+<td>hall of 65,536 experts, 68B parameters, &quot;99.994% layer sparsity&quot;</td>
+<td>Sec. 5.2, p. 8; Table 8, p. 16</td>
+</tr>
+<tr>
+<td>1</td>
+<td>4 experts per word in the language models</td>
+<td>Sec. 5.1, p. 6 (&quot;4 experts were active per input&quot;); App. C.1, p. 14</td>
+</tr>
+<tr>
+<td>1</td>
+<td>expert picks in the hero</td>
+<td>noisy top-k gating, eqs. (3)–(5), run in numpy on random word vectors and random W_g, W_noise (blender/hero.py) — illustrative routing</td>
+</tr>
+<tr>
+<td>2</td>
+<td>&quot;roughly quadratic blow-up in training costs&quot;</td>
+<td>Sec. 1.1, p. 1</td>
+</tr>
+<tr>
+<td>2</td>
+<td>7 earlier conditional-computation proposals, 2013–2015</td>
+<td>Sec. 1.1, p. 1 (Davis &amp; Arel; Bengio et al. 2013; Eigen et al.; Denoyer &amp; Gallinari; Cho &amp; Bengio; Bengio et al. 2015; Almahairi et al.)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>five challenges, up to 600,000 images</td>
+<td>Sec. 1.1, p. 2</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Fig. 1 redrawn; y = Σ G(x)_i E_i(x)</td>
+<td>Fig. 1, p. 2; eq. (1), p. 3</td>
+</tr>
+<tr>
+<td>3</td>
+<td>noisy top-k gating; &quot;theoretically scary discontinuities&quot;</td>
+<td>eqs. (3)–(5), Sec. 2.1, p. 4 (bar values seeded, computed live)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>self-reinforcing imbalance; importance / load losses</td>
+<td>Sec. 4, p. 5; eqs. (6)–(11), App. A, p. 13</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Table 6: 17.80× → 1.07×, perplexity 39.8 → 35.7</td>
+<td>App. A, Table 6, p. 13</td>
+</tr>
+<tr>
+<td>5</td>
+<td>k·b/n, k·b·d/n</td>
+<td>Sec. 3.1, pp. 4–5 (b = 64, k = 4, n = 16, d = 4 chosen for the picture)</td>
+</tr>
+<tr>
+<td>5</td>
+<td>compute/IO ratio = hidden size; expert 512→1024→512</td>
+<td>Sec. 3.2, p. 5; App. C.1, p. 14</td>
+</tr>
+<tr>
+<td>6</td>
+<td>45.0 → 34.1 (−24%) at ~8M ops/timestep</td>
+<td>Table 7, p. 15; Sec. 5.1, p. 6</td>
+</tr>
+<tr>
+<td>6</td>
+<td>34.7 vs 34.1, 6% of the computation</td>
+<td>Table 1, p. 7</td>
+</tr>
+<tr>
+<td>6</td>
+<td>47.0 → 28.9 (−39%) at 65,536 experts; worse at 131,072</td>
+<td>Table 8, p. 16; Sec. 5.2, p. 8</td>
+</tr>
+<tr>
+<td>6</td>
+<td>BLEU +1.34 / +1.12; 11 of 12 pairs; −19% dev perplexity</td>
+<td>Tables 2, 3, 5, pp. 8–9</td>
+</tr>
+<tr>
+<td>8</td>
+<td>diminishing returns past 1B params; too much sparsity; English→Korean −1.79</td>
+<td>pp. 7, 8, 9</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Switch Transformer, Mixtral, DeepSeekMoE</td>
+<td>later work, not in this paper</td>
+</tr>
+</tbody></table></div>
+<h2>Our own test (not from the paper)</h2>
+<p>Code: <code>scripts/_colab_moe_src.py</code> (run inside <code>scripts/_colab_combined.py</code>), Tesla T4 on Google Colab, raw output <code>sim/result.json</code>.</p>
+<p>Setup: character-level language model, embedding → LSTM → sparsely gated MoE layer (noisy top-k gating, eqs. 1–11) → LSTM. Trained on this paper&#x27;s own text (54,961 characters, 105 symbols), split into 2,048-character blocks with every 10th block held out (3 of 26). 800 steps, batch 32 × 128, lr 3e-3, 3 seeds per setting.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Test</th>
+<th>Result</th>
+<th>Shown in</th>
+</tr></thead><tbody>
+<tr>
+<td>Eq. 9 smooth load P(x,i) vs 2,000,000 noise draws</td>
+<td>largest gap 0.00075 (Monte Carlo noise ≈ 0.0004)</td>
+<td>ch7 S01</td>
+</tr>
+<tr>
+<td>32 experts, k = 4, no balancing loss</td>
+<td>busiest ÷ average load 2.38× (mean of 3 seeds)</td>
+<td>ch4 S01, ch7 S02</td>
+</tr>
+<tr>
+<td>w_importance 0.2, w_load 0</td>
+<td>1.90×</td>
+<td>ch7 S02 table line</td>
+</tr>
+<tr>
+<td>w_importance 0, w_load 0.2</td>
+<td>1.14×</td>
+<td>ch7 S02</td>
+</tr>
+<tr>
+<td>both 0.1</td>
+<td>1.14×</td>
+<td>ch7 S02</td>
+</tr>
+<tr>
+<td>both 0.01</td>
+<td>1.19×</td>
+<td>ch7 S02</td>
+</tr>
+<tr>
+<td>both 1.0</td>
+<td>1.11×</td>
+<td>ch7 S02</td>
+</tr>
+<tr>
+<td>4 / 32 / 256 experts, k = 4, both 0.1</td>
+<td>MoE params 0.26M / 2.1M / 16.9M (64×); best held-out bits/char 3.011 / 2.973 / 2.976; step 12 / 46 / 464 ms</td>
+<td>ch7 S03</td>
+</tr>
+</tbody></table></div>
+<p>Caveats:</p>
+<ul>
+<li>The capacity gain (3.011 → 2.976, 0.035 bits) is smaller than the seed spread (the 4-expert seeds range 2.958–3.042). The narration&#x27;s &quot;more capacity helped even here&quot; is stronger than the data supports; the on-screen line says the gap is within noise.</li>
+<li>Held-out loss rises after step ~300 in every run (final &gt; best): 55k characters is far too little data, so we report best held-out values.</li>
+<li>Step time grows with expert count because our toy loops over experts; the paper&#x27;s speed claims rely on batching across devices (Sec. 3) and are not tested here.</li>
+<li>Load ratio is measured on top-k counts per batch; the paper&#x27;s Table 6 uses its own &quot;max/mean load&quot; on a 1-billion-word model. Same quantity in spirit, not comparable in scale.</li>
+</ul>
+    </article>
+  </div>
+</body>
+</html>
