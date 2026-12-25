@@ -6,7 +6,7 @@ Every subfolder is automatically sanitized (zero local paths, zero tokens, zero 
 
 | Paper Folder | Title | Assets | Fact-Check |
 | :--- | :--- | :--- | :--- |
-| [`brainchatgpt`](./brainchatgpt/) | brainchatgpt | 1 scripts · 0 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/brainchatgpt.html) |
+| [`brainchatgpt`](./brainchatgpt/) | Evidence — Your Brain on ChatGPT (arXiv 2506.08872) | 1 scripts · 6 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/brainchatgpt.html) |
 | [`generalization`](./generalization/) | Evidence | 1 scripts · 7 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/generalization.html) |
 | [`learnedindex`](./learnedindex/) | The Case for Learned Index Structures | 1 scripts · 2 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/learnedindex.html) |
 | [`measure-intelligence`](./measure-intelligence/) | On the Measure of Intelligence (Chollet 2019) | 2 scripts · 2 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/measure-intelligence.html) |
