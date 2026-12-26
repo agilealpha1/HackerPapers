@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence — Generative Adversarial Nets (Goodfellow et al. 2014, arXiv 1406.2661) · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">gans</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Evidence — Generative Adversarial Nets (Goodfellow et al. 2014, arXiv 1406.2661)</h1>
+      <div style="margin-top:16px"><a href="https://github.com/agilealpha1/HackerPapers/tree/main/experiments/gans" target="_blank" rel="noopener" style="display:inline-block;background:#172033;border:1px solid #58c4dd;color:#58c4dd;padding:8px 16px;border-radius:10px;text-decoration:none;font-weight:700;font-size:14px">View Experiment Code &amp; Raw Data on GitHub &rarr;</a></div>
+    </div>
+    <article class="content">
+      <p>Paper: source/paper/1406.2661.pdf (text: source/paper/p.txt). Page numbers are the PDF&#x27;s. Reading notes: source/NOTES.md.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Ch</th>
+<th>On screen / narration</th>
+<th>Source</th>
+</tr></thead><tbody>
+<tr>
+<td>1</td>
+<td>Goodfellow and seven colleagues, Université de Montréal; counterfeiters vs police analogy</td>
+<td>title page; Sec. 1, p. 1</td>
+</tr>
+<tr>
+<td>1</td>
+<td>at the optimum D = ½ everywhere</td>
+<td>Sec. 1 p. 1; Prop. 1 p. 4</td>
+</tr>
+<tr>
+<td>1</td>
+<td>hero: Fig. 1 in 3-D, driven by our 1-D run (seed 0); bars = histograms of 20,000 samples; z rail = 21 fixed noise values and their G(z)</td>
+<td>blender/hero.py · OUR TEST E1</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Eq. 1: min_G max_D V(D,G) = E[log D(x)] + E[log(1 − D(G(z)))]</td>
+<td>Eq. 1, p. 3</td>
+</tr>
+<tr>
+<td>2</td>
+<td>both multilayer perceptrons trained by backprop; no Markov chains, no inference network</td>
+<td>Abstract; Sec. 3, pp. 1–3</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Fig. 1 (a)–(d) reproduced; z sampled uniformly; black dots p_data, green p_g, blue dashed D</td>
+<td>Fig. 1 and caption, p. 3</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Three.js landscape: our 1-D run, a row every 100 steps; D(x) → 51% on real data</td>
+<td>OUR TEST E1</td>
+</tr>
+<tr>
+<td>4</td>
+<td>D*_G(x) = p_data / (p_data + p_g)</td>
+<td>Prop. 1, Eq. 2, p. 4</td>
+</tr>
+<tr>
+<td>4</td>
+<td>C(G) = −log 4 + 2·JSD(p_data ‖ p_g); global minimum −log 4 iff p_g = p_data</td>
+<td>Theorem 1, Eqs. 5–6, p. 5</td>
+</tr>
+<tr>
+<td>4</td>
+<td>proof assumes unlimited capacity; no guarantee for real networks</td>
+<td>Sec. 4.2, p. 5</td>
+</tr>
+<tr>
+<td>4</td>
+<td>C(G) curve over training is computed from our run with the best D for each snapshot</td>
+<td>OUR TEST E1</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Algorithm 1: k steps on D, one on G; the paper used k = 1</td>
+<td>Alg. 1, p. 4</td>
+</tr>
+<tr>
+<td>5</td>
+<td>log(1 − D(G(z))) saturates early; train G to maximise log D(G(z)) instead</td>
+<td>Sec. 3, p. 3</td>
+</tr>
+<tr>
+<td>5</td>
+<td>slope curves (0.01 vs 0.99 at D = 0.01)</td>
+<td>computed from the formulas, illustrative</td>
+</tr>
+<tr>
+<td>5</td>
+<td>gradient × 41</td>
+<td>OUR TEST E2</td>
+</tr>
+<tr>
+<td>6</td>
+<td>G: rectifier + sigmoid; D: maxout + dropout; noise only at G&#x27;s input</td>
+<td>Sec. 5, p. 5</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Table 1 Parzen log-likelihood: MNIST DBN 138 ± 2, Stacked CAE 121 ± 1.6, Deep GSN 214 ± 1.1, Adversarial 225 ± 2; TFD 1909 ± 66, 2110 ± 50, 1890 ± 29, 2057 ± 26</td>
+<td>Table 1, p. 6</td>
+</tr>
+<tr>
+<td>6</td>
+<td>&quot;somewhat high variance and does not perform well in high dimensional spaces&quot;</td>
+<td>Sec. 5, p. 6</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Fig. 2: fair random draws, rightmost column = nearest training example</td>
+<td>Fig. 2 caption, p. 6</td>
+</tr>
+<tr>
+<td>8</td>
+<td>no explicit p_g(x); D and G must be synchronised (&quot;Helvetica scenario&quot;)</td>
+<td>Sec. 6 and Table 2, p. 7</td>
+</tr>
+<tr>
+<td>8</td>
+<td>extensions: conditional models, learned approximate inference, semi-supervised learning, better coordination</td>
+<td>Sec. 7, pp. 7–8</td>
+</tr>
+<tr>
+<td>8</td>
+<td>&quot;within a few years… faces no camera had ever taken&quot;</td>
+<td>our framing (not a claim of this paper)</td>
+</tr>
+</tbody></table></div>
+<h2>Our own test (not from the paper)</h2>
+<p>One Colab job, Tesla T4, 897 s total. Script: scripts/_colab_gan_src.py (built into scripts/_colab_combined.py). Raw output: sim/result.json and sim/hf/gans/exp1/*.png.</p>
+<p><strong>E1 — Figure 1 in one dimension.</strong> p_data = N(2, 0.5), z ~ U(−1, 1). G MLP 1-16-1 tanh, D MLP 1-32-1 tanh, SGD momentum 0.5, lr D 0.1 / G 0.003, batch 128, k = 1, non-saturating G loss, 6000 steps, snapshot every 100 steps (p_g histogram of 20,000 samples on 90 bins over [−3, 6]; D on a 181-point grid). 3 seeds:</p>
+<div class="table-wrap"><table><thead><tr>
+<th>seed</th>
+<th>final mean</th>
+<th>final std</th>
+<th>JSD (histograms)</th>
+</tr></thead><tbody>
+<tr>
+<td>0</td>
+<td>2.018</td>
+<td>0.471</td>
+<td>0.065</td>
+</tr>
+<tr>
+<td>1</td>
+<td>1.999</td>
+<td>0.506</td>
+<td>0.051</td>
+</tr>
+<tr>
+<td>2</td>
+<td>1.958</td>
+<td>0.536</td>
+<td>0.051</td>
+</tr>
+</tbody></table></div>
+<p>Mean D on real data at step 6000 (seed 0): 0.51. C(G) at step 6000: −1.256 vs −log 4 = −1.386 (the gap is the histogram JSD). The tall green spike at the right edge of p_g is real: the tanh generator piles samples where it saturates. Changed from the first attempt: a ReLU/LeakyReLU 1-32-32-1 / 1-64-64-1 setup collapsed to a point (std 0.0) on all seeds; that run was discarded and the tanh setting above was checked first in a JS reimplementation over 3 seeds.</p>
+<p><strong>E2 — saturation.</strong> D trained 400 steps against an untrained G; D rates the fakes 1.96% real. Mean |∂/∂x| reaching each of 4,096 fakes: log(1 − D) (Eq. 1) 0.263, −log D (the fix) 10.70 → ratio 40.7 (&quot;× 41&quot;). Full training runs with the saturating loss also converged on this toy (final JSD 0.069, 0.055, 0.060), so the video claims only the early gradient gap, not failure.</p>
+<p><strong>E3 — MNIST at the paper&#x27;s size.</strong> G 100-1200-1200-784 (ReLU, sigmoid out), z ~ U(−1, 1)^100; D maxout 240×5, 240×5, dropout 0.2 / 0.5. Trained on the first 50k training digits.</p>
+<ul>
+<li>Run A: Adam lr 2e-4, β1 0.5 (Adam is from 2015, after the paper), 60 epochs, 188 s. Parzen window on 10,000 samples, σ chosen from {0.08 … 0.3} on 2,000 held-out digits (best 0.20), scored on the 10,000 test digits: <strong>142.7 ± 1.9</strong> vs the paper&#x27;s 225 ± 2.</li>
+<li>Real training digits scored the same way (σ 0.18): <strong>244.4 ± 1.8</strong>.</li>
+<li>Run B: momentum SGD in the paper&#x27;s style: losses became NaN by epoch 10; no score. Shown on screen as diverged.</li>
+<li>Samples by epoch (fixed z): after epoch 5 nearly all samples are &quot;1&quot;-like strokes (an early collapse), recovering to varied digits by epoch 60. Nearest neighbours by pixel distance over the 50k training digits (mean L2 distances 1.5–5.6). Interpolation: 10 straight lines in z, 11 steps each.</li>
+</ul>
+<p><strong>E4 — &quot;Helvetica&quot; test.</strong> 8 Gaussians (σ 0.05) on a circle of radius 2; G MLP 16-128-128-2, D 2-128-128-1, Adam 1e-3, 8,000 D steps, 3 seeds. A cluster counts if ≥ 1% of 10,000 samples lie within 3σ of its centre.</p>
+<ul>
+<li>1 G step per D step: 6, 8, 8 clusters (mean 7.3); share of samples near a cluster 0.93, 0.75, 0.95.</li>
+<li>5 G steps per D step: 8, 8, 8 clusters; 0.94, 0.86, 0.89.</li>
+<li>On this toy problem overtraining G did <strong>not</strong> cause the collapse the paper warns about; the video says so.</li>
+</ul>
+<h2>Caveats</h2>
+<ul>
+<li>Parzen estimates are high variance (the paper&#x27;s own words); our σ grid and held-out size differ from the paper&#x27;s.</li>
+<li>60 epochs with Adam is not the paper&#x27;s schedule; our MNIST score is a short reproduction, not a refutation.</li>
+<li>The web companion (web/gans-anatomy.html) trains a separate tiny GAN in the browser (G 1-16-1, D 1-32-1, tanh); its numbers vary by seed.</li>
+</ul>
+    </article>
+  </div>
+</body>
+</html>

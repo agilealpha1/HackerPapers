@@ -16,20 +16,20 @@ Reproducible code and raw JSON outputs for our independent experiments featured 
 ## Our own test (not from the paper)
 Code: `scripts/_colab_style_src.py` (inside `scripts/_colab_combined.py`), Tesla T4 on Google Colab, raw output `sim/result.json`, images `openfilm/media/ns/`.
 
-Setup: torchvision VGG-19 (IMAGENET1K_V1), max pooling swapped for average pooling as in the paper (p. 9), features taken after ReLU, images 384 px wide, L-BFGS 300 iterations from white noise (our choice: the paper names no optimiser). Photo: Tuebingen_Neckarfront.jpg (Andreas Praefcke, CC BY 3.0); paintings from Wikimedia Commons, public domain (Starry Night, The Scream, Kandinsky Composition VII). The Turner image did not load and is not used.
+Setup: torchvision VGG-19 (IMAGENET1K_V1), max pooling swapped for average pooling as in the paper (p. 9), features taken after ReLU, images 384 px wide, L-BFGS 1,000 iterations from white noise (our choice: the paper names no optimiser). torchvision's VGG takes std-normalised input, so its responses are about 57× smaller than the caffe model's on 0–255 pixels; we multiply responses by 255 × 0.224 = 57.1 so α/β means what it means in the paper. Photo: Tuebingen_Neckarfront.jpg (Andreas Praefcke, CC BY 3.0); paintings from Wikimedia Commons, public domain (Starry Night, The Scream, Kandinsky Composition VII). The Turner image did not load and is not used.
 
 | Test | Result | Shown in |
 |---|---|---|
-| Content reconstruction, pixel RMSE (% of range) | conv1_1 0.0%, conv2_1 13.1%, conv3_1 20.6%, conv4_1 32.8%, conv5_1 39.5% | ch3 S03, ch7 S01 |
-| Style reconstruction, layer sets 1…5 | textures with no scene; final style losses 6.3e-5 … 3.7e-5 | ch5 |
-| α/β sweep 1e-5 … 1e-1 (Starry Night) | content loss 7.5e2 → 2.1e3, style loss 1.2e-2 → 6.0e-1 | ch6 S03 |
+| Content reconstruction, pixel RMSE (% of range) | conv1_1 0.0%, conv2_1 11.6%, conv3_1 16.1%, conv4_1 31.0%, conv5_1 40.6% | ch3 S03, ch7 S01 |
+| Style reconstruction, layer sets 1…5 | textures with no scene; structures grow as layers are added (1,023–1,038 evaluations each) | ch5 |
+| α/β sweep 1e-5 … 1e-1 (Starry Night) | α/β 1e-5: Starry Night swirls over the town (content loss 4.3e8, style 1.6e3); 1e-1: the photo, lightly tinted (content 5.9e5, style 1.2e5) | ch6 S03 |
 | Quadrant swap vs a different painting | content distance (conv4_2) 124% of the painting's; style distance (Gram) 3.5% | ch7 S02 |
-| Mix at α/β = 1e-3 | 300 iterations, 12.5 s (all runs 12.3–13.2 s) | ch7 S03 |
-| Max pooling instead of average (α/β 1e-3) | content loss 61,000 vs 1,570 with average pooling | not shown |
+| Mix at α/β = 1e-3 | 1,000 iterations, 45.4 s (all mixes 45.2–45.6 s) | ch7 S03 |
+| Max pooling instead of average (α/β 1e-3) | content loss 2.4e9 with max pooling vs 1.1e7 with average pooling, same settings | not shown |
 
 Caveats:
-- 300 iterations from white noise still leave visible grain; the paper's figures probably ran longer, but it does not say. The page says "still grainy".
-- The narration rounds the style distance (3.5%) to "four percent".
+- A first run (torchvision feature scale, 300 iterations) gave near-identical grainy images at every α/β; the blind review caught it. With the caffe-scale fix and 1,000 iterations the sweep runs from texture to photo as in Fig. 3. The conv5_1 reconstruction is still rough, as in the paper's Fig. 1e.
+- The narration rounds the style distance (3.5%) to "four percent" and the conv5_1 error (40.6%) to "forty one percent".
 - Our sweep and swap test use one photo and one seed; the quadrant swap is our test of the separability claim, not the paper's.
 - Our losses use torchvision's VGG-19 weights, not the caffe model the paper used.
 

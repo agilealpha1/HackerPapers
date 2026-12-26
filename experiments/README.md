@@ -8,6 +8,7 @@ Every subfolder is automatically sanitized (zero local paths, zero tokens, zero 
 | :--- | :--- | :--- | :--- |
 | [`brainchatgpt`](./brainchatgpt/) | Evidence — Your Brain on ChatGPT (arXiv 2506.08872) | 1 scripts · 6 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/brainchatgpt.html) |
 | [`formalalgo`](./formalalgo/) | Evidence — Formal Algorithms for Transformers (Phuong & Hutter 2022, arXiv 2207.09238) | 2 scripts · 2 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/formalalgo.html) |
+| [`gans`](./gans/) | Evidence — Generative Adversarial Nets (Goodfellow et al. 2014, arXiv 1406.2661) | 2 scripts · 1 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/gans.html) |
 | [`generalization`](./generalization/) | Evidence | 1 scripts · 7 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/generalization.html) |
 | [`learnedindex`](./learnedindex/) | The Case for Learned Index Structures | 1 scripts · 2 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/learnedindex.html) |
 | [`measure-intelligence`](./measure-intelligence/) | On the Measure of Intelligence (Chollet 2019) | 2 scripts · 2 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/measure-intelligence.html) |
@@ -17,4 +18,5 @@ Every subfolder is automatically sanitized (zero local paths, zero tokens, zero 
 | [`sparsemoe`](./sparsemoe/) | Evidence — Sparsely-Gated Mixture-of-Experts (Shazeer et al. 2017, arXiv 1701.06538v1) | 3 scripts · 1 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/sparsemoe.html) |
 | [`textbooks`](./textbooks/) | Textbooks Are All You Need — evidence | 1 scripts · 4 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/textbooks.html) |
 | [`tinystories`](./tinystories/) | TinyStories episode — evidence | 1 scripts · 2 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/tinystories.html) |
+| [`visualizingcnn`](./visualizingcnn/) | Evidence — Visualizing and Understanding Convolutional Networks (Zeiler & Fergus 2013, arXiv 1311.2901v3) | 2 scripts · 1 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/visualizingcnn.html) |
 | [`word2vec`](./word2vec/) | Efficient Estimation of Word Representations in Vector Space | 4 scripts · 4 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/word2vec.html) |

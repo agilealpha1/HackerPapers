@@ -105,6 +105,11 @@
     "url": "https://agilealpha1.github.io/HackerPapers/evidence/formalalgo.html"
   },
   {
+    "slug": "gans",
+    "title": "Evidence — Generative Adversarial Nets (Goodfellow et al. 2014, arXiv 1406.2661)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/gans.html"
+  },
+  {
     "slug": "genagents",
     "title": "EVIDENCE — Generative Agents: Interactive Simulacra of Human Behavior",
     "url": "https://agilealpha1.github.io/HackerPapers/evidence/genagents.html"
@@ -408,6 +413,11 @@
     "slug": "ulysses",
     "title": "EVIDENCE — DeepSpeed-Ulysses (Jacobs et al. · arXiv 2309.14509v2, 4 Oct 2023)",
     "url": "https://agilealpha1.github.io/HackerPapers/evidence/ulysses.html"
+  },
+  {
+    "slug": "visualizingcnn",
+    "title": "Evidence — Visualizing and Understanding Convolutional Networks (Zeiler & Fergus 2013, arXiv 1311.2901v3)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/visualizingcnn.html"
   },
   {
     "slug": "voyager",
