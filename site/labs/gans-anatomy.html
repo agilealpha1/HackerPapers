@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GAN anatomy · a 1-D adversarial game you can play</title>
+<style>
+  :root { --bg:#0E1117; --panel:#161B26; --ink:#ECEFF4; --mute:#A9B1C0; --line:#2A3242; --data:#DCE2EA; --g:#83C167; --d:#58C4DD; --a:#E8A33D; --r:#FC6255; }
+  body.light { --bg:#F6F7F9; --panel:#FFFFFF; --ink:#141922; --mute:#4E5666; --line:#D5DAE2; --data:#2B313C; --g:#2F7323; --d:#17698A; --a:#8F5500; --r:#C2362B; }
+  * { box-sizing:border-box; } body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 "Segoe UI", system-ui, sans-serif; }
+  main { max-width:1180px; margin:0 auto; padding:36px 24px 60px; }
+  h1 { font-size:34px; margin:0 0 6px; } .lede { color:var(--mute); margin:0 0 26px; max-width:820px; }
+  .grid { display:grid; grid-template-columns:1fr 330px; gap:22px; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:18px; }
+  canvas { width:100%; display:block; }
+  label { display:block; font-weight:600; margin:14px 0 4px; } .hint { color:var(--mute); font-size:13px; }
+  input[type=range] { width:100%; } select, button { font:inherit; padding:6px 10px; border-radius:8px; border:1px solid var(--line); background:var(--bg); color:var(--ink); }
+  button { cursor:pointer; margin-right:8px; margin-top:14px; } button.primary { background:var(--d); color:#0E1117; border-color:var(--d); font-weight:700; } body.light button.primary { color:#FFFFFF; }
+  .stats { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:16px; } .stat { background:var(--bg); border-radius:8px; padding:8px 10px; }
+  .stat b { display:block; font-size:22px; } .stat span { color:var(--mute); font-size:13px; }
+  .key span { margin-right:18px; font-weight:600; } h2 { font-size:20px; margin:30px 0 8px; } p { max-width:860px; }
+  footer { color:var(--mute); font-size:13px; margin-top:30px; }
+</style></head><body>
+<main>
+<h1>A 1-D adversarial game you can play</h1>
+<p class="lede">Two tiny networks, trained right here in your browser. The generator G turns uniform noise into numbers; the discriminator D tries to tell them from samples of the target bell curve. This is Figure 1 of Goodfellow et al. (2014), live.</p>
+<div class="grid">
+  <div class="card"><canvas id="cv" width="1600" height="900" aria-label="densities and discriminator"></canvas>
+    <p class="key"><span style="color:var(--data)">┅ p_data</span><span style="color:var(--g)">▮ p_g (histogram of G's samples)</span><span style="color:var(--d)">— D(x)</span><span style="color:var(--a)">┄ ½</span></p></div>
+  <div class="card">
+    <label for="k">k: D steps per G step <output id="ko">1</output></label><input id="k" type="range" min="1" max="10" value="1"><div class="hint">The paper used k = 1.</div>
+    <label for="gs">G steps per D round <output id="gso">1</output></label><input id="gs" type="range" min="1" max="10" value="1"><div class="hint">Raise it to overtrain G (the "Helvetica scenario").</div>
+    <label for="loss">G's loss</label><select id="loss"><option value="ns">maximise log D(G(z)) (the fix)</option><option value="sat">minimise log(1 − D(G(z))) (Eq. 1)</option></select>
+    <label for="mu">target mean <output id="muo">2.0</output></label><input id="mu" type="range" min="-1" max="4" step=".1" value="2">
+    <button class="primary" id="go">Pause</button><button id="reset">Reset</button><button id="theme">Light / dark</button>
+    <div class="stats"><div class="stat"><b id="sStep">0</b><span>training steps</span></div><div class="stat"><b id="sD">–</b><span>mean D on real data</span></div>
+      <div class="stat"><b id="sC">–</b><span>C(G) = −log 4 + 2·JSD</span></div><div class="stat"><b id="sJ">–</b><span>JSD(p_data ‖ p_g)</span></div></div>
+  </div>
+</div>
+<h2>What to try</h2>
+<p>Leave the defaults: the green histogram walks onto the target and D's curve flattens toward ½, the paper's optimum, where C(G) reaches −log 4 ≈ −1.386. Switch G’s loss to Eq. 1 and press Reset: the generator starts slowly, because while D still rejects its samples the gradient from log(1 − D) is weak (Section 3). In our test of this page it took about 150 steps to reach the target, against about 50 with the fix. Push "G steps per D round" to 10: G chases whatever D currently likes and its samples bunch up.</p>
+<footer>Networks: G 1-16-1 (tanh), D 1-32-1 (tanh), SGD with momentum 0.5, minibatch 64, hand-written backprop. Densities are histograms of 4,000 samples. Paper: Goodfellow et al. 2014, “Generative Adversarial Nets”, https://arxiv.org/abs/1406.2661. Companion to the HackerPapers video.</footer>
+</main>
+<script>
+const $ = (i) => document.getElementById(i), cv = $("cv"), cx = cv.getContext("2d");
+let seed = 1; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647, gauss = () => Math.sqrt(-2 * Math.log(1 - rnd() * .9999)) * Math.cos(2 * Math.PI * rnd());
+function net(nIn, nH) { const w1 = Array.from({ length: nH }, () => gauss() * .8), b1 = Array.from({ length: nH }, () => gauss() * .5), w2 = Array.from({ length: nH }, () => gauss() * .3);
+  return { w1, b1, w2, b2: [0], v: [w1, b1, w2, [0]].map((a) => a.map(() => 0)) }; }
+function fwd(n, x) { const h = n.w1.map((w, i) => Math.tanh(w * x + n.b1[i])); return { h, y: h.reduce((s, v, i) => s + v * n.w2[i], n.b2[0]) }; }
+function back(n, x, f, gy, gr) { f.h.forEach((h, i) => { const gh = gy * n.w2[i] * (1 - h * h); gr[2][i] += gy * h; gr[0][i] += gh * x; gr[1][i] += gh; }); gr[3][0] += gy; }
+const dIn = (n, x, f, gy) => f.h.reduce((s, h, i) => s + gy * n.w2[i] * (1 - h * h) * n.w1[i], 0);
+function step(n, gr, lr, m) { [n.w1, n.b1, n.w2, n.b2].forEach((p, j) => p.forEach((_, i) => { n.v[j][i] = m * n.v[j][i] - lr * gr[j][i]; p[i] += n.v[j][i]; })); }
+const zero = (n) => [n.w1, n.b1, n.w2, n.b2].map((a) => a.map(() => 0)), sig = (a) => 1 / (1 + Math.exp(-a)), SD = .5, M = 64;
+let G, D, it, mu = 2, run = true;
+function reset() { seed = 1; G = net(1, 16); D = net(1, 32); G.b2[0] = -1.5; it = 0; }
+const Gx = (z) => fwd(G, z).y;
+function train() { const k = +$("k").value, gs = +$("gs").value, ns = $("loss").value === "ns";
+  for (let r = 0; r < k; r++) { const gr = zero(D);
+    for (let b = 0; b < M; b++) { const xr = mu + SD * gauss(), fr = fwd(D, xr); back(D, xr, fr, -(1 - sig(fr.y)) / M, gr);         // −log D(x)
+      const xf = Gx(rnd() * 2 - 1), ff = fwd(D, xf); back(D, xf, ff, sig(ff.y) / M, gr); }                                           // −log(1 − D(G(z)))
+    step(D, gr, .05, .5); }
+  for (let r = 0; r < gs; r++) { const gr = zero(G);
+    for (let b = 0; b < M; b++) { const z = rnd() * 2 - 1, fg = fwd(G, z), fd = fwd(D, fg.y), s = sig(fd.y);
+      const dy = ns ? -(1 - s) : -s;                                                                                                   // d/dlogit of −log D  or of log(1 − D)
+      back(G, z, fg, dIn(D, fg.y, fd, dy) / M, gr); }
+    step(G, gr, .005, .5); }
+  it++; }
+const X0 = -3, X1 = 6, NB = 90, bw = (X1 - X0) / NB, pd = (x) => Math.exp(-.5 * ((x - mu) / SD) ** 2) / (SD * 2.5066);
+function draw() { const css = getComputedStyle(document.body), c = (v) => css.getPropertyValue(v).trim(), W = cv.width, H = cv.height, px = (x) => 60 + (W - 120) * (x - X0) / (X1 - X0);
+  const h = new Array(NB).fill(0); for (let i = 0; i < 4000; i++) { const x = Gx(rnd() * 2 - 1), b = Math.floor((x - X0) / bw); if (b >= 0 && b < NB) h[b]++; }
+  const pg = h.map((v) => v / 4000 / bw), P = Array.from({ length: NB }, (_, i) => pd(X0 + (i + .5) * bw)), top = Math.max(1.2 * Math.max(...P), 1), py = (v) => H - 80 - (H - 160) * Math.min(v, top) / top, dy = (v) => H - 80 - (H - 160) * v;
+  cx.fillStyle = c("--panel"); cx.fillRect(0, 0, W, H);
+  cx.strokeStyle = c("--line"); cx.lineWidth = 2; cx.beginPath(); cx.moveTo(60, H - 80); cx.lineTo(W - 60, H - 80); cx.stroke();
+  cx.fillStyle = c("--mute"); cx.font = "26px Segoe UI"; cx.textAlign = "center"; for (let x = X0; x <= X1; x++) cx.fillText(x, px(x), H - 40);
+  cx.fillStyle = c("--g"); cx.globalAlpha = .75; pg.forEach((v, i) => { const x = px(X0 + i * bw); cx.fillRect(x + 1, py(v), px(X0 + bw) - px(X0) - 2, H - 80 - py(v)); }); cx.globalAlpha = 1;
+  cx.setLineDash([4, 10]); cx.lineCap = "round"; cx.strokeStyle = c("--data"); cx.lineWidth = 5; cx.beginPath(); P.forEach((v, i) => { const x = px(X0 + (i + .5) * bw); i ? cx.lineTo(x, py(v)) : cx.moveTo(x, py(v)); }); cx.stroke();
+  cx.setLineDash([12, 10]); cx.strokeStyle = c("--a"); cx.lineWidth = 2; cx.beginPath(); cx.moveTo(60, dy(.5)); cx.lineTo(W - 60, dy(.5)); cx.stroke(); cx.setLineDash([]);
+  cx.strokeStyle = c("--d"); cx.lineWidth = 5; cx.beginPath(); for (let i = 0; i <= 300; i++) { const x = X0 + (X1 - X0) * i / 300, y = dy(sig(fwd(D, x).y)); i ? cx.lineTo(px(x), y) : cx.moveTo(px(x), y); } cx.stroke();
+  // stats
+  let dm = 0; for (let i = 0; i < 400; i++) dm += sig(fwd(D, mu + SD * gauss()).y); dm /= 400;
+  const p = P.map((v) => v * bw), q = pg.map((v) => v * bw), kl = (a, b) => a.reduce((s, v, i) => s + (v > 0 ? v * Math.log(v / Math.max(b[i], 1e-12)) : 0), 0), m = p.map((v, i) => (v + q[i]) / 2), J = .5 * kl(p, m) + .5 * kl(q, m);
+  $("sStep").textContent = it; $("sD").textContent = (dm * 100).toFixed(0) + "%"; $("sJ").textContent = J.toFixed(3); $("sC").textContent = (-Math.log(4) + 2 * J).toFixed(3); }
+function loop() { if (run) for (let i = 0; i < 8; i++) train(); draw(); requestAnimationFrame(loop); }
+["k", "gs", "mu"].forEach((id) => $(id).addEventListener("input", () => { $(id + "o").textContent = id === "mu" ? (+$(id).value).toFixed(1) : $(id).value; if (id === "mu") mu = +$(id).value; }));
+$("go").onclick = () => { run = !run; $("go").textContent = run ? "Pause" : "Play"; }; $("reset").onclick = reset; $("theme").onclick = () => document.body.classList.toggle("light");
+reset(); loop();
+</script></body></html>

@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sparsely-Gated Mixture-of-Experts · the gate, live</title>
+<style>
+  :root { --bg:#0E1117; --panel:#151A23; --edge:#2A3242; --tx:#ECEFF4; --tx2:#C5CBD6; --tx3:#A9B1C0; --dim:#2A3242;
+          --bl:#58C4DD; --am:#E8A33D; --rd:#FC6255; --gr:#83C167; --gy:#5A6376; }
+  body.light { --bg:#EEF1F5; --panel:#FFFFFF; --edge:#D3D8E0; --tx:#1B1F27; --tx2:#424956; --tx3:#5E6573; --dim:#D3D8E0;
+          --bl:#1F7FA0; --am:#A86A0E; --rd:#C8362B; --gr:#3F8A2A; --gy:#8A919E; }
+  * { box-sizing:border-box; } body { margin:0; background:var(--bg); color:var(--tx); font-family:"Segoe UI", system-ui, sans-serif; }
+  main { max-width:1240px; margin:0 auto; padding:40px 28px 60px; }
+  h1 { font-size:34px; margin:0 0 6px; } .lede { color:var(--tx2); font-size:17px; margin:0 0 26px; max-width:820px; line-height:1.5; }
+  .row { display:grid; grid-template-columns:340px 1fr; gap:28px; align-items:start; }
+  .ctl, .card { background:var(--panel); border:1px solid var(--edge); padding:14px 18px; font-size:15px; color:var(--tx2); }
+  .card + .card, .ctl + .card { margin-top:18px; }
+  .ctl label { display:flex; justify-content:space-between; gap:10px; margin:8px 0; align-items:center; } .ctl input[type=range] { width:150px; }
+  .btns { display:flex; gap:8px; margin-top:12px; } .btns button { font:inherit; font-size:14px; padding:7px 12px; background:transparent; color:var(--tx); border:1px solid var(--edge); cursor:pointer; }
+  .btns button:focus-visible, .ctl input:focus-visible { outline:2px solid var(--am); }
+  h2 { font-size:17px; margin:0 0 10px; color:var(--tx); font-weight:700; }
+  .bars { display:flex; align-items:flex-end; gap:2px; height:150px; border-bottom:1px solid var(--gy); position:relative; }
+  .bars i { flex:1; display:block; min-height:1px; } .fair { position:absolute; left:0; right:0; border-top:2px dashed var(--gr); }
+  .stats { display:grid; grid-template-columns:repeat(4, 1fr); gap:12px; margin-top:14px; } .stats div { font-size:13px; color:var(--tx3); } .stats b { display:block; font-size:26px; color:var(--tx); font-variant-numeric:tabular-nums; }
+  .cap { font-size:14px; color:var(--tx2); margin:10px 0 0; line-height:1.5; }
+  canvas { width:100%; height:120px; display:block; }
+  table { border-collapse:collapse; font-size:14px; width:100%; } td, th { padding:4px 8px; text-align:right; } th { color:var(--tx3); font-weight:400; } td:first-child, th:first-child { text-align:left; }
+  .toggle { position:fixed; top:16px; right:16px; font:inherit; font-size:14px; padding:8px 12px; background:var(--panel); color:var(--tx2); border:1px solid var(--edge); cursor:pointer; }
+  footer { margin-top:36px; font-size:14px; color:var(--tx3); line-height:1.6; }
+  @media (max-width:900px) { .row { grid-template-columns:1fr; } .stats { grid-template-columns:repeat(2, 1fr); } }
+</style></head><body>
+<button class="toggle" id="mode">Light</button>
+<main>
+  <h1>The gate that picks the experts</h1>
+  <p class="lede">Noisy top-k gating from Shazeer et al. (2017), equations 3–5, computed live, plus a toy training loop. Turn the balancing losses off and watch a few experts take everything; turn them on and the load evens out.</p>
+  <div class="row">
+    <div>
+      <div class="ctl">
+        <label>experts n <input type="range" id="n" min="4" max="64" value="16"><span id="nv">16</span></label>
+        <label>active per token k <input type="range" id="k" min="1" max="8" value="2"><span id="kv">2</span></label>
+        <label>gate noise <input type="checkbox" id="noise" checked></label>
+        <label><span>w<sub>importance</sub></span> <input type="range" id="wi" min="0" max="10" value="0"><span id="wiv">0</span></label>
+        <label><span>w<sub>load</sub></span> <input type="range" id="wl" min="0" max="10" value="0"><span id="wlv">0</span></label>
+        <label>random seed <input type="range" id="s" min="1" max="50" value="7"><span id="sv">7</span></label>
+        <div class="btns"><button id="play">Play</button><button id="step">Step</button><button id="reset">Reset</button></div>
+      </div>
+      <div class="card"><h2>The paper's Table 6 (p. 13)</h2>
+        <table><tr><th>w<sub>imp</sub> · w<sub>load</sub></th><th>max ÷ mean load</th><th>perplexity</th></tr>
+        <tr><td>0 · 0</td><td>17.80×</td><td>39.8</td></tr><tr><td>0.1 · 0.1</td><td>1.14×</td><td>35.6</td></tr><tr><td>1 · 1</td><td>1.07×</td><td>35.7</td></tr></table>
+        <p class="cap">256 experts, k = 4, 10 epochs on one billion words.</p></div>
+    </div>
+    <div>
+      <div class="card"><h2 id="th">One token through the gate</h2><div class="bars" id="hb"></div>
+        <p class="cap" id="hcap"></p></div>
+      <div class="card"><h2>Share of tokens per expert, last 20 batches</h2><div class="bars" id="lb"><div class="fair" id="fair"></div></div>
+        <div class="stats"><div>batches trained<b id="st">0</b></div><div>CV(Importance)<b id="ci">–</b></div><div>CV(Load)<b id="cl">–</b></div><div>max ÷ mean load<b id="mm">–</b></div></div>
+        <p class="cap">Dashed line: the fair share, 1 ÷ n of all picks. Blue: near fair. Amber: more than twice fair. Grey: almost unused.</p></div>
+      <div class="card"><h2>max ÷ mean load over training</h2><canvas id="hist" width="840" height="120"></canvas></div>
+    </div>
+  </div>
+  <footer>A toy, not the paper's model. Tokens are 8-number vectors from 12 clusters, the target is a shared linear function plus a small per-cluster offset, and each expert is one linear unit. The gate starts from all-zero W<sub>g</sub> and W<sub>noise</sub> (Appendix A). Gradients flow to the kept gate logits through the softmax (eq. 3); the load loss uses the smooth estimate P(x, i) of eq. 9 with its threshold held fixed. CV² uses the sample variance. Batch 32, plain SGD.<br>
+  Source: Noam Shazeer, Azalia Mirhoseini, Krzysztof Maziarz, Andy Davis, Quoc Le, Geoffrey Hinton, Jeff Dean, “Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer”, ICLR 2017, https://arxiv.org/abs/1701.06538. Equations 3–5 (p. 4), 6–7 (p. 5), 8–11 and Table 6 (p. 13). HackerPapers companion.</footer>
+</main>
+<script>
+const $ = (i) => document.getElementById(i), col = (v) => getComputedStyle(document.body).getPropertyValue(v).trim();
+const D = 8, B = 32, NC = 12, LR = 0.05, WIN = 20;
+let rng, n, k, Wg, Wn, E, Eb, CL, CO, steps, win, hist, last, playing = false;
+const mk = (s) => () => (s = (s * 16807) % 2147483647) / 2147483647;
+const gauss = () => Math.sqrt(-2 * Math.log(1 - rng() * .9999999)) * Math.cos(2 * Math.PI * rng());
+const sp = (z) => z > 20 ? z : Math.log1p(Math.exp(z)), sig = (z) => 1 / (1 + Math.exp(-z));
+const Phi = (z) => 0.5 * (1 + erf(z / Math.SQRT2)), phi = (z) => Math.exp(-z * z / 2) / Math.sqrt(2 * Math.PI);
+function erf(x) { const s = Math.sign(x); x = Math.abs(x); const t = 1 / (1 + .3275911 * x); return s * (1 - (((((1.061405429 * t - 1.453152027) * t) + 1.421413741) * t - .284496736) * t + .254829592) * t * Math.exp(-x * x)); }
+function reset() {
+  n = +$("n").value; k = Math.min(+$("k").value, n); rng = mk(+$("s").value * 7919 + 1);
+  Wg = Array.from({ length: D }, () => new Float64Array(n)); Wn = Array.from({ length: D }, () => new Float64Array(n));   // all zeros (Appendix A)
+  E = Array.from({ length: n }, () => Float64Array.from({ length: D }, () => gauss() * .1)); Eb = new Float64Array(n);
+  CL = Array.from({ length: NC }, () => Float64Array.from({ length: D }, () => gauss())); CO = Float64Array.from({ length: NC }, () => gauss() * .5);
+  steps = 0; win = []; hist = []; last = null; draw();
+}
+const A = Float64Array.from([.9, -.6, .4, .7, -.3, .5, -.8, .2]);
+function token() { const c = Math.floor(rng() * NC), x = CL[c].map((v) => v + gauss() * .4); let t = CO[c]; for (let d = 0; d < D; d++) t += A[d] * x[d]; return { x, t }; }
+function gate(x, train) {
+  const clean = new Float64Array(n), raw = new Float64Array(n), std = new Float64Array(n), eps = new Float64Array(n), H = new Float64Array(n);
+  for (let i = 0; i < n; i++) { let a = 0, b = 0; for (let d = 0; d < D; d++) { a += x[d] * Wg[d][i]; b += x[d] * Wn[d][i]; } clean[i] = a; raw[i] = b; std[i] = sp(b);
+    eps[i] = $("noise").checked ? gauss() : 0; H[i] = a + eps[i] * std[i]; }                       // eq. 4
+  const ord = [...H.keys()].sort((a, b) => H[b] - H[a]), keep = ord.slice(0, k);                       // eq. 5 KeepTopK
+  const mx = H[keep[0]], ex = keep.map((i) => Math.exp(H[i] - mx)), s = ex.reduce((a, b) => a + b, 0), G = new Float64Array(n);
+  keep.forEach((i, j) => G[i] = ex[j] / s);                                                             // eq. 3
+  const P = new Float64Array(n), thrIn = k < n ? H[ord[k]] : -Infinity, thrOut = H[ord[k - 1]];
+  for (let i = 0; i < n; i++) { const thr = H[i] >= thrOut ? thrIn : thrOut; P[i] = $("noise").checked && k < n ? Phi((clean[i] - thr) / std[i]) : (G[i] > 0 ? 1 : 0); }   // eq. 9
+  return { clean, raw, std, eps, H, keep, G, P, thrIn, thrOut };
+}
+const cv2 = (v) => { const m = v.reduce((a, b) => a + b, 0) / v.length; let q = 0; for (const x of v) q += (x - m) ** 2; q /= v.length - 1; return { c: q / (m * m + 1e-12), m, q }; };
+const dcv2 = (v) => { const { m, q } = cv2(v), N = v.length; return v.map((x) => 2 * (x - m) / (N - 1) / (m * m + 1e-12) - 2 * q / (m ** 3 + 1e-12) / N); };
+function batch() {
+  const toks = Array.from({ length: B }, token), gs = toks.map((o) => gate(o.x, true));
+  const imp = new Float64Array(n), load = new Float64Array(n), cnt = new Float64Array(n);
+  gs.forEach((g) => { for (let i = 0; i < n; i++) { imp[i] += g.G[i]; load[i] += g.P[i]; cnt[i] += g.G[i] > 0; } });
+  const wi = +$("wi").value / 10, wl = +$("wl").value / 10, dI = wi ? dcv2(imp) : null, dL = wl ? dcv2(load) : null;
+  const gWg = Array.from({ length: D }, () => new Float64Array(n)), gWn = Array.from({ length: D }, () => new Float64Array(n));
+  toks.forEach(({ x, t }, b) => {
+    const g = gs[b], out = new Float64Array(n); let y = 0;
+    for (const i of g.keep) { let e = Eb[i]; for (let d = 0; d < D; d++) e += E[i][d] * x[d]; out[i] = e; y += g.G[i] * e; }   // eq. 1
+    const dy = 2 * (y - t) / B;
+    for (const i of g.keep) { const ge = dy * g.G[i]; for (let d = 0; d < D; d++) E[i][d] -= LR * ge * x[d]; Eb[i] -= LR * ge; }
+    const dG = new Float64Array(n); for (const i of g.keep) dG[i] = dy * out[i] + (dI ? wi * dI[i] : 0);
+    const dH = new Float64Array(n); for (const l of g.keep) { let s = 0; for (const i of g.keep) s += dG[i] * g.G[i] * ((i === l) - g.G[l]); dH[l] = s; }
+    const dClean = Float64Array.from(dH), dStd = new Float64Array(n); for (let i = 0; i < n; i++) dStd[i] = dH[i] * g.eps[i];
+    if (dL && $("noise").checked && k < n) for (let i = 0; i < n; i++) { const thr = g.H[i] >= g.thrOut ? g.thrIn : g.thrOut, z = (g.clean[i] - thr) / g.std[i], f = phi(z) / g.std[i];
+      dClean[i] += wl * dL[i] * f; dStd[i] += wl * dL[i] * (-f * z); }
+    for (let i = 0; i < n; i++) { const dr = dStd[i] * sig(g.raw[i]); for (let d = 0; d < D; d++) { gWg[d][i] += dClean[i] * x[d]; gWn[d][i] += dr * x[d]; } }
+  });
+  for (let d = 0; d < D; d++) for (let i = 0; i < n; i++) { Wg[d][i] -= LR * gWg[d][i]; Wn[d][i] -= LR * gWn[d][i]; }
+  steps++; win.push({ imp, load, cnt }); if (win.length > WIN) win.shift(); last = { x: toks[0].x, g: gs[0] };
+  const L = sum("load"); hist.push(Math.max(...L) / (L.reduce((a, b) => a + b, 0) / n)); if (hist.length > 600) hist.shift();
+}
+const sum = (key) => { const s = new Float64Array(n); for (const w of win) for (let i = 0; i < n; i++) s[i] += w[key][i]; return s; };
+function bars(el, vals, colors) { [...el.querySelectorAll("i")].forEach((e) => e.remove()); const mx = Math.max(...vals.map(Math.abs), 1e-9);
+  vals.forEach((v, i) => { const e = document.createElement("i"); e.style.height = Math.max(.5, 100 * Math.abs(v) / mx) + "%"; e.style.background = colors[i]; el.appendChild(e); }); return mx; }
+function draw() {
+  $("nv").textContent = n; $("kv").textContent = k; $("wiv").textContent = (+$("wi").value / 10).toFixed(1); $("wlv").textContent = (+$("wl").value / 10).toFixed(1); $("sv").textContent = $("s").value;
+  $("st").textContent = steps;
+  if (last) { const g = last.g, lo = Math.min(...g.H); bars($("hb"), [...g.H].map((h) => h - lo + .05), [...g.H].map((_, i) => g.G[i] > 0 ? col("--am") : col("--gy")));
+    $("hcap").innerHTML = `Bar height: the noisy score H(x)<sub>i</sub>, shifted so the lowest is at zero. Amber: the top ${k} kept. Gate values: ` + g.keep.map((i) => `E${i + 1} = ${g.G[i].toFixed(2)}`).join(", ") + ". All other gates are exactly 0, so those experts are never run."; }
+  else { [...$("hb").querySelectorAll("i")].forEach((e) => e.remove()); $("hcap").textContent = "Press Play or Step to send tokens through the gate."; }
+  const C = win.length ? sum("cnt") : new Float64Array(n), tot = C.reduce((a, b) => a + b, 0) || 1, sh = [...C].map((c) => c / tot), fair = k / n / k;
+  const order = [...sh.keys()].sort((a, b) => sh[b] - sh[a]), sv = order.map((i) => sh[i]);
+  const mx = bars($("lb"), sv.length && tot > 1 ? sv : Array(n).fill(1 / n), sv.map((v) => v > 2 * fair ? col("--am") : v < .2 * fair ? col("--gy") : col("--bl")));
+  $("fair").style.bottom = Math.min(100, 100 * fair / mx) + "%";
+  if (win.length) { $("ci").textContent = Math.sqrt(cv2(sum("imp")).c).toFixed(2); $("cl").textContent = Math.sqrt(cv2(sum("load")).c).toFixed(2); $("mm").textContent = hist[hist.length - 1].toFixed(2) + "×"; }
+  else ["ci", "cl", "mm"].forEach((i) => $(i).textContent = "–");
+  const cv = $("hist"), c = cv.getContext("2d"), W = cv.width, H = cv.height; c.clearRect(0, 0, W, H);
+  const top = Math.max(4, ...hist); c.strokeStyle = col("--gy"); c.lineWidth = 1; c.beginPath(); c.moveTo(0, H - H / top); c.lineTo(W, H - H / top); c.stroke();
+  c.strokeStyle = col("--am"); c.lineWidth = 2; c.beginPath(); hist.forEach((v, i) => { const X = i / 599 * W, Y = H - (v / top) * (H - 6); i ? c.lineTo(X, Y) : c.moveTo(X, Y); }); c.stroke();
+  c.fillStyle = col("--tx3"); c.font = "13px Segoe UI"; c.fillText(`1× = even · top of chart ${top.toFixed(1)}×`, 8, 16);
+}
+function loop() { if (!playing) return; for (let r = 0; r < 4; r++) batch(); draw(); requestAnimationFrame(loop); }
+$("play").addEventListener("click", () => { playing = !playing; $("play").textContent = playing ? "Pause" : "Play"; loop(); });
+$("step").addEventListener("click", () => { batch(); draw(); });
+$("reset").addEventListener("click", reset);
+["n", "k", "s"].forEach((i) => $(i).addEventListener("input", reset)); ["wi", "wl", "noise"].forEach((i) => $(i).addEventListener("input", draw));
+$("mode").addEventListener("click", () => { document.body.classList.toggle("light"); $("mode").textContent = document.body.classList.contains("light") ? "Dark" : "Light"; draw(); });
+if (document.body.classList.contains("light")) $("mode").textContent = "Dark";
+reset();
+if (location.hash.startsWith("#run")) { const m = location.hash.match(/run(\d+)/), w = location.hash.match(/w(\d+)/); if (w) { $("wi").value = $("wl").value = w[1]; draw(); } for (let r = 0; r < +(m ? m[1] : 300); r++) batch(); draw(); }
+</script></body></html>

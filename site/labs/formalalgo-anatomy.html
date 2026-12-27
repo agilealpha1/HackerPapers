@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Formal Algorithms for Transformers · Algorithm 4, step by step</title>
+<style>
+  :root { --bg:#0E1117; --panel:#151A23; --edge:#2A3242; --tx:#ECEFF4; --tx2:#C5CBD6; --tx3:#A9B1C0; --dim:#2A3242;
+          --bl:#58C4DD; --am:#E8A33D; --rd:#FC6255; --gr:#83C167; }
+  body.light { --bg:#EEF1F5; --panel:#FFFFFF; --edge:#D3D8E0; --tx:#1B1F27; --tx2:#424956; --tx3:#5E6573; --dim:#D3D8E0;
+          --bl:#1F7FA0; --am:#A86A0E; --rd:#C8362B; --gr:#3F8A2A; }
+  * { box-sizing:border-box; } body { margin:0; background:var(--bg); color:var(--tx); font-family:"Segoe UI", system-ui, sans-serif; }
+  main { max-width:1180px; margin:0 auto; padding:40px 28px 60px; }
+  h1 { font-size:34px; margin:0 0 6px; } .lede { color:var(--tx2); font-size:17px; margin:0 0 26px; max-width:780px; line-height:1.5; }
+  .row { display:grid; grid-template-columns:380px 1fr; gap:28px; align-items:start; }
+  .alg { background:var(--panel); border:1px solid var(--edge); padding:16px 18px; font-family:Consolas, monospace; font-size:15px; line-height:2; }
+  .alg button { all:unset; display:block; cursor:pointer; padding:0 8px; color:var(--tx3); } .alg button[aria-pressed="true"] { color:var(--tx); background:color-mix(in srgb, var(--am) 18%, transparent); }
+  .alg button:focus-visible { outline:2px solid var(--am); } .alg b { font-weight:400; color:var(--tx3); margin-right:12px; }
+  .ctl { margin-top:18px; background:var(--panel); border:1px solid var(--edge); padding:14px 18px; font-size:15px; color:var(--tx2); }
+  .ctl label { display:flex; justify-content:space-between; gap:10px; margin:8px 0; align-items:center; } .ctl input[type=range] { width:170px; }
+  .grid { display:grid; gap:3px; } .grid div { aspect-ratio:1; display:flex; align-items:center; justify-content:center; font-size:11px; font-family:Consolas, monospace; color:var(--tx); }
+  .cap { font-size:15px; color:var(--tx2); margin:12px 0 0; line-height:1.5; } .cap strong { color:var(--tx); }
+  .axes { display:flex; justify-content:space-between; font-size:13px; color:var(--tx3); margin:6px 0; }
+  .toggle { position:fixed; top:16px; right:16px; font:inherit; font-size:14px; padding:8px 12px; background:var(--panel); color:var(--tx2); border:1px solid var(--edge); cursor:pointer; }
+  footer { margin-top:36px; font-size:14px; color:var(--tx3); line-height:1.6; }
+  @media (max-width:860px) { .row { grid-template-columns:1fr; } }
+</style></head><body>
+<button class="toggle" id="mode">Light</button>
+<main>
+  <h1>Attention, six lines at a time</h1>
+  <p class="lede">Algorithm 4 of Phuong &amp; Hutter (2022), computed live on random queries and keys. Click a line to see the score matrix after it. Columns are queries t<sub>x</sub>, rows are keys t<sub>z</sub>, the paper's layout (S = KᵀQ).</p>
+  <div class="row">
+    <div>
+      <div class="alg" id="alg">
+        <button data-k="0"><b>1–3</b>Q, K, V ← W·X + b</button>
+        <button data-k="1"><b>4</b>S ← KᵀQ</button>
+        <button data-k="2"><b>5</b>if ¬Mask[t<sub>z</sub>,t<sub>x</sub>]: S ← −∞</button>
+        <button data-k="3"><b>6</b>softmax(S/√d<sub>attn</sub>) over t<sub>z</sub></button>
+      </div>
+      <div class="ctl">
+        <label>tokens ℓ <input type="range" id="n" min="4" max="14" value="8"><span id="nv">8</span></label>
+        <label>d<sub>attn</sub> <input type="range" id="d" min="1" max="32" value="8"><span id="dv">8</span></label>
+        <label>mask <select id="m"><option value="causal">GPT: [[t<sub>z</sub> ≤ t<sub>x</sub>]]</option><option value="none">BERT: Mask ≡ 1</option></select></label>
+        <label>random seed <input type="range" id="s" min="1" max="50" value="9"><span id="sv">9</span></label>
+      </div>
+    </div>
+    <div><div class="axes"><span>↓ key t<sub>z</sub></span><span>query t<sub>x</sub> →</span></div><div class="grid" id="g"></div><p class="cap" id="cap"></p></div>
+  </div>
+  <footer>Source: Phuong &amp; Hutter 2022, “Formal Algorithms for Transformers”, DeepMind, arXiv 2207.09238, Algorithm 4 and eqs. (2)–(3), p. 6. Values are random (seeded), the arithmetic is the paper's. Companion to the HackerPapers video.</footer>
+</main>
+<script>
+const $ = (i) => document.getElementById(i); let K = 3;
+const rng = (seed) => () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+function draw() {
+  const n = +$("n").value, d = +$("d").value, seed = +$("s").value, causal = $("m").value === "causal"; $("nv").textContent = n; $("dv").textContent = d; $("sv").textContent = seed;
+  const r = rng(seed * 7919), Q = Array.from({ length: d }, () => Array.from({ length: n }, () => r() * 2 - 1)), Km = Array.from({ length: d }, () => Array.from({ length: n }, () => r() * 2 - 1));
+  const S = Array.from({ length: n }, (_, z) => Array.from({ length: n }, (_, x) => Q.reduce((s, q, i) => s + Km[i][z] * q[x], 0)));
+  const A = Array.from({ length: n }, () => Array(n).fill(0));
+  for (let x = 0; x < n; x++) { let mx = -1e9; for (let z = 0; z < n; z++) if (!causal || z <= x) mx = Math.max(mx, S[z][x] / Math.sqrt(d)); let s = 0;
+    for (let z = 0; z < n; z++) if (!causal || z <= x) { A[z][x] = Math.exp(S[z][x] / Math.sqrt(d) - mx); s += A[z][x]; } for (let z = 0; z < n; z++) A[z][x] /= s; }
+  const cs = getComputedStyle(document.body), col = (v) => cs.getPropertyValue(v).trim(), g = $("g"); g.style.gridTemplateColumns = `repeat(${n}, 1fr)`; g.innerHTML = "";
+  for (let z = 0; z < n; z++) for (let x = 0; x < n; x++) { const e = document.createElement("div"), masked = causal && z > x;
+    if (K === 0) { e.style.background = col("--dim"); }
+    else if (K >= 2 && masked) { e.style.background = `color-mix(in srgb, ${col("--rd")} 55%, transparent)`; e.textContent = K === 3 ? "0" : "−∞"; }
+    else if (K === 3) { e.style.background = `color-mix(in srgb, ${col("--am")} ${Math.round(12 + 88 * Math.sqrt(A[z][x]))}%, transparent)`; e.textContent = A[z][x].toFixed(2); }
+    else { const v = S[z][x]; e.style.background = `color-mix(in srgb, ${col(v >= 0 ? "--bl" : "--dim")} ${Math.round(20 + 80 * Math.min(1, Math.abs(v) / 3))}%, transparent)`; e.textContent = v.toFixed(1); }
+    g.appendChild(e); }
+  [...$("alg").children].forEach((b) => b.setAttribute("aria-pressed", +b.dataset.k === K));
+  $("cap").innerHTML = [`<strong>${n} tokens, d<sub>attn</sub> = ${d}.</strong> Each token gets a query, key and value vector.`, "<strong>One score per key–query pair.</strong> Blue: positive, grey: negative.", causal ? "<strong>The causal mask.</strong> A query may only use keys at its own position or earlier." : "<strong>No mask.</strong> BERT lets every token see every other token.", "<strong>Each column now sums to 1.</strong> Try d<sub>attn</sub> = 1 vs 32: dividing by √d<sub>attn</sub> keeps the softmax from saturating."][K];
+}
+$("alg").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) { K = +b.dataset.k; draw(); } });
+["n", "d", "m", "s"].forEach((i) => $(i).addEventListener("input", draw));
+$("mode").addEventListener("click", () => { document.body.classList.toggle("light"); $("mode").textContent = document.body.classList.contains("light") ? "Dark" : "Light"; draw(); });
+if (document.body.classList.contains("light")) $("mode").textContent = "Dark";
+draw();
+</script></body></html>
