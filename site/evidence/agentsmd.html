@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence — Evaluating AGENTS.md (Gloaguen et al. 2026, arXiv 2602.11988) · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">agentsmd</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Evidence — Evaluating AGENTS.md (Gloaguen et al. 2026, arXiv 2602.11988)</h1>
+      <div style="margin-top:16px"><a href="https://github.com/agilealpha1/HackerPapers/tree/main/experiments/agentsmd" target="_blank" rel="noopener" style="display:inline-block;background:#172033;border:1px solid #58c4dd;color:#58c4dd;padding:8px 16px;border-radius:10px;text-decoration:none;font-weight:700;font-size:14px">View Experiment Code &amp; Raw Data on GitHub &rarr;</a></div>
+    </div>
+    <article class="content">
+      <p>Paper: source/paper/2602.11988.pdf (text: source/paper/p.txt). Page numbers are the PDF&#x27;s. Reading notes: source/NOTES.md.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Ch</th>
+<th>On screen / narration</th>
+<th>Source</th>
+</tr></thead><tbody>
+<tr>
+<td>1</td>
+<td>over 60,000 open-source repositories carry a context file</td>
+<td>Sec. 1, p. 1 (citing agents.md)</td>
+</tr>
+<tr>
+<td>1</td>
+<td>AGENTS.md, CLAUDE.md; agent makers recommend them; agents write one with /init</td>
+<td>Sec. 1, pp. 1–2; Sec. 3.2, p. 4</td>
+</tr>
+<tr>
+<td>1</td>
+<td>ETH Zurich and LogicStar.ai; four coding agents</td>
+<td>title page; Sec. 4.1, p. 5</td>
+</tr>
+<tr>
+<td>1</td>
+<td>hero towers: SWE-bench Lite steps per task 54.4/12.5/40.9/29.7 → 57.2/12.7/45.2/32.2; one slab per step</td>
+<td>Table 2, p. 6</td>
+</tr>
+<tr>
+<td>1</td>
+<td>hero green bars: success 59.9/56.6/47.7/31.1 → 58.7/54.4/47.6/32.4 %</td>
+<td>Table 5, p. 15</td>
+</tr>
+<tr>
+<td>1</td>
+<td>&quot;+20% cost&quot;, −0.5 points success, p = 0.87</td>
+<td>Sec. 4.2 and Tables 2–3, p. 6</td>
+</tr>
+<tr>
+<td>1</td>
+<td>600 tiles = 60,000 repos at 100 per tile</td>
+<td>illustrative scale for the p. 1 count</td>
+</tr>
+<tr>
+<td>2</td>
+<td>a context file holds an overview, build/test commands, style rules</td>
+<td>Sec. 1, p. 1</td>
+</tr>
+<tr>
+<td>2</td>
+<td>sample AGENTS.md and /init terminal output</td>
+<td>illustrative, written for this video</td>
+</tr>
+<tr>
+<td>2</td>
+<td>format formalised in August 2025</td>
+<td>Sec. 3.2, p. 4</td>
+</tr>
+<tr>
+<td>2</td>
+<td>developer files: 641 words on average (24–2,003), 9.7 sections (1–29)</td>
+<td>Table 1, p. 5</td>
+</tr>
+<tr>
+<td>3</td>
+<td>12 Python repos, 5,694 PRs → 138 tasks; tasks per repo (17, 16, 14, 14, 13, 12, 12, 11, 10, 10, 6, 3)</td>
+<td>Sec. 3.2 and Fig. 2, pp. 3–5</td>
+</tr>
+<tr>
+<td>3</td>
+<td>task descriptions rewritten by an agent; new tests fail before / pass after; manual review</td>
+<td>Sec. 3.2, pp. 4–5; App. C</td>
+</tr>
+<tr>
+<td>3</td>
+<td>tests cover 75% of changed code on average</td>
+<td>Table 1, p. 5</td>
+</tr>
+<tr>
+<td>3</td>
+<td>three settings (none / LLM / Dev); SWE-bench Lite 300 tasks, 11 repos, no developer files</td>
+<td>Sec. 4.1, p. 5</td>
+</tr>
+<tr>
+<td>3</td>
+<td>four agents: Claude Code + Sonnet-4.5, Codex + GPT-5.2 and GPT-5.1 mini, Qwen Code + Qwen3-30B-Coder; one sample per task</td>
+<td>Sec. 4.1, p. 5</td>
+</tr>
+<tr>
+<td>4</td>
+<td>success rates ± SE for every model, setting and benchmark (Three.js bars)</td>
+<td>Table 5, p. 15 (the table labels CTXBENCH &quot;PLAN-BENCH&quot;) and Fig. 3, p. 6</td>
+</tr>
+<tr>
+<td>4</td>
+<td>LLM files lower success in 5 of 8 settings; −0.5 (SWE-bench) and −2 (CTXBENCH) points on average; Dev +2.4</td>
+<td>Sec. 4.2, p. 6</td>
+</tr>
+<tr>
+<td>4</td>
+<td>p-values 0.87, 0.37, 0.21, 0.038 (two-sided Cochran-Mantel-Haenszel)</td>
+<td>Table 3, p. 6</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Dev files help every agent but Claude Code</td>
+<td>Sec. 4.2, p. 6</td>
+</tr>
+<tr>
+<td>5</td>
+<td>+2.45 / +3.92 steps with LLM files, +3.34 with Dev files</td>
+<td>Sec. 4.2, p. 6</td>
+</tr>
+<tr>
+<td>5</td>
+<td>cost per task SWE-bench Lite: $1.30→1.51, 0.32→0.43, 0.18→0.22, 0.12→0.13</td>
+<td>Table 2, p. 6</td>
+</tr>
+<tr>
+<td>5</td>
+<td>cost +20% (SWE-bench) and +23% (CTXBENCH) with LLM files; Dev up to +19%</td>
+<td>Sec. 4.2, p. 6</td>
+</tr>
+<tr>
+<td>5</td>
+<td>reasoning tokens GPT-5.2 +22% / +14%, GPT-5.1 mini +10% / +10%; Dev +20% / +2%</td>
+<td>Fig. 6, p. 8</td>
+</tr>
+<tr>
+<td>6</td>
+<td>uv used 1.6 times per instance when mentioned vs fewer than 0.01; repo-specific tools 2.5 vs fewer than 0.05</td>
+<td>Sec. 4.3, p. 8</td>
+</tr>
+<tr>
+<td>6</td>
+<td>more testing, more search, more repo tools (Fig. 5 reproduced)</td>
+<td>Fig. 5, p. 8</td>
+</tr>
+<tr>
+<td>6</td>
+<td>overviews don&#x27;t speed up finding the files to change: mostly more steps with a file, significantly for GPT-5.1 mini (Fig. 4 reproduced)</td>
+<td>Sec. 4.2–4.3 and Fig. 4, p. 7</td>
+</tr>
+<tr>
+<td>6</td>
+<td>with all documentation removed, LLM files improve success by 2.7% on average (Claude Code excluded)</td>
+<td>App. B and Fig. 12, p. 16</td>
+</tr>
+<tr>
+<td>7</td>
+<td>our miniature test</td>
+<td>OUR TEST, below</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Python only; success only, not efficiency or security</td>
+<td>Sec. 5 (Limitations), p. 9</td>
+</tr>
+<tr>
+<td>8</td>
+<td>one sample per agent per task</td>
+<td>Sec. 4.1, p. 5</td>
+</tr>
+<tr>
+<td>8</td>
+<td>advice: omit LLM-generated files for now; only add what the codebase doesn&#x27;t already say</td>
+<td>Sec. 1, p. 2; Sec. 6, p. 9</td>
+</tr>
+<tr>
+<td>8</td>
+<td>example &quot;skip / keep&quot; files</td>
+<td>illustrative, written for this video</td>
+</tr>
+</tbody></table></div>
+<p>Inconsistency noticed: the introduction&#x27;s summary figure for the LLM-file effect does not match Tables 3 and 5; the video uses the table values.</p>
+<h2>Our own test (not from the paper)</h2>
+<p>One Colab job, Tesla T4, 5057 s for the experiment. Model Qwen/Qwen2.5-Coder-3B-Instruct (the job picks 7B only with at least 22 GB of GPU memory; the T4 got 3B). Scripts: scripts/minirepos.py (12 repos, 24 tasks, validated by scripts/validate_repos.py: every hidden test fails on the base repo and passes with the reference fix) and scripts/_colab_ctx_src.py. Raw output: sim/result.json.</p>
+<p>Setup. Each repo is a few small Python files plus a README. For each repo the model first writes its own AGENTS.md from an /init-style prompt (greedy, one file per repo; median 254 words); the hand-written file is 19–34 words and states the repo&#x27;s one house rule. Every task is then answered in one shot with the full repo in the prompt, no tools, no test runs: 24 tasks × 3 settings × 5 samples (temperature 0.7, top-p 0.9) = 360 answers, graded by hidden tests in a fresh directory (20 s timeout). Half the tasks are ordinary bug fixes; half only pass if the fix uses the house rule (e.g. money.round_half_up).</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Tasks</th>
+<th>no file</th>
+<th>model&#x27;s own file</th>
+<th>hand-written</th>
+</tr></thead><tbody>
+<tr>
+<td>all 24</td>
+<td>21.7% ± 4.5</td>
+<td>37.5% ± 6.8</td>
+<td>48.3% ± 6.1</td>
+</tr>
+<tr>
+<td>ordinary (12)</td>
+<td>25.0% ± 7.0</td>
+<td>43.3% ± 11.0</td>
+<td>53.3% ± 8.3</td>
+</tr>
+<tr>
+<td>house rule (12)</td>
+<td>18.3% ± 5.8</td>
+<td>31.7% ± 8.3</td>
+<td>43.3% ± 9.2</td>
+</tr>
+</tbody></table></div>
+<p>Success = mean over tasks of the per-task pass rate; ± one standard error over tasks.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Paired bootstrap over tasks (10,000 resamples)</th>
+<th>difference</th>
+<th>95% CI</th>
+<th>p</th>
+</tr></thead><tbody>
+<tr>
+<td>all: own file − none</td>
+<td>+15.8</td>
+<td>-1.7 to 32.5</td>
+<td>0.086</td>
+</tr>
+<tr>
+<td>all: hand-written − none</td>
+<td>+26.7</td>
+<td>11.7 to 40.8</td>
+<td>0.001</td>
+</tr>
+<tr>
+<td>all: hand-written − own file</td>
+<td>+10.8</td>
+<td>-2.5 to 24.2</td>
+<td>0.12</td>
+</tr>
+<tr>
+<td>plain: own file − none</td>
+<td>+18.3</td>
+<td>-3.3 to 40.0</td>
+<td>0.108</td>
+</tr>
+<tr>
+<td>plain: hand-written − none</td>
+<td>+28.3</td>
+<td>3.3 to 51.7</td>
+<td>0.031</td>
+</tr>
+<tr>
+<td>plain: hand-written − own file</td>
+<td>+10.0</td>
+<td>-20.0 to 36.7</td>
+<td>0.492</td>
+</tr>
+<tr>
+<td>convention: own file − none</td>
+<td>+13.3</td>
+<td>-3.3 to 31.7</td>
+<td>0.159</td>
+</tr>
+<tr>
+<td>convention: hand-written − none</td>
+<td>+25.0</td>
+<td>5.0 to 45.0</td>
+<td>0.019</td>
+</tr>
+<tr>
+<td>convention: hand-written − own file</td>
+<td>+11.7</td>
+<td>-16.7 to 40.0</td>
+<td>0.412</td>
+</tr>
+</tbody></table></div>
+<p>Prompt length (input + output tokens per answer): 503.0 with no file, 912.8 with the model&#x27;s own file (+81.5%), 580.7 hand-written (+15.4%). Answers with no usable patch (no <code># file:</code> block that changed a file): 41% no file, 38% own file, 28% hand-written. Answers that call the repo&#x27;s helper on house-rule tasks: 43.3% / 58.3% / 71.7%.</p>
+<p>Reading. Unlike the paper, both files helped this model, on ordinary fixes as much as on house-rule tasks, and only the hand-written file&#x27;s gain is significant. The setup differs from the paper&#x27;s in ways that favour context files: a 3B model, one look at the code, no tools to explore or run tests, and many no-file answers that never produced a usable patch. The narration says so and offers the missing tools as a possible reason, not a proven one.</p>
+    </article>
+  </div>
+</body>
+</html>

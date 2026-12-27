@@ -30,7 +30,7 @@ Changed from the first attempt: a ReLU/LeakyReLU 1-32-32-1 / 1-64-64-1 setup col
 
 **E2 — saturation.** D trained 400 steps against an untrained G; D rates the fakes 1.96% real. Mean |∂/∂x| reaching each of 4,096 fakes: log(1 − D) (Eq. 1) 0.263, −log D (the fix) 10.70 → ratio 40.7 ("× 41"). Full training runs with the saturating loss also converged on this toy (final JSD 0.069, 0.055, 0.060), so the video claims only the early gradient gap, not failure.
 
-**E3 — MNIST at the paper's size.** G 100-1200-1200-784 (ReLU, sigmoid out), z ~ U(−1, 1)^100; D maxout 240×5, 240×5, dropout 0.2 / 0.5. Trained on the first 50k training digits.
+**E3 — MNIST at the authors' network sizes** (from their released code, https://github.com/goodfeli/adversarial; the paper itself states only rectifier/sigmoid G and maxout + dropout D). G 100-1200-1200-784 (ReLU, sigmoid out), z ~ U(−1, 1)^100; D maxout 240×5, 240×5, dropout 0.2 / 0.5. Trained on the first 50k training digits.
 - Run A: Adam lr 2e-4, β1 0.5 (Adam is from 2015, after the paper), 60 epochs, 188 s. Parzen window on 10,000 samples, σ chosen from {0.08 … 0.3} on 2,000 held-out digits (best 0.20), scored on the 10,000 test digits: **142.7 ± 1.9** vs the paper's 225 ± 2.
 - Real training digits scored the same way (σ 0.18): **244.4 ± 1.8**.
 - Run B: momentum SGD in the paper's style: losses became NaN by epoch 10; no score. Shown on screen as diverged.

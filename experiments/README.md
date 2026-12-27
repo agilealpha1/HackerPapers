@@ -6,7 +6,9 @@ Every subfolder is automatically sanitized (zero local paths, zero tokens, zero 
 
 | Paper Folder | Title | Assets | Fact-Check |
 | :--- | :--- | :--- | :--- |
+| [`agentsmd`](./agentsmd/) | Evidence — Evaluating AGENTS.md (Gloaguen et al. 2026, arXiv 2602.11988) | 2 scripts · 1 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/agentsmd.html) |
 | [`brainchatgpt`](./brainchatgpt/) | Evidence — Your Brain on ChatGPT (arXiv 2506.08872) | 1 scripts · 6 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/brainchatgpt.html) |
+| [`coconut`](./coconut/) | Evidence — Coconut (Hao et al. 2024, arXiv 2412.06769v4) | 3 scripts · 1 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/coconut.html) |
 | [`formalalgo`](./formalalgo/) | Evidence — Formal Algorithms for Transformers (Phuong & Hutter 2022, arXiv 2207.09238) | 2 scripts · 2 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/formalalgo.html) |
 | [`gans`](./gans/) | Evidence — Generative Adversarial Nets (Goodfellow et al. 2014, arXiv 1406.2661) | 2 scripts · 1 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/gans.html) |
 | [`generalization`](./generalization/) | Evidence | 1 scripts · 7 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/generalization.html) |

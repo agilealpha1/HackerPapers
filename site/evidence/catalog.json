@@ -1,5 +1,10 @@
 [
   {
+    "slug": "agentsmd",
+    "title": "Evidence — Evaluating AGENTS.md (Gloaguen et al. 2026, arXiv 2602.11988)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/agentsmd.html"
+  },
+  {
     "slug": "aqlm",
     "title": "AQLM explainer: evidence ledger",
     "url": "https://agilealpha1.github.io/HackerPapers/evidence/aqlm.html"
@@ -38,6 +43,11 @@
     "slug": "chinchilla",
     "title": "Chinchilla explainer: evidence ledger",
     "url": "https://agilealpha1.github.io/HackerPapers/evidence/chinchilla.html"
+  },
+  {
+    "slug": "coconut",
+    "title": "Evidence — Coconut (Hao et al. 2024, arXiv 2412.06769v4)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/coconut.html"
   },
   {
     "slug": "cot",

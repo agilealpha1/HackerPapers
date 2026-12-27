@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence — Coconut (Hao et al. 2024, arXiv 2412.06769v4) · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">coconut</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Evidence — Coconut (Hao et al. 2024, arXiv 2412.06769v4)</h1>
+      <div style="margin-top:16px"><a href="https://github.com/agilealpha1/HackerPapers/tree/main/experiments/coconut" target="_blank" rel="noopener" style="display:inline-block;background:#172033;border:1px solid #58c4dd;color:#58c4dd;padding:8px 16px;border-radius:10px;text-decoration:none;font-weight:700;font-size:14px">View Experiment Code &amp; Raw Data on GitHub &rarr;</a></div>
+    </div>
+    <article class="content">
+      <p>Paper: source/paper/2412.06769.pdf (text: source/paper/p.txt). Page numbers are the PDF&#x27;s. Reading notes: NOTES.md. Code by the authors: <a href="https://github.com/facebookresearch/coconut" target="_blank" rel="noopener">https://github.com/facebookresearch/coconut</a></p>
+<div class="table-wrap"><table><thead><tr>
+<th>Ch</th>
+<th>On screen / narration</th>
+<th>Source</th>
+</tr></thead><tbody>
+<tr>
+<td>1</td>
+<td>reasoning in words: one token from the vocabulary per step</td>
+<td>Sec. 1, p. 1</td>
+</tr>
+<tr>
+<td>1</td>
+<td>hero graph: Alex, children and grandchildren, target bompus; CoT path lempus → scrompus → yumpus, invented edge to rempus → gorpus</td>
+<td>Fig. 4 and Fig. 5, p. 7 (layout traced from Fig. 5)</td>
+</tr>
+<tr>
+<td>1</td>
+<td>pillar heights = Coconut&#x27;s value after thought 1 (lempus .33, grimpus .32, zhorpus .16, sterpus .01) and thought 2 (rorpus .87, gwompus .12, …)</td>
+<td>Fig. 5, p. 7</td>
+</tr>
+<tr>
+<td>1</td>
+<td>77.5% → 97.0% (GPT-2, ProsQA, CoT → Coconut); 49.4 vs 14.2 tokens (&quot;less than a third&quot;)</td>
+<td>Table 1, p. 9</td>
+</tr>
+<tr>
+<td>1</td>
+<td>FAIR at Meta and UC San Diego; authors</td>
+<td>title page, p. 1</td>
+</tr>
+<tr>
+<td>2</td>
+<td>most CoT tokens serve fluency; same compute per token; language network largely inactive in reasoning tasks</td>
+<td>Sec. 1, p. 1</td>
+</tr>
+<tr>
+<td>2</td>
+<td>one word = one committed branch</td>
+<td>Sec. 1, p. 2 (motivation) and Fig. 4, p. 7</td>
+</tr>
+<tr>
+<td>3</td>
+<td>last hidden state (after the final norm) is the next input embedding between <code>&lt;bot&gt;</code> and <code>&lt;eot&gt;</code></td>
+<td>Sec. 3, Fig. 1, pp. 2–4</td>
+</tr>
+<tr>
+<td>3</td>
+<td>GPT-2 vocabulary 50,257 tokens</td>
+<td>GPT-2 tokenizer (Radford et al. 2019), not from the paper</td>
+</tr>
+<tr>
+<td>3</td>
+<td>fixed number of thoughts at test time (6 on ProsQA), then language</td>
+<td>Sec. 3, p. 5; Sec. 4.1, p. 5</td>
+</tr>
+<tr>
+<td>4</td>
+<td>w/o curriculum 76.1%, no-CoT 76.7%, Coconut 97.0%</td>
+<td>Table 1, p. 9; Sec. 5.3, p. 11</td>
+</tr>
+<tr>
+<td>4</td>
+<td>stages 0, 1, 2 … 6: the first k steps replaced by k thoughts; loss masked on question and thoughts; optimizer reset</td>
+<td>Sec. 3 and Fig. 2, p. 4</td>
+</tr>
+<tr>
+<td>5</td>
+<td>ProsQA: 23.0 nodes, 36.0 edges, shortest path 3.8; 17,886 / 300 / 500</td>
+<td>App. A, Tables 2–3, pp. 16–17</td>
+</tr>
+<tr>
+<td>5</td>
+<td>CoT 77.5% / 49.4 tokens, Coconut 97.0% / 14.2, iCoT 98.2% / 8.2, pause as thought 96.6%, No-CoT 76.7% / 8.2</td>
+<td>Table 1, p. 9</td>
+</tr>
+<tr>
+<td>6</td>
+<td>0.33 → 0.87 (Fig. 5 values), Fig. 7 reproduced</td>
+<td>Sec. 4.3–4.4, Figs. 5 and 7, pp. 7–8</td>
+</tr>
+<tr>
+<td>6</td>
+<td>&quot;resembles breadth first search&quot; is the authors&#x27; interpretation</td>
+<td>Sec. 4.3, p. 7</td>
+</tr>
+<tr>
+<td>7</td>
+<td>GSM8k: CoT 42.9%, Coconut 34.1%; tokens 25.0 vs 8.2</td>
+<td>Table 1, p. 9</td>
+</tr>
+<tr>
+<td>7</td>
+<td>time per problem (A100, batch 1): 0.26 s vs 0.09 s</td>
+<td>App. B, Table 4, p. 17</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Llama 3.2-3B 26.0 → 31.7, Llama 3-8B 42.2 → 43.6 (no-CoT → Coconut)</td>
+<td>App. C.2, Table 5, pp. 17–18</td>
+</tr>
+<tr>
+<td>8</td>
+<td>our miniature test</td>
+<td>OUR TEST, below</td>
+</tr>
+<tr>
+<td>9</td>
+<td>sequential forward passes in training; needs language chains; small models</td>
+<td>Sec. 3, pp. 4–5; Sec. 5.3; App. C.2; Sec. 7</td>
+</tr>
+</tbody></table></div>
+<h2>OUR TEST (not from the paper)</h2>
+<p>Code: scripts/prosqa_gen.py (puzzle generator after App. A, Algorithm 1), scripts/coconut_exp.py (training/eval), scripts/summarize.py → sim/result.json. Raw runs: sim/runs_gpt2/run_*.json. Logs: sim/gpt2_exp.log, sim/gpt2_mix.log.</p>
+<p><strong>Setup.</strong> Pre-trained GPT-2 (124M, openai-community/gpt2) as in the paper; puzzle symbols mapped to single GPT-2 tokens (concepts → common words, entities → first names); <code>&lt;bot&gt;</code>, <code>&lt;eot&gt;</code>, <code>&lt;pause&gt;</code> added as new embeddings. lr 1e-4, effective batch 128 (micro-batches of 16), fp16, AdamW reset at each stage, best validation checkpoint in the last 4 epochs. Schedule 6 stages × 2 epochs + 4 epochs in the last stage = 16 epochs of 6,000 fresh questions each (a 300,000-question pool), <strong>about a third of the paper&#x27;s 50 epochs × 17,886</strong>. 300 validation / 500 test questions from separate seeds. One run (seed 0) per method. RTX 3070 Ti Laptop GPU, about 2.9 h of training in total (5 runs).</p>
+<p><strong>Simplifications.</strong> Outputs are scored over the puzzle&#x27;s 98 symbols, not the full GPT-2 vocabulary. Our generator gives 23.4 nodes, 31.1 edges, shortest path 3.4 (paper: 23.0 / 36.0 / 3.8). &quot;Coconut w/o curriculum&quot; was not run (more than 2 h on our GPU); the paper&#x27;s 76.1% is quoted instead.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>method</th>
+<th>test accuracy (500)</th>
+<th>tokens per answer</th>
+</tr></thead><tbody>
+<tr>
+<td>chain of thought</td>
+<td>70.4%</td>
+<td>14.0</td>
+</tr>
+<tr>
+<td>answer directly (No-CoT)</td>
+<td>72.2%</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Coconut</td>
+<td>72.2%</td>
+<td>9 (incl. 6 thoughts)</td>
+</tr>
+<tr>
+<td>pause tokens, same schedule</td>
+<td>73.0%</td>
+<td>9</td>
+</tr>
+<tr>
+<td>Coconut + 30% earlier-stage data in the last stage</td>
+<td>72.2%</td>
+<td>9</td>
+</tr>
+</tbody></table></div>
+<p>At 500 questions one standard error is about 2 points, so all four main methods are tied. <strong>The paper&#x27;s ProsQA gap (97.0 vs 77.5) did not reproduce at our budget.</strong></p>
+<p><strong>What did reproduce (ch8 S03).</strong> Same trained model (the mixed-data variant, as the paper does for its analysis), number of continuous thoughts set by hand at test time (Fig. 3 analogue): k = 0…6 → 53.0%, 52.8%, 52.4%, 71.2%, 71.8%, 72.0%, 72.2%. Accuracy jumps between 2 and 3 thoughts and is flat from 4 on.</p>
+<p><strong>Probe not used.</strong> The Fig. 5 style probe (probability of each frontier node as the first word after k thoughts) gave little signal: after the thoughts our model mostly restarts the chain from the subject, so frontier nodes held only 5–11% of the probability.</p>
+<p><strong>v1 (discarded, kept in sim/runs_v1).</strong> A 6-layer transformer trained from scratch on one fixed set of 17,886 questions memorised the training set; every method scored 33–51% on test (chance 50%). This led to the GPT-2 version.</p>
+<p><strong>Bug found and handled.</strong> GPT-2 has no separate pad token, so <code>&lt;pad&gt;</code> and <code>&lt;eos&gt;</code> share one id and greedy decoding did not stop; accuracy (first token after <code>###</code>) is unaffected, tokens per answer are recounted from stored samples to the first <code>&lt;eos&gt;</code>/<code>&lt;pad&gt;</code> (summarize.py <code>ntok_of</code>).</p>
+    </article>
+  </div>
+</body>
+</html>
