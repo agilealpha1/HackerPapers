@@ -1,0 +1,2 @@
+This week on HN: 1 AI papers people recommended 🧵 https://agilealpha1.github.io/HackerPapers/#trending
+1. "I Know Better Than You" : Evaluating Silent Instruction Overrides Across 15 Frontier and Open-Source Language Models in Enterprise Workflows https://agilealpha1.github.io/HackerPapers/#paper-arxiv-2612-03914

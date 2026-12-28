@@ -2,43 +2,43 @@
 
 ```json
 {
-  "hits_stories": 27276,
-  "hits_comments": 35427,
-  "hits_thread_comments": 2445,
-  "mentions": 52263,
+  "hits_stories": 27336,
+  "hits_comments": 35506,
+  "hits_thread_comments": 2563,
+  "mentions": 52402,
   "mentions_by_kind": {
-    "submission": 24857,
+    "submission": 24914,
     "story_text": 476,
-    "comment": 26930
+    "comment": 27012
   },
-  "substantive_comment_mentions": 21787,
-  "unique_papers": 30146,
+  "substantive_comment_mentions": 21850,
+  "unique_papers": 30218,
   "unique_papers_by_source": {
-    "arxiv": 29080,
+    "arxiv": 29146,
     "openreview": 389,
-    "acl": 324,
+    "acl": 329,
     "neurips": 225,
-    "pmlr": 128
+    "pmlr": 129
   },
-  "papers_ge2_users": 6852,
+  "papers_ge2_users": 6868,
   "papers_ge2_users_by_source": {
-    "arxiv": 6717,
-    "openreview": 59,
+    "arxiv": 6731,
+    "openreview": 60,
     "neurips": 35,
-    "acl": 28,
+    "acl": 29,
     "pmlr": 13
   },
-  "papers_ge2_substantive_users": 2665,
+  "papers_ge2_substantive_users": 2671,
   "papers_ge2_substantive_users_by_source": {
-    "arxiv": 2589,
-    "openreview": 29,
+    "arxiv": 2594,
+    "openreview": 30,
     "neurips": 25,
     "acl": 15,
     "pmlr": 7
   },
-  "papers_hackertube_bar_3users_3months": 989,
-  "papers_ge2_users_incl_threads": 6919,
-  "papers_ge2_substantive_incl_threads": 2722
+  "papers_hackertube_bar_3users_3months": 996,
+  "papers_ge2_users_incl_threads": 6940,
+  "papers_ge2_substantive_incl_threads": 2732
 }
 ```
 
@@ -54,7 +54,7 @@
 | arxiv:2201.11903 | 44 | 37 | 27 | 2 | Chain of Thought Prompting Elicits Reasoning in Large Language Models |
 | arxiv:2001.08361 | 42 | 32 | 37 | 3 | Scaling Laws for Neural Language Models |
 | arxiv:1110.1556 | 41 | 22 | 34 | 303 | Jewish problems |
-| arxiv:2203.15556 | 39 | 26 | 20 | 8 | Training Compute-Optimal Large Language Models |
+| arxiv:2203.15556 | 40 | 26 | 21 | 8 | Training Compute-Optimal Large Language Models |
 | arxiv:1002.2284 | 37 | 16 | 42 | 332 | Markets are efficient if and only if P = NP (2010) |
 | arxiv:1904.09828 | 37 | 18 | 20 | 192 | Magic: The Gathering is Turing Complete |
 | arxiv:1911.01547 | 37 | 21 | 29 | 80 | The Measure of Intelligence: towards more human-like artificial systems |

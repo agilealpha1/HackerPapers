@@ -1,12 +1,12 @@
 {
-  "arxiv_papers_checked": 15995,
+  "arxiv_papers_checked": 16007,
   "arxiv_ids_not_found": 0,
-  "ai_papers_ge2_users": 4039,
-  "ai_papers_ge2_substantive_users": 1639,
-  "ai_papers_hackertube_bar_3users_3months": 688,
-  "ai_primary_ge2_users": 3411,
+  "ai_papers_ge2_users": 4049,
+  "ai_papers_ge2_substantive_users": 1644,
+  "ai_papers_hackertube_bar_3users_3months": 694,
+  "ai_primary_ge2_users": 3418,
   "ai_adjacent_only_ge2_users": 115,
-  "non_ai_ge2_users": 2813,
+  "non_ai_ge2_users": 2819,
   "invalid_ids_this_run": [],
   "ai_cats": [
     "cs.AI",
