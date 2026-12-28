@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MuZero explainer — evidence · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">muzero</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>MuZero explainer — evidence</h1>
+      <div style="margin-top:16px"><a href="https://github.com/agilealpha1/HackerPapers/tree/main/experiments/muzero" target="_blank" rel="noopener" style="display:inline-block;background:#172033;border:1px solid #58c4dd;color:#58c4dd;padding:8px 16px;border-radius:10px;text-decoration:none;font-weight:700;font-size:14px">View Experiment Code &amp; Raw Data on GitHub &rarr;</a></div>
+    </div>
+    <article class="content">
+      <p>Paper: Schrittwieser, Antonoglou, Hubert, Simonyan, Sifre, Schmitt, Guez, Lockhart, Hassabis, Graepel, Lillicrap, Silver. &quot;Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model&quot;. arXiv:1911.08265v2 (DeepMind, UCL; Nature 588, 2020). PDF: source/paper/1911.08265.pdf. Page-referenced claims: NOTES.md.</p>
+<h2>Every on-screen number from the paper</h2>
+<div class="table-wrap"><table><thead><tr>
+<th>Chapter</th>
+<th>Number on screen</th>
+<th>Source</th>
+</tr></thead><tbody>
+<tr>
+<td>ch1</td>
+<td>rules given: 0; Go, chess, shogi, 57 Atari</td>
+<td>Abstract; Sec. 1, p. 1</td>
+</tr>
+<tr>
+<td>ch4</td>
+<td>96 × 96 × 3 = 27,648 pixel values per frame (crossed out)</td>
+<td>App. E, p. 13 (96×96 RGB input)</td>
+</tr>
+<tr>
+<td>ch5</td>
+<td>800 simulations per move (board games), 50 (Atari)</td>
+<td>Sec. 4, p. 4; App. G, p. 15</td>
+</tr>
+<tr>
+<td>ch6</td>
+<td>K = 5 unroll steps; n = 10 value bootstrap (Atari)</td>
+<td>Sec. 4, p. 4; App. G, p. 15</td>
+</tr>
+<tr>
+<td>ch7</td>
+<td>median 2041.1% / mean 4999.2% vs R2D2 1920.6% / 4024.9%; Ape-X 434.1%; 20.0B frames 12 h vs 37.5B 5 days</td>
+<td>Table 1, p. 6</td>
+</tr>
+<tr>
+<td>ch7</td>
+<td>57-square grid: 41 above R2D2, 2 ties (Pong, Pitfall)</td>
+<td>our count from Table S1 (p. 17); the paper says 42 (Sec. 4, p. 5). The gap is shown on screen.</td>
+</tr>
+<tr>
+<td>ch8</td>
+<td>0.1 s → 50 s thinking time, learned model ≈ perfect simulator (Go)</td>
+<td>Fig. 3A, p. 7 (values read off the figure, approximate; labelled so)</td>
+</tr>
+<tr>
+<td>ch8</td>
+<td>Atari plateau ≈ 100 simulations; Fig. 3D Ms. Pac-Man final scores per training sims</td>
+<td>Fig. 3B/3D, p. 7 (read off, approximate)</td>
+</tr>
+<tr>
+<td>ch10</td>
+<td>Montezuma&#x27;s Revenge 0.0, Pitfall 0.0, Venture 0.4; 1,000 TPUs for self-play</td>
+<td>Table S1, p. 17; App. G, p. 15</td>
+</tr>
+<tr>
+<td>end</td>
+<td>Reanalyze median 731.1% at 200M frames (web companion table)</td>
+<td>Table 1, p. 6</td>
+</tr>
+</tbody></table></div>
+<p>sim/table_s1.json reproduces the 57 rows of Table S1; its median (2041.1%) and mean (4999.2%) match Table 1.</p>
+<h2>Our own test (labelled &quot;OUR OWN TEST · not from the paper&quot; everywhere)</h2>
+<p>Code: scripts/muzero_exp.py (training + evaluation), scripts/tree_dump.py (one real search). Hardware: one RTX 3070 Ti Laptop GPU. One run per setting, no seeds averaged.</p>
+<p>Setup: 7×7 maze with one fixed wall layout, random start and goal (shortest path 3–10), observation = 3 planes (walls, agent, goal), 4 moves, reward +1 at the goal, max 40 steps, γ = 0.9. The agent is never told what a move does. Conv-residual h, g, f (App. F style, much smaller), K = 5, n-step 10, pUCT c1 1.25 / c2 19652, min–max normalized Q (App. B), Dirichlet 0.3 / 0.25 at the root. 400 rounds × 128 self-play games, Adam 1e-3. 500 fixed test mazes.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Result</th>
+<th>Value</th>
+</tr></thead><tbody>
+<tr>
+<td>A. 8-sim-trained net, search in its learned model, 64 sims</td>
+<td>63.0% solved</td>
+</tr>
+<tr>
+<td>A. same net, search with the real maze rules (AlphaZero-style), 64 sims</td>
+<td>64.8%</td>
+</tr>
+<tr>
+<td>A. learned model, 1 simulation (policy only)</td>
+<td>60.6%</td>
+</tr>
+<tr>
+<td>B. final success, trained with 2 / 8 / 32 sims (eval at 8 sims, first 200 test mazes)</td>
+<td>7.5% / 60.5% / 98.5%</td>
+</tr>
+<tr>
+<td>ch5 tree</td>
+<td>one 32-sim search by the 32-sim-trained net on the first test maze with optimal path 7–9: 33 nodes, depth 9; greedy play reached the goal in 9 moves = optimal</td>
+</tr>
+</tbody></table></div>
+<p>Data: sim/result.json, sim/tree_s32.json, logs sim/local_s*.log, sim/local_eval.log.</p>
+<h3>Simplifications and caveats (said in the EVIDENCE, not hidden)</h3>
+<ul>
+<li>One fixed wall layout. Random layouts with an MLP did not learn, so we switched to a conv net and fixed the layout. The model still has to learn walls from experience.</li>
+<li>γ = 0.9 instead of 0.997. Without it, the search ignored values early in training.</li>
+<li>pUCT uses sqrt(N_parent + 1) and a 1e-6 random tie-break. Without these, the untrained net collapsed to action 0 because all scores tied at N = 0.</li>
+<li>Removing min–max normalization stopped learning; it was restored.</li>
+<li>One run per setting: differences of a few points (63.0 vs 64.8) are within run-to-run noise we did not measure.</li>
+<li>The trend in B matches the direction of Fig. 3D. It is not a reproduction of its numbers.</li>
+<li>Colab G4/A100 were refused for over an hour, so everything ran on the local laptop GPU.</li>
+</ul>
+<h2>Visuals</h2>
+<ul>
+<li>Blender hero (ch1): blender/hero.py. Board, imagined tree and camera are illustrative, not data.</li>
+<li>Three.js (ch5): the tree is the real dumped search (sim/tree_s32.json). Node size = visits, colour = value. The amber line on the maze replays the deepest imagined line on the real maze.</li>
+<li>Paper figures redrawn (ch7, ch8, ch10) from Table 1, Table S1 and Fig. 3, with citations on screen.</li>
+</ul>
+<h2>Blind critic + polish</h2>
+<p>A fresh critic (frames + paper figures only) graded the first cut B−. Fixed:</p>
+<ul>
+<li>ch7: the R2D2 bar now appears with MuZero, so the 2041% vs 1921% comparison is never shown as MuZero vs Ape-X alone. The frames bars appear together.</li>
+<li>ch5: the S03 hero says &quot;800 sims per move · in the paper · this tree: 32&quot;, so our 32-sim visit counts are not read as 800. The deepest imagined line is highlighted amber and its leaf labelled 0.96. Stray floor shadows of the tree were removed.</li>
+<li>ch8: Fig. 3D values are rounded (~240k … ~30k) and noted as read on Fig. 3C&#x27;s scale. &quot;8 actions&quot; is cited to the Fig. 3 caption. &quot;peaks near 100 sims&quot;.</li>
+<li>ch9: the training chart is labelled &quot;first 200 of the 500&quot; mazes, which explains 60.5% vs 63.0%.</li>
+<li>ch10: the axis is described as log(1 + score) with below-zero values compressed; the lowest-six legend was enlarged and unclipped.</li>
+<li>ch4: the struck-through text is larger and brighter.</li>
+</ul>
+<p>Not changed: ch7 board-game cards stay a summary of Fig. 2 rather than a redrawn Elo curve, and the h/g/f chain size in ch3 is kept. Several &quot;empty&quot; tiles were mid-animation frames.</p>
+    </article>
+  </div>
+</body>
+</html>

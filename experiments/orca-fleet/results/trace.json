@@ -1,0 +1,438 @@
+{
+ "shared": {
+  "mode": "shared",
+  "seed": 0,
+  "wall": 1.81,
+  "merge_conf": 0,
+  "swept": 2,
+  "foreign_fail": 4,
+  "runs": 8,
+  "lock_err": 0,
+  "lost_log": 0,
+  "final_ok": true,
+  "trace": [
+   {
+    "a": 1,
+    "t": 0.056,
+    "e": "edit"
+   },
+   {
+    "a": 3,
+    "t": 0.098,
+    "e": "edit"
+   },
+   {
+    "a": 0,
+    "t": 0.339,
+    "e": "edit"
+   },
+   {
+    "a": 2,
+    "t": 0.384,
+    "e": "edit"
+   },
+   {
+    "a": 3,
+    "t": 0.779,
+    "e": "test_start"
+   },
+   {
+    "a": 1,
+    "t": 0.949,
+    "e": "test_start"
+   },
+   {
+    "a": 3,
+    "t": 0.966,
+    "e": "test",
+    "failed": [
+     "alpha",
+     "beta",
+     "delta",
+     "gamma"
+    ]
+   },
+   {
+    "a": 3,
+    "t": 0.967,
+    "e": "fix"
+   },
+   {
+    "a": 1,
+    "t": 1.043,
+    "e": "test",
+    "failed": [
+     "alpha",
+     "beta",
+     "gamma"
+    ]
+   },
+   {
+    "a": 1,
+    "t": 1.044,
+    "e": "fix"
+   },
+   {
+    "a": 0,
+    "t": 1.171,
+    "e": "test_start"
+   },
+   {
+    "a": 3,
+    "t": 1.215,
+    "e": "test_start"
+   },
+   {
+    "a": 0,
+    "t": 1.255,
+    "e": "test",
+    "failed": [
+     "alpha",
+     "gamma"
+    ]
+   },
+   {
+    "a": 0,
+    "t": 1.255,
+    "e": "fix"
+   },
+   {
+    "a": 3,
+    "t": 1.299,
+    "e": "test",
+    "failed": [
+     "gamma"
+    ]
+   },
+   {
+    "a": 2,
+    "t": 1.348,
+    "e": "test_start"
+   },
+   {
+    "a": 3,
+    "t": 1.391,
+    "e": "log"
+   },
+   {
+    "a": 2,
+    "t": 1.443,
+    "e": "test",
+    "failed": [
+     "gamma"
+    ]
+   },
+   {
+    "a": 2,
+    "t": 1.443,
+    "e": "fix"
+   },
+   {
+    "a": 1,
+    "t": 1.45,
+    "e": "test_start"
+   },
+   {
+    "a": 0,
+    "t": 1.524,
+    "e": "test_start"
+   },
+   {
+    "a": 1,
+    "t": 1.537,
+    "e": "test",
+    "failed": []
+   },
+   {
+    "a": 3,
+    "t": 1.557,
+    "e": "commit",
+    "files": [
+     "CHANGELOG.md",
+     "calc/alpha.py",
+     "calc/beta.py",
+     "calc/delta.py",
+     "calc/gamma.py",
+     "tests/test_alpha.py",
+     "tests/test_beta.py",
+     "tests/test_delta.py"
+    ],
+    "empty": false
+   },
+   {
+    "a": 2,
+    "t": 1.566,
+    "e": "test_start"
+   },
+   {
+    "a": 1,
+    "t": 1.576,
+    "e": "log"
+   },
+   {
+    "a": 0,
+    "t": 1.612,
+    "e": "test",
+    "failed": []
+   },
+   {
+    "a": 0,
+    "t": 1.652,
+    "e": "log"
+   },
+   {
+    "a": 2,
+    "t": 1.653,
+    "e": "test",
+    "failed": []
+   },
+   {
+    "a": 2,
+    "t": 1.666,
+    "e": "log"
+   },
+   {
+    "a": 1,
+    "t": 1.738,
+    "e": "commit",
+    "files": [
+     "CHANGELOG.md",
+     "tests/test_gamma.py"
+    ],
+    "empty": false
+   },
+   {
+    "a": 2,
+    "t": 1.795,
+    "e": "commit",
+    "files": [
+     "CHANGELOG.md"
+    ],
+    "empty": true
+   },
+   {
+    "a": 0,
+    "t": 1.809,
+    "e": "commit",
+    "files": [
+     "CHANGELOG.md"
+    ],
+    "empty": false
+   }
+  ]
+ },
+ "worktree": {
+  "mode": "worktree",
+  "seed": 0,
+  "wall": 1.84,
+  "merge_conf": 3,
+  "swept": 0,
+  "foreign_fail": 0,
+  "runs": 8,
+  "lock_err": 0,
+  "lost_log": 0,
+  "final_ok": true,
+  "trace": [
+   {
+    "a": 1,
+    "t": 0.055,
+    "e": "edit"
+   },
+   {
+    "a": 3,
+    "t": 0.096,
+    "e": "edit"
+   },
+   {
+    "a": 0,
+    "t": 0.339,
+    "e": "edit"
+   },
+   {
+    "a": 2,
+    "t": 0.384,
+    "e": "edit"
+   },
+   {
+    "a": 3,
+    "t": 0.778,
+    "e": "test_start"
+   },
+   {
+    "a": 3,
+    "t": 0.875,
+    "e": "test",
+    "failed": [
+     "delta"
+    ]
+   },
+   {
+    "a": 3,
+    "t": 0.876,
+    "e": "fix"
+   },
+   {
+    "a": 1,
+    "t": 0.949,
+    "e": "test_start"
+   },
+   {
+    "a": 1,
+    "t": 1.035,
+    "e": "test",
+    "failed": [
+     "beta"
+    ]
+   },
+   {
+    "a": 1,
+    "t": 1.035,
+    "e": "fix"
+   },
+   {
+    "a": 3,
+    "t": 1.124,
+    "e": "test_start"
+   },
+   {
+    "a": 0,
+    "t": 1.17,
+    "e": "test_start"
+   },
+   {
+    "a": 3,
+    "t": 1.213,
+    "e": "test",
+    "failed": []
+   },
+   {
+    "a": 0,
+    "t": 1.263,
+    "e": "test",
+    "failed": [
+     "alpha"
+    ]
+   },
+   {
+    "a": 0,
+    "t": 1.264,
+    "e": "fix"
+   },
+   {
+    "a": 3,
+    "t": 1.304,
+    "e": "log"
+   },
+   {
+    "a": 2,
+    "t": 1.348,
+    "e": "test_start"
+   },
+   {
+    "a": 2,
+    "t": 1.439,
+    "e": "test",
+    "failed": [
+     "gamma"
+    ]
+   },
+   {
+    "a": 2,
+    "t": 1.439,
+    "e": "fix"
+   },
+   {
+    "a": 1,
+    "t": 1.442,
+    "e": "test_start"
+   },
+   {
+    "a": 3,
+    "t": 1.456,
+    "e": "commit",
+    "files": [
+     "CHANGELOG.md",
+     "calc/delta.py",
+     "tests/test_delta.py"
+    ],
+    "empty": false
+   },
+   {
+    "a": 1,
+    "t": 1.525,
+    "e": "test",
+    "failed": []
+   },
+   {
+    "a": 0,
+    "t": 1.532,
+    "e": "test_start"
+   },
+   {
+    "a": 2,
+    "t": 1.562,
+    "e": "test_start"
+   },
+   {
+    "a": 1,
+    "t": 1.564,
+    "e": "log"
+   },
+   {
+    "a": 0,
+    "t": 1.62,
+    "e": "test",
+    "failed": []
+   },
+   {
+    "a": 2,
+    "t": 1.653,
+    "e": "test",
+    "failed": []
+   },
+   {
+    "a": 0,
+    "t": 1.66,
+    "e": "log"
+   },
+   {
+    "a": 2,
+    "t": 1.666,
+    "e": "log"
+   },
+   {
+    "a": 1,
+    "t": 1.726,
+    "e": "commit",
+    "files": [
+     "CHANGELOG.md",
+     "calc/beta.py",
+     "tests/test_beta.py"
+    ],
+    "empty": false
+   },
+   {
+    "a": 0,
+    "t": 1.834,
+    "e": "commit",
+    "files": [
+     "CHANGELOG.md",
+     "calc/alpha.py",
+     "tests/test_alpha.py"
+    ],
+    "empty": false
+   },
+   {
+    "a": 2,
+    "t": 1.84,
+    "e": "commit",
+    "files": [
+     "CHANGELOG.md",
+     "calc/gamma.py",
+     "tests/test_gamma.py"
+    ],
+    "empty": false
+   }
+  ]
+ }
+}

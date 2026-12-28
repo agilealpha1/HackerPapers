@@ -1,0 +1,33 @@
+{
+ "shared": {
+  "n": 20,
+  "ok": 5,
+  "ff": 85,
+  "runs": 160,
+  "swept": 20,
+  "lost": 15,
+  "conf": 0,
+  "wall": 1.7305
+ },
+ "worktree": {
+  "n": 20,
+  "ok": 20,
+  "ff": 0,
+  "runs": 160,
+  "swept": 0,
+  "lost": 0,
+  "conf": 60,
+  "wall": 1.7305
+ },
+ "sequential": {
+  "n": 20,
+  "ok": 20,
+  "ff": 0,
+  "runs": 160,
+  "swept": 0,
+  "lost": 0,
+  "conf": 0,
+  "wall": 6.067
+ },
+ "trials": 20
+}

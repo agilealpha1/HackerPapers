@@ -235,6 +235,11 @@
     "url": "https://agilealpha1.github.io/HackerPapers/evidence/mixtral.html"
   },
   {
+    "slug": "muzero",
+    "title": "MuZero explainer — evidence",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/muzero.html"
+  },
+  {
     "slug": "neuralstyle",
     "title": "Evidence — A Neural Algorithm of Artistic Style (Gatys, Ecker, Bethge 2015, arXiv 1508.06576v2)",
     "url": "https://agilealpha1.github.io/HackerPapers/evidence/neuralstyle.html"
@@ -258,6 +263,11 @@
     "slug": "orca",
     "title": "EVIDENCE — Orca (Yu, Jeong, Kim, Kim, Chun · Seoul National University, FriendliAI · OSDI 2022)",
     "url": "https://agilealpha1.github.io/HackerPapers/evidence/orca.html"
+  },
+  {
+    "slug": "orca-fleet",
+    "title": "Evidence — Orca (stablyai/orca) explainer",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/orca-fleet.html"
   },
   {
     "slug": "pagedattention",

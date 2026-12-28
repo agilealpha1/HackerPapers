@@ -1,0 +1,142 @@
+{
+ "B": {
+  "4": {
+   "curve": [
+    {
+     "round": 3,
+     "games": 48,
+     "success": 2.5,
+     "ratio": 1.0
+    },
+    {
+     "round": 6,
+     "games": 96,
+     "success": 2.5,
+     "ratio": 1.0
+    }
+   ],
+   "secs": 16
+  }
+ },
+ "cfg": {
+  "rounds": 6,
+  "envs": 16,
+  "K": 5,
+  "nstep": 10,
+  "batch": 256,
+  "updates_per_round": 4,
+  "lr": 0.001,
+  "hid": 128,
+  "buf_games": 6000,
+  "test": 40,
+  "eval_sims": [
+   1,
+   8
+  ],
+  "train_sims": [
+   4
+  ],
+  "eval_every": 3
+ },
+ "A": {
+  "trained_sims": 4,
+  "learned": {
+   "1": {
+    "success": 2.5,
+    "ratio": 1.0
+   },
+   "8": {
+    "success": 2.5,
+    "ratio": 1.0
+   }
+  },
+  "real": {
+   "1": {
+    "success": 2.5,
+    "ratio": 1.0
+   },
+   "8": {
+    "success": 2.5,
+    "ratio": 1.0
+   }
+  }
+ },
+ "example": {
+  "walls": [
+   [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  ],
+  "start": [
+   0,
+   1
+  ],
+  "goal": [
+   4,
+   5
+  ],
+  "opt": 8
+ },
+ "n_test": 40,
+ "gpu": "NVIDIA GeForce RTX 3070 Ti Laptop GPU"
+}

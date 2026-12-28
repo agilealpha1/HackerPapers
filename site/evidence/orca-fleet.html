@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence — Orca (stablyai/orca) explainer · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">orca-fleet</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Evidence — Orca (stablyai/orca) explainer</h1>
+      <div style="margin-top:16px"><a href="https://github.com/agilealpha1/HackerPapers/tree/main/experiments/orca-fleet" target="_blank" rel="noopener" style="display:inline-block;background:#172033;border:1px solid #58c4dd;color:#58c4dd;padding:8px 16px;border-radius:10px;text-decoration:none;font-weight:700;font-size:14px">View Experiment Code &amp; Raw Data on GitHub &rarr;</a></div>
+    </div>
+    <article class="content">
+      <p>Every on-screen claim, its source, and what is ours.</p>
+<h2>About the project (authors&#x27; claims, read 2026-12-27)</h2>
+<div class="table-wrap"><table><thead><tr>
+<th>Claim on screen</th>
+<th>Source</th>
+</tr></thead><tbody>
+<tr>
+<td>Open-source desktop app, MIT, runs a fleet of CLI coding agents on your own subscriptions</td>
+<td>github.com/stablyai/orca README + repo description</td>
+</tr>
+<tr>
+<td>215,698 stars · 1,094 releases · 40,547 commits on main · repo created 2026-03-17</td>
+<td>GitHub REST API, 2026-12-27 (snapshot; changes daily)</td>
+</tr>
+<tr>
+<td>285 days, about 3.8 releases a day</td>
+<td>derived: 1,094 / days between 2026-03-17 and 2026-12-27</td>
+</tr>
+<tr>
+<td>Each agent runs in its own git worktree</td>
+<td>README, Features: Parallel worktrees</td>
+</tr>
+<tr>
+<td>Coordinator starts independent workers together, &quot;up to about 4 at once&quot;, then waits, never polls; workers report with worker_done; Orca wakes the coordinator</td>
+<td>src/cli/skills/guides/orchestration.md</td>
+</tr>
+<tr>
+<td>One runtime per machine owns projects, workspaces, terminals, agents; one RPC protocol; desktop, CLI, phone, other computers are clients; orcad headless on server / SSH / WSL</td>
+<td>docs/ARCHITECTURE.md</td>
+</tr>
+<tr>
+<td><code>orca terminal send</code> crosses 7 steps CLI → transport → RPC server → runtime → daemon client → daemon → Rust PTY host; terminals survive an app restart</td>
+<td>docs/ARCHITECTURE.md, &quot;One feature, end to end&quot;</td>
+</tr>
+<tr>
+<td>README names 36 agents + &quot;any CLI agent&quot;</td>
+<td>README, Supported Agents (37 badges, the last is &quot;+ any CLI agent&quot;)</td>
+</tr>
+<tr>
+<td>Bots from Slack, Linear, GitHub return a tested PR; memory in SOUL.md / MEMORY.md</td>
+<td>README: Bots; Bot Memory in Markdown</td>
+</tr>
+<tr>
+<td>Anonymous usage data with opt-out</td>
+<td>README: Community &amp; Support, Privacy</td>
+</tr>
+</tbody></table></div>
+<h2>Our own test (scripts/orca_exp.py, sim/result.json, sim/summary.json, sim/trace.json)</h2>
+<p>Real git 2.56.1 on Windows 11, Python unittest, 4 scripted agents as threads (no LLM; random sleeps stand in for thinking), 20 trials per setup.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Number</th>
+<th>Value</th>
+</tr></thead><tbody>
+<tr>
+<td>Shared folder: test runs failed by another agent&#x27;s edit</td>
+<td>85 / 160</td>
+</tr>
+<tr>
+<td>Shared folder: trials with a commit holding another agent&#x27;s files</td>
+<td>20 / 20</td>
+</tr>
+<tr>
+<td>Shared folder: trials where CHANGELOG lost a line</td>
+<td>15 / 20</td>
+</tr>
+<tr>
+<td>Trials that ended correct: shared / worktree / sequential</td>
+<td>5 / 20 · 20 / 20 · 20 / 20</td>
+</tr>
+<tr>
+<td>Worktree merge conflicts</td>
+<td>60 in 20 trials (3 per trial), all in CHANGELOG.md</td>
+</tr>
+<tr>
+<td>Mean wall time per trial: parallel (shared or worktree) / sequential</td>
+<td>1.73 s / 6.07 s</td>
+</tr>
+<tr>
+<td>New workspace, worktree vs clone (1k / 5k / 20k files)</td>
+<td>0.28 vs 0.73 s · 0.94 vs 1.36 s · 3.30 vs 4.94 s (one run each)</td>
+</tr>
+<tr>
+<td>ch2 and ch4 replays</td>
+<td>real event times of trial 0 (shared) and trial 0 (worktree) from <code>--trace</code></td>
+</tr>
+</tbody></table></div>
+<h2>Honesty notes</h2>
+<ul>
+<li>We did not install or run Orca; the test checks the worktree idea, not the app.</li>
+<li>Wall times are dominated by scripted delays; they show parallel vs sequential, not real agent speed.</li>
+<li>Correction made before release: an earlier script said &quot;thirty seven&quot; agents; the README names 36 plus &quot;any CLI agent&quot;. The line was re-voiced.</li>
+<li>The ch1 Blender scene is an illustration.</li>
+</ul>
+<h2>Gates</h2>
+<ul>
+<li>film look ×2: 0 warnings, same picture in two shuffled orders; mix −19.3 LUFS, true peak −2.7 dBTP.</li>
+<li>impeccable detect: all 9 film pages and both web companions clean.</li>
+<li>check_cues: 0 bad cues.</li>
+</ul>
+<h2>Blind critic + polish</h2>
+<p>A fresh critic saw only frames and references and graded the first cut C+. Fixed: ch2 legend (all pillar colours), clock relabelled &quot;t =&quot;, labels moved off bars and inside margins; ch3 branch labels no longer crossed by curves; ch4 axis to 2.0 s, worker_done tags anchored to each finish bar, real Orca UI (orca.dev screenshot) added to the empty opening; ch5 daemon label contrast; ch7 four project numbers (stars, forks, releases, commits); ch8 a hero number in every scene, usage card reworded (≈4× usage, not &quot;4× as fast&quot;) and the 3.5× wall-time caveat stated; ch1 hero &quot;4 agents · 1 folder&quot;. Two redlines came from stale screenshots of another episode in the critic folder (not in the film) and needed no change. Not done: bot inputs kept as the README states them (Slack, Linear, GitHub); the website also says chat, email or a schedule.</p>
+    </article>
+  </div>
+</body>
+</html>

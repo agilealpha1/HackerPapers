@@ -1,0 +1,550 @@
+{
+ "B": {
+  "2": {
+   "curve": [
+    {
+     "round": 20,
+     "games": 2560,
+     "success": 2.0,
+     "ratio": 1.0
+    },
+    {
+     "round": 40,
+     "games": 5120,
+     "success": 7.0,
+     "ratio": 1.0
+    },
+    {
+     "round": 60,
+     "games": 7680,
+     "success": 7.0,
+     "ratio": 1.0
+    },
+    {
+     "round": 80,
+     "games": 10240,
+     "success": 7.5,
+     "ratio": 1.0
+    },
+    {
+     "round": 100,
+     "games": 12800,
+     "success": 6.5,
+     "ratio": 1.0
+    },
+    {
+     "round": 120,
+     "games": 15360,
+     "success": 7.0,
+     "ratio": 1.0
+    },
+    {
+     "round": 140,
+     "games": 17920,
+     "success": 7.0,
+     "ratio": 1.0
+    },
+    {
+     "round": 160,
+     "games": 20480,
+     "success": 7.0,
+     "ratio": 1.0
+    },
+    {
+     "round": 180,
+     "games": 23040,
+     "success": 7.0,
+     "ratio": 1.0
+    },
+    {
+     "round": 200,
+     "games": 25600,
+     "success": 7.0,
+     "ratio": 1.0
+    },
+    {
+     "round": 220,
+     "games": 28160,
+     "success": 7.5,
+     "ratio": 1.0
+    },
+    {
+     "round": 240,
+     "games": 30720,
+     "success": 7.5,
+     "ratio": 1.0
+    },
+    {
+     "round": 260,
+     "games": 33280,
+     "success": 7.5,
+     "ratio": 1.0
+    },
+    {
+     "round": 280,
+     "games": 35840,
+     "success": 7.5,
+     "ratio": 1.0
+    },
+    {
+     "round": 300,
+     "games": 38400,
+     "success": 7.5,
+     "ratio": 1.0
+    },
+    {
+     "round": 320,
+     "games": 40960,
+     "success": 7.5,
+     "ratio": 1.0
+    },
+    {
+     "round": 340,
+     "games": 43520,
+     "success": 7.5,
+     "ratio": 1.0
+    },
+    {
+     "round": 360,
+     "games": 46080,
+     "success": 7.5,
+     "ratio": 1.0
+    },
+    {
+     "round": 380,
+     "games": 48640,
+     "success": 7.5,
+     "ratio": 1.0
+    },
+    {
+     "round": 400,
+     "games": 51200,
+     "success": 7.5,
+     "ratio": 1.0
+    }
+   ],
+   "secs": 2473
+  },
+  "8": {
+   "curve": [
+    {
+     "round": 20,
+     "games": 2560,
+     "success": 0.5,
+     "ratio": 1.0
+    },
+    {
+     "round": 40,
+     "games": 5120,
+     "success": 2.0,
+     "ratio": 1.0
+    },
+    {
+     "round": 60,
+     "games": 7680,
+     "success": 4.0,
+     "ratio": 1.0
+    },
+    {
+     "round": 80,
+     "games": 10240,
+     "success": 8.0,
+     "ratio": 1.0
+    },
+    {
+     "round": 100,
+     "games": 12800,
+     "success": 8.0,
+     "ratio": 1.0
+    },
+    {
+     "round": 120,
+     "games": 15360,
+     "success": 19.5,
+     "ratio": 1.0
+    },
+    {
+     "round": 140,
+     "games": 17920,
+     "success": 23.5,
+     "ratio": 1.0
+    },
+    {
+     "round": 160,
+     "games": 20480,
+     "success": 27.5,
+     "ratio": 1.0
+    },
+    {
+     "round": 180,
+     "games": 23040,
+     "success": 34.0,
+     "ratio": 1.034
+    },
+    {
+     "round": 200,
+     "games": 25600,
+     "success": 36.5,
+     "ratio": 1.027
+    },
+    {
+     "round": 220,
+     "games": 28160,
+     "success": 38.5,
+     "ratio": 1.004
+    },
+    {
+     "round": 240,
+     "games": 30720,
+     "success": 39.0,
+     "ratio": 1.026
+    },
+    {
+     "round": 260,
+     "games": 33280,
+     "success": 47.0,
+     "ratio": 1.027
+    },
+    {
+     "round": 280,
+     "games": 35840,
+     "success": 54.0,
+     "ratio": 1.027
+    },
+    {
+     "round": 300,
+     "games": 38400,
+     "success": 53.0,
+     "ratio": 1.034
+    },
+    {
+     "round": 320,
+     "games": 40960,
+     "success": 56.0,
+     "ratio": 1.032
+    },
+    {
+     "round": 340,
+     "games": 43520,
+     "success": 57.5,
+     "ratio": 1.034
+    },
+    {
+     "round": 360,
+     "games": 46080,
+     "success": 57.0,
+     "ratio": 1.032
+    },
+    {
+     "round": 380,
+     "games": 48640,
+     "success": 59.0,
+     "ratio": 1.032
+    },
+    {
+     "round": 400,
+     "games": 51200,
+     "success": 60.5,
+     "ratio": 1.017
+    }
+   ],
+   "secs": 2899
+  },
+  "32": {
+   "curve": [
+    {
+     "round": 20,
+     "games": 2560,
+     "success": 0.5,
+     "ratio": 1.0
+    },
+    {
+     "round": 40,
+     "games": 5120,
+     "success": 9.0,
+     "ratio": 1.083
+    },
+    {
+     "round": 60,
+     "games": 7680,
+     "success": 14.5,
+     "ratio": 1.052
+    },
+    {
+     "round": 80,
+     "games": 10240,
+     "success": 21.5,
+     "ratio": 1.012
+    },
+    {
+     "round": 100,
+     "games": 12800,
+     "success": 25.5,
+     "ratio": 1.0
+    },
+    {
+     "round": 120,
+     "games": 15360,
+     "success": 42.5,
+     "ratio": 1.006
+    },
+    {
+     "round": 140,
+     "games": 17920,
+     "success": 49.5,
+     "ratio": 1.023
+    },
+    {
+     "round": 160,
+     "games": 20480,
+     "success": 65.5,
+     "ratio": 1.012
+    },
+    {
+     "round": 180,
+     "games": 23040,
+     "success": 77.0,
+     "ratio": 1.007
+    },
+    {
+     "round": 200,
+     "games": 25600,
+     "success": 80.5,
+     "ratio": 1.012
+    },
+    {
+     "round": 220,
+     "games": 28160,
+     "success": 80.0,
+     "ratio": 1.013
+    },
+    {
+     "round": 240,
+     "games": 30720,
+     "success": 86.5,
+     "ratio": 1.028
+    },
+    {
+     "round": 260,
+     "games": 33280,
+     "success": 93.5,
+     "ratio": 1.025
+    },
+    {
+     "round": 280,
+     "games": 35840,
+     "success": 92.5,
+     "ratio": 1.015
+    },
+    {
+     "round": 300,
+     "games": 38400,
+     "success": 92.5,
+     "ratio": 1.025
+    },
+    {
+     "round": 320,
+     "games": 40960,
+     "success": 98.0,
+     "ratio": 1.021
+    },
+    {
+     "round": 340,
+     "games": 43520,
+     "success": 97.5,
+     "ratio": 1.014
+    },
+    {
+     "round": 360,
+     "games": 46080,
+     "success": 97.0,
+     "ratio": 1.011
+    },
+    {
+     "round": 380,
+     "games": 48640,
+     "success": 100.0,
+     "ratio": 1.008
+    },
+    {
+     "round": 400,
+     "games": 51200,
+     "success": 98.5,
+     "ratio": 1.011
+    }
+   ],
+   "secs": 3843
+  }
+ },
+ "cfg": {
+  "rounds": 400,
+  "envs": 128,
+  "K": 5,
+  "nstep": 10,
+  "batch": 256,
+  "updates_per_round": 64,
+  "lr": 0.001,
+  "hid": 16,
+  "buf_games": 6000,
+  "test": 500,
+  "eval_sims": [
+   1,
+   2,
+   4,
+   8,
+   16,
+   32,
+   64
+  ],
+  "train_sims": [
+   8
+  ],
+  "eval_every": 20
+ },
+ "A": {
+  "trained_sims": 8,
+  "learned": {
+   "1": {
+    "success": 60.6,
+    "ratio": 1.02
+   },
+   "2": {
+    "success": 60.8,
+    "ratio": 1.021
+   },
+   "4": {
+    "success": 62.0,
+    "ratio": 1.021
+   },
+   "8": {
+    "success": 62.6,
+    "ratio": 1.022
+   },
+   "16": {
+    "success": 62.6,
+    "ratio": 1.024
+   },
+   "32": {
+    "success": 62.2,
+    "ratio": 1.026
+   },
+   "64": {
+    "success": 63.0,
+    "ratio": 1.022
+   }
+  },
+  "real": {
+   "1": {
+    "success": 60.6,
+    "ratio": 1.02
+   },
+   "2": {
+    "success": 60.8,
+    "ratio": 1.021
+   },
+   "4": {
+    "success": 62.4,
+    "ratio": 1.02
+   },
+   "8": {
+    "success": 63.2,
+    "ratio": 1.022
+   },
+   "16": {
+    "success": 64.0,
+    "ratio": 1.024
+   },
+   "32": {
+    "success": 64.8,
+    "ratio": 1.018
+   },
+   "64": {
+    "success": 64.8,
+    "ratio": 1.014
+   }
+  }
+ },
+ "example": {
+  "walls": [
+   [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1
+   ]
+  ],
+  "start": [
+   4,
+   5
+  ],
+  "goal": [
+   1,
+   4
+  ],
+  "opt": 4
+ },
+ "n_test": 500,
+ "gpu": "NVIDIA GeForce RTX 3070 Ti Laptop GPU",
+ "secs": {
+  "2": 2473,
+  "8": 2899,
+  "32": 3843
+ }
+}
