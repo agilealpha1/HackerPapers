@@ -40,6 +40,11 @@
     "url": "https://agilealpha1.github.io/HackerPapers/evidence/cai.html"
   },
   {
+    "slug": "camel",
+    "title": "Evidence — CaMeL: Defeating Prompt Injections by Design (arXiv 2503.18813)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/camel.html"
+  },
+  {
     "slug": "chinchilla",
     "title": "Chinchilla explainer: evidence ledger",
     "url": "https://agilealpha1.github.io/HackerPapers/evidence/chinchilla.html"
@@ -240,6 +245,11 @@
     "url": "https://agilealpha1.github.io/HackerPapers/evidence/muzero.html"
   },
   {
+    "slug": "ncm",
+    "title": "Evidence: A Neural Conversational Model (arXiv 1506.05869)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/ncm.html"
+  },
+  {
     "slug": "neuralstyle",
     "title": "Evidence — A Neural Algorithm of Artistic Style (Gatys, Ecker, Bethge 2015, arXiv 1508.06576v2)",
     "url": "https://agilealpha1.github.io/HackerPapers/evidence/neuralstyle.html"
@@ -310,6 +320,11 @@
     "url": "https://agilealpha1.github.io/HackerPapers/evidence/quipsharp.html"
   },
   {
+    "slug": "qwen3vl",
+    "title": "Evidence: Qwen3-VL-30B-A3B (arXiv 2511.21631)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/qwen3vl.html"
+  },
+  {
     "slug": "react",
     "title": "EVIDENCE — ReAct: Synergizing Reasoning and Acting in Language Models",
     "url": "https://agilealpha1.github.io/HackerPapers/evidence/react.html"
@@ -333,6 +348,11 @@
     "slug": "rope",
     "title": "RoPE / RoFormer — Evidence ledger",
     "url": "https://agilealpha1.github.io/HackerPapers/evidence/rope.html"
+  },
+  {
+    "slug": "safety",
+    "title": "Evidence: Concrete Problems in AI Safety (arXiv 1606.06565)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/safety.html"
   },
   {
     "slug": "sarathi",

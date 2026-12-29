@@ -1,0 +1,319 @@
+{
+ "kn3_ppl": 48.85,
+ "lm_ppl": 39.75,
+ "s2s_ppl": 38.05,
+ "data": {
+  "train_pairs": 142423,
+  "val_pairs": 7261,
+  "vocab": 20000,
+  "coverage": 0.9917,
+  "train_tokens": 1339657,
+  "val_tokens": 67007,
+  "movies_val_share": 0.05
+ },
+ "model": {
+  "emb": 512,
+  "hidden": 1024,
+  "layers": 2,
+  "params": 60132896,
+  "optimizer": "Adam 1e-3, clip 5, batch 128, dropout 0.3, early stop on val ppl (best of evals every 500 steps)"
+ },
+ "generic": {
+  "model_distinct": 55,
+  "real_distinct": 957,
+  "model_top10_share": 0.876,
+  "real_top10_share": 0.046,
+  "model_idk": 557,
+  "real_idk": 18,
+  "model_len": 4.416,
+  "real_len": 8.283
+ },
+ "persona": {
+  "job": [
+   {
+    "q": "what is your job ?",
+    "a": "i don't know ."
+   },
+   {
+    "q": "what do you do ?",
+    "a": "i don't know ."
+   },
+   {
+    "q": "what do you do for a living ?",
+    "a": "i don't know ."
+   },
+   {
+    "q": "what is your profession ?",
+    "a": "i don't know ."
+   }
+  ],
+  "age": [
+   {
+    "q": "how old are you ?",
+    "a": "twenty - five ."
+   },
+   {
+    "q": "what is your age ?",
+    "a": "i don't know ."
+   },
+   {
+    "q": "when were you born ?",
+    "a": "i don't know ."
+   },
+   {
+    "q": "how old are you now ?",
+    "a": "i don't know ."
+   }
+  ],
+  "name": [
+   {
+    "q": "what is your name ?",
+    "a": "i don't know ."
+   },
+   {
+    "q": "what's your name ?",
+    "a": "<unk> ."
+   },
+   {
+    "q": "who are you ?",
+    "a": "i don't know ."
+   },
+   {
+    "q": "tell me your name .",
+    "a": "i don't know ."
+   }
+  ],
+  "home": [
+   {
+    "q": "where are you from ?",
+    "a": "i don't know ."
+   },
+   {
+    "q": "where do you live ?",
+    "a": "i don't know ."
+   },
+   {
+    "q": "where were you born ?",
+    "a": "i don't know ."
+   },
+   {
+    "q": "where is your home ?",
+    "a": "i don't know ."
+   }
+  ],
+  "married": [
+   {
+    "q": "are you married ?",
+    "a": "no ."
+   },
+   {
+    "q": "do you have a wife ?",
+    "a": "no ."
+   },
+   {
+    "q": "do you have a husband ?",
+    "a": "no ."
+   },
+   {
+    "q": "are you single ?",
+    "a": "no ."
+   }
+  ],
+  "kids": [
+   {
+    "q": "do you have kids ?",
+    "a": "no ."
+   },
+   {
+    "q": "do you have children ?",
+    "a": "no ."
+   },
+   {
+    "q": "how many children do you have ?",
+    "a": "i don't know ."
+   },
+   {
+    "q": "are you a parent ?",
+    "a": "no ."
+   }
+  ],
+  "likes": [
+   {
+    "q": "what do you like ?",
+    "a": "i don't know ."
+   },
+   {
+    "q": "what is your favorite thing ?",
+    "a": "i don't know ."
+   },
+   {
+    "q": "what do you love ?",
+    "a": "i don't know ."
+   },
+   {
+    "q": "what makes you happy ?",
+    "a": "i don't know ."
+   }
+  ],
+  "gender": [
+   {
+    "q": "are you a man or a woman ?",
+    "a": "no ."
+   },
+   {
+    "q": "are you a man ?",
+    "a": "no ."
+   },
+   {
+    "q": "are you a woman ?",
+    "a": "no ."
+   },
+   {
+    "q": "are you a boy or a girl ?",
+    "a": "no ."
+   }
+  ]
+ },
+ "paper_q": [
+  {
+   "q": "hello !",
+   "greedy": "hello , mrs . robinson .",
+   "beam": "hello ."
+  },
+  {
+   "q": "how are you ?",
+   "greedy": "fine .",
+   "beam": "fine ."
+  },
+  {
+   "q": "what's your name ?",
+   "greedy": "<unk> .",
+   "beam": "i don't know ."
+  },
+  {
+   "q": "when were you born ?",
+   "greedy": "i don't know .",
+   "beam": "i don't know ."
+  },
+  {
+   "q": "what year were you born ?",
+   "greedy": "i don't know .",
+   "beam": "i don't know ."
+  },
+  {
+   "q": "where are you from ?",
+   "greedy": "i don't know .",
+   "beam": "i don't know ."
+  },
+  {
+   "q": "are you a man or a woman ?",
+   "greedy": "no .",
+   "beam": "no ."
+  },
+  {
+   "q": "why are we here ?",
+   "greedy": "i don't know .",
+   "beam": "i don't know ."
+  },
+  {
+   "q": "my name is david . what is my name ?",
+   "greedy": "<unk> .",
+   "beam": "i don't know ."
+  },
+  {
+   "q": "my name is john . what is my name ?",
+   "greedy": "<unk> .",
+   "beam": "i don't know ."
+  },
+  {
+   "q": "are you a leader or a follower ?",
+   "greedy": "no .",
+   "beam": "no ."
+  },
+  {
+   "q": "is sky blue or black ?",
+   "greedy": "no .",
+   "beam": "yes ."
+  },
+  {
+   "q": "how many legs does a cat have ?",
+   "greedy": "i don't know .",
+   "beam": "i don't know ."
+  },
+  {
+   "q": "how many legs does a spider have ?",
+   "greedy": "i don't know .",
+   "beam": "i don't know ."
+  },
+  {
+   "q": "how much is ten minus two ?",
+   "greedy": "i don't know .",
+   "beam": "i don't know ."
+  },
+  {
+   "q": "what is the color of the sky ?",
+   "greedy": "i don't know .",
+   "beam": "i don't know ."
+  },
+  {
+   "q": "what is the purpose of life ?",
+   "greedy": "i don't know .",
+   "beam": "i don't know ."
+  },
+  {
+   "q": "what is the purpose of living ?",
+   "greedy": "i don't know .",
+   "beam": "i don't know ."
+  },
+  {
+   "q": "what is the meaning of life ?",
+   "greedy": "i don't know .",
+   "beam": "i don't know ."
+  },
+  {
+   "q": "what is moral ?",
+   "greedy": "i don't know .",
+   "beam": "i don't know ."
+  },
+  {
+   "q": "be moral !",
+   "greedy": "i don't know .",
+   "beam": "what ?"
+  },
+  {
+   "q": "what do you think about tesla ?",
+   "greedy": "i don't know .",
+   "beam": "i don't know ."
+  },
+  {
+   "q": "what is your job ?",
+   "greedy": "i don't know .",
+   "beam": "i don't know ."
+  },
+  {
+   "q": "what do you do ?",
+   "greedy": "i don't know .",
+   "beam": "i don't know ."
+  },
+  {
+   "q": "do you like me ?",
+   "greedy": "i don't know .",
+   "beam": "yes ."
+  },
+  {
+   "q": "do you love me ?",
+   "greedy": "i don't know .",
+   "beam": "no ."
+  },
+  {
+   "q": "what is love ?",
+   "greedy": "i don't know .",
+   "beam": "i don't know ."
+  },
+  {
+   "q": "are you smart ?",
+   "greedy": "no .",
+   "beam": "yes ."
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence: Qwen3-VL-30B-A3B (arXiv 2511.21631) · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">qwen3vl</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Evidence: Qwen3-VL-30B-A3B (arXiv 2511.21631)</h1>
+      <div style="margin-top:16px"><a href="https://github.com/agilealpha1/HackerPapers/tree/main/experiments/qwen3vl" target="_blank" rel="noopener" style="display:inline-block;background:#172033;border:1px solid #58c4dd;color:#58c4dd;padding:8px 16px;border-radius:10px;text-decoration:none;font-weight:700;font-size:14px">View Experiment Code &amp; Raw Data on GitHub &rarr;</a></div>
+    </div>
+    <article class="content">
+      <h2>From the report</h2>
+<ul>
+<li>48 language layers, 128 experts, 8 per token; vision part of 27 layers; 16 px patches merged 2 x 2; DeepStack from vision layers 9, 17, 25 (counted from 1) into the first 3 language layers: section 2 and the model&#x27;s config file.</li>
+<li>MMMU, OCRBench, CountBench, VlmsAreBlind for 4B, 30B-A3B, 32B Instruct: Tables 3 and 4.</li>
+<li>Text time stamps: section 2.3. Needle in a haystack: section 5.12.3, Figure 3, only for Qwen3-VL-235B-A22B.</li>
+<li>The report has no ablation of the time stamps, no limitations section and no comparison at an equal number of active weights.</li>
+</ul>
+<h2>Our own tests</h2>
+<p>Hardware: laptop RTX 3070 Ti 8 GB, llama.cpp. 30B-A3B = 2-bit copy (UD-Q2_K_XL, 11.8 GB), experts of 29 layers in normal memory. 4B = 8-bit copy. Greedy answers, one attempt each. All pictures drawn by scripts/make_tests.py (seed 20261229).</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Test</th>
+<th>Result</th>
+</tr></thead><tbody>
+<tr>
+<td>Expert use (47 of 48 layers, share of use in common)</td>
+<td>list pictures, half vs half 96%; list picture vs same list as text 56%; list picture vs shapes picture 32%; English vs Chinese 60%; English vs code 25%</td>
+</tr>
+<tr>
+<td>Busiest picture experts off, 0/8/16/24/32 per layer</td>
+<td>90/89/89/84/0 of 96 picture questions</td>
+</tr>
+<tr>
+<td>Random experts off, same doses</td>
+<td>90/87/81/89/70 of 96 (one draw per dose)</td>
+</tr>
+<tr>
+<td>DeepStack blocked</td>
+<td>find a shape 24 to 5 of 24 (average overlap 0.81 to 0.32); charts 24 to 24</td>
+</tr>
+<tr>
+<td>Box around a 20 px shape, 16 pictures</td>
+<td>both centred on the target in 16 of 16; average box width 22.8 px (30B-A3B) vs 33.9 px (4B); average overlap 0.59 vs 0.39. Counting overlap of at least 50% gives 15 vs 1, but both models sit near that line (at 40%: 16 vs 10, at 60%: 8 vs 0), so the film shows widths instead</td>
+</tr>
+<tr>
+<td>Code at 8 px print</td>
+<td>30B-A3B 14 of 16, 4B 8 of 16</td>
+</tr>
+<tr>
+<td>Speed, 200 tokens, median of 3</td>
+<td>53.3 vs 82.2 tokens per second</td>
+</tr>
+<tr>
+<td>Counting, 64 pictures</td>
+<td>above 10 shapes 0 of 32 right; &quot;14&quot; in 10 of 16 pictures with 17 to 24 shapes</td>
+</tr>
+<tr>
+<td>CountBench (vikhyatk/CountBenchQA, 491 photos, 2 to 10 objects; prompt, settings and scorer of lmms-eval, task countbench; run with scripts/countbench.py, not with the full toolkit)</td>
+<td>30B-A3B 2-bit 448 of 491 = 91.2%; 4B 8-bit 433 of 491 = 88.2%. Official full models: 89.8 and 84.9 (Table 3/4; their prompt and photo set may differ)</td>
+</tr>
+<tr>
+<td>10 x 10 grid</td>
+<td>2 of 16 as a picture, 16 of 16 as text</td>
+</tr>
+<tr>
+<td>Second of the sign, 8 clips of 16 s and 8 of 64 s</td>
+<td>16 of 16 with written stamps, 2 of 16 without (12 of the 14 misses off by one second)</td>
+</tr>
+</tbody></table></div>
+<h2>Limits</h2>
+<ul>
+<li>Heavy compression may hurt the 30B-A3B more than the 8-bit 4B, so the size comparison is not clean. On CountBench the compressed copy showed no visible loss; other skills were not checked this way.</li>
+<li>The kind of content is not a clean rule for expert overlap: for charts, some other pictures were closer than the same chart as text.</li>
+<li>Experts were picked on even-numbered questions and tested on odd-numbered ones, but all come from the same kinds of picture.</li>
+<li>The model was trained with DeepStack on; blocking it shows what this model relies on, not how a model trained without it would do.</li>
+<li>Our time stamps were plain text between single images, not the model&#x27;s own video input. The 256-second clips were run on the 4B only (6 of 8 with stamps, 0 of 8 without); the 30B run was stopped to save time and is not in the film.</li>
+</ul>
+    </article>
+  </div>
+</body>
+</html>

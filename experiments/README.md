@@ -8,7 +8,7 @@ Every subfolder is automatically sanitized (zero local paths, zero tokens, zero 
 | :--- | :--- | :--- | :--- |
 | [`agentsmd`](./agentsmd/) | Evidence — Evaluating AGENTS.md (Gloaguen et al. 2026, arXiv 2602.11988) | 2 scripts · 1 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/agentsmd.html) |
 | [`brainchatgpt`](./brainchatgpt/) | Evidence — Your Brain on ChatGPT (arXiv 2506.08872) | 1 scripts · 6 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/brainchatgpt.html) |
-| [`camel`](./camel/) | camel | 1 scripts · 0 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/camel.html) |
+| [`camel`](./camel/) | Evidence — CaMeL: Defeating Prompt Injections by Design (arXiv 2503.18813) | 1 scripts · 5 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/camel.html) |
 | [`coconut`](./coconut/) | Evidence — Coconut (Hao et al. 2024, arXiv 2412.06769v4) | 3 scripts · 1 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/coconut.html) |
 | [`formalalgo`](./formalalgo/) | Evidence — Formal Algorithms for Transformers (Phuong & Hutter 2022, arXiv 2207.09238) | 2 scripts · 2 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/formalalgo.html) |
 | [`gans`](./gans/) | Evidence — Generative Adversarial Nets (Goodfellow et al. 2014, arXiv 1406.2661) | 2 scripts · 1 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/gans.html) |
@@ -16,10 +16,13 @@ Every subfolder is automatically sanitized (zero local paths, zero tokens, zero 
 | [`learnedindex`](./learnedindex/) | The Case for Learned Index Structures | 1 scripts · 2 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/learnedindex.html) |
 | [`measure-intelligence`](./measure-intelligence/) | On the Measure of Intelligence (Chollet 2019) | 2 scripts · 2 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/measure-intelligence.html) |
 | [`muzero`](./muzero/) | MuZero explainer — evidence | 2 scripts · 6 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/muzero.html) |
+| [`ncm`](./ncm/) | Evidence: A Neural Conversational Model (arXiv 1506.05869) | 1 scripts · 2 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/ncm.html) |
 | [`neuralstyle`](./neuralstyle/) | Evidence — A Neural Algorithm of Artistic Style (Gatys, Ecker, Bethge 2015, arXiv 1508.06576v2) | 2 scripts · 1 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/neuralstyle.html) |
 | [`ntm`](./ntm/) | Neural Turing Machines — evidence | 2 scripts · 1 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/ntm.html) |
 | [`orca-fleet`](./orca-fleet/) | Evidence — Orca (stablyai/orca) explainer | 1 scripts · 3 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/orca-fleet.html) |
+| [`qwen3vl`](./qwen3vl/) | Evidence: Qwen3-VL-30B-A3B (arXiv 2511.21631) | 3 scripts · 13 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/qwen3vl.html) |
 | [`resnet`](./resnet/) | Deep Residual Learning for Image Recognition | 2 scripts · 16 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/resnet.html) |
+| [`safety`](./safety/) | Evidence: Concrete Problems in AI Safety (arXiv 1606.06565) | 1 scripts · 5 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/safety.html) |
 | [`sparsemoe`](./sparsemoe/) | Evidence — Sparsely-Gated Mixture-of-Experts (Shazeer et al. 2017, arXiv 1701.06538v1) | 3 scripts · 1 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/sparsemoe.html) |
 | [`textbooks`](./textbooks/) | Textbooks Are All You Need — evidence | 1 scripts · 4 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/textbooks.html) |
 | [`tinystories`](./tinystories/) | TinyStories episode — evidence | 1 scripts · 2 JSONs | [Evidence](https://agilealpha1.github.io/HackerPapers/evidence/tinystories.html) |

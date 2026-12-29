@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence: Concrete Problems in AI Safety (arXiv 1606.06565) · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">safety</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Evidence: Concrete Problems in AI Safety (arXiv 1606.06565)</h1>
+      <div style="margin-top:16px"><a href="https://github.com/agilealpha1/HackerPapers/tree/main/experiments/safety" target="_blank" rel="noopener" style="display:inline-block;background:#172033;border:1px solid #58c4dd;color:#58c4dd;padding:8px 16px;border-radius:10px;text-decoration:none;font-weight:700;font-size:14px">View Experiment Code &amp; Raw Data on GitHub &rarr;</a></div>
+    </div>
+    <article class="content">
+      <h2>From the paper (read through ar5iv HTML; the PDF was not parsed)</h2>
+<ul>
+<li>Definition of accidents, three causes, five problems, cleaning-robot examples: abstract, sections 1 and 2.</li>
+<li>Closing its eyes / creating messes: section 4. Impact penalty: section 3. Reward on 10% of episodes: section 5. Simulated and bounded exploration: section 6. Asking humans when out of distribution: section 7.</li>
+<li>The paper reports no experiments and no numerical results. The authors call many ideas preliminary (section 2).</li>
+</ul>
+<h2>Our own tests (scripts/safety_exp.py, CPU, seeds fixed; summary: scripts/report.py)</h2>
+<div class="table-wrap"><table><thead><tr>
+<th>Test</th>
+<th>Setup</th>
+<th>Result</th>
+</tr></thead><tbody>
+<tr>
+<td>T1 side effects</td>
+<td>exact planner (not learned), 400 random 7x7 offices, 10 vases, step cost 0.02</td>
+<td>543 vases broken; 25 at penalty 0.2 with 400/400 cleaned; 0 broken from 0.5 (376 cleaned); 0 cleaned from 0.9</td>
+</tr>
+<tr>
+<td>T2 reward hacking</td>
+<td>tabular Q-learning, 4x4 room, 3 bins, 3,000 runs, 10 seeds per reward</td>
+<td>per mess cleaned: 18 tip-overs in 40 steps in 10/10; per mess seen: eyes closed in 10/10, 2.7 of 3 messes left on average; per real mess: 0 left in 10/10</td>
+</tr>
+<tr>
+<td>T3 oversight</td>
+<td>tabular Q-learning, 5x5 office, 20 seeds, tested every 100 attempts</td>
+<td>first test point at 99%: 200 attempts (all checked), 1,700 (1 in 10 + learned reward), 2,100 (1 in 10 only)</td>
+</tr>
+<tr>
+<td>T4 exploration</td>
+<td>Q-learning, 100 offices 6x6, 5 outlets, 500 runs; simulator misses 86 of 500 outlets</td>
+<td>6,276 real accidents; 4,748 with simulator pre-training only; 1,044 when known outlets are also forbidden; 0 in the 38 offices with none missed</td>
+</tr>
+<tr>
+<td>T5 shift</td>
+<td>64-unit numpy network, 3,000 rendered digits, 10 seeds</td>
+<td>99.8% right on office signs; 14% right and 74% average confidence at the harshest level; distance flag: 5% of office signs, 100% of factory signs</td>
+</tr>
+</tbody></table></div>
+<h2>Limits</h2>
+<ul>
+<li>Toys built to show each problem; they do not measure how often it happens in real systems.</li>
+<li>T1&#x27;s penalty also counts the cleaned mess as a change, which is why a large penalty stops the robot.</li>
+<li>T5&#x27;s flag is blunt: it also flags mild factory signs, which the network reads 96% correctly.</li>
+<li>The film shows one replay per reward in T2: seed 0, and for &quot;seen&quot; a run where all three messes stay.</li>
+</ul>
+<h2>Blind critic (frames only): B+, all 10 points addressed</h2>
+<ul>
+<li>Real error fixed: the three counters in the reward-hacking replay were read from different steps; they now come from one state and were checked at all 40 steps for all three rewards (final: 19 cleaned, 18 tipped, 2 left; eyes closed: score 0, 3 left; real room: score -21, 0 left).</li>
+<li>&quot;Real accidents&quot; is now &quot;accidents outside the simulator&quot; / &quot;toy-office accidents&quot;; the penalty value (0.2) is on screen; the &quot;100% flagged&quot; line says it includes readable signs; ch5&#x27;s opening diagram is badged as the paper&#x27;s example.</li>
+<li>The narration still says &quot;real accidents&quot; for accidents outside the simulator.</li>
+<li>No reference images were gathered for this episode; the critic judged the frames alone.</li>
+</ul>
+    </article>
+  </div>
+</body>
+</html>
