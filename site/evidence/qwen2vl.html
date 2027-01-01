@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence: Qwen2-VL (arXiv 2409.12191) · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">qwen2vl</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Evidence: Qwen2-VL (arXiv 2409.12191)</h1>
+      <div style="margin-top:16px"><a href="https://github.com/agilealpha1/HackerPapers/tree/main/experiments/qwen2vl" target="_blank" rel="noopener" style="display:inline-block;background:#172033;border:1px solid #58c4dd;color:#58c4dd;padding:8px 16px;border-radius:10px;text-decoration:none;font-weight:700;font-size:14px">View Experiment Code &amp; Raw Data on GitHub &rarr;</a></div>
+    </div>
+    <article class="content">
+      <h2>From the paper</h2>
+<ul>
+<li>Authors Wang, Bai, Tan and others (Qwen Team, Alibaba), September 2024.</li>
+<li>Tiles, section 2.1: the vision part uses 14-pixel patches and joins 2 x 2 of them, so one token covers 28 x 28 pixels. A 224 x 224 picture becomes 64 tokens (plus two marker tokens, 66 in the paper).</li>
+<li>Video, section 2.1: 2 frames a second, two frames joined into one set of tiles, at most 16,384 tokens per video in training.</li>
+<li>M-RoPE, section 2.1 and Figure 3: each tile gets a time, a height and a width number. Text uses the same value three times and goes on from the largest number so far.</li>
+<li>OCRBench, Table 7 (7B): 572 at 64 tokens, 828 at 576, 824 at 1,600, 786 at 3,136, 866 at its own size (1,924 tokens on average). InfoVQA 75.89 against 77.27 at 3,136, RealWorldQA 70.07 against 70.59, MMMU 53.44 at both.</li>
+<li>M-RoPE against one plain count, Table 8 (Qwen2-1.5B with a ViT-L, after pre-training): better on all three video tests, mixed on picture tests.</li>
+<li>Length, Figure 5 (72B, Video-MME medium): 68.2, 70.1, 70.4, 71.3, 70.4, 71.1 at 8K, 16K, 32K, 48K, 64K, 80K tokens, read from the figure labels.</li>
+<li>Worked out by us: 20 minutes x 60 x 2 frames / 2 = 1,200 time steps, against up to 16,384 tiles counted one by one.</li>
+<li>Later work: Qwen3-VL (arXiv 2511.21631) keeps both ideas and spreads the three numbers more evenly over the frequencies.</li>
+</ul>
+<h2>Our own tests (Qwen2-VL-2B-Instruct, one Colab T4, transformers 5.27.1, most likely answer)</h2>
+<div class="table-wrap"><table><thead><tr>
+<th>Test</th>
+<th>Result</th>
+</tr></thead><tbody>
+<tr>
+<td>OCRBench, 500 pictures (every second one), answer must contain the right text</td>
+<td>own size with at least 100 tiles 81.4% (737 tiles on average), plain own size 77.4% (705), 64 tiles 53.6%, 256 72.2%, 576 77.0%, 1,600 77.6%</td>
+</tr>
+<tr>
+<td>Own size (at least 100) minus 1,600 tiles</td>
+<td>3.8 points, 95% range 1.0 to 6.4</td>
+</tr>
+<tr>
+<td>157 tiny pictures (under 30 tiles)</td>
+<td>80.9% against 65.6% at 1,600 tiles</td>
+</tr>
+<tr>
+<td>60 very large pictures (over 1,500 tiles)</td>
+<td>80.0% against 15.0% at 64 tiles</td>
+</tr>
+<tr>
+<td>40 long pages, 1:8, one code each</td>
+<td>own size (800 tiles) 40, square with 256 tiles 36, square with 784 tiles 38, own shape with about 256 tiles 38, square with 64 tiles 0</td>
+</tr>
+<tr>
+<td>40 pages with 8-pixel letters</td>
+<td>27 at 1x, 38 at 3x, 39 at 6x, 38 at 8x</td>
+</tr>
+<tr>
+<td>Boxes, 60 pictures, center within 8% of the picture</td>
+<td>language part mirrored or all equal 60 right; vision part mirrored: 50 at the mirror image</td>
+</tr>
+<tr>
+<td>Left, right, above, below, 200 questions</td>
+<td>normal 176, language part mirrored 176, vision part mirrored 94</td>
+</tr>
+<tr>
+<td>Which circle came first or last, 400 questions, two choices</td>
+<td>normal 80.8% (95% range 76.8 to 84.5), time numbers all equal 71.0%, backwards 62.0%, one plain count 53.8%</td>
+</tr>
+</tbody></table></div>
+<h2>Limits</h2>
+<ul>
+<li>We tested only the smallest model. The paper also has 7B and 72B.</li>
+<li>We changed the numbers inside a finished model. That shows what it uses now, not what helped it learn. The paper&#x27;s Table 8 trains separate models.</li>
+<li>&quot;Place comes from the vision part&quot; holds for our simple pictures: one shape on a white page. A crowded picture may need more.</li>
+<li>We checked that the changed numbers really reached the model, for both parts, before we counted the results.</li>
+<li>The minimum of 100 tiles in &quot;own size&quot; is the paper&#x27;s own setting for Table 7 (at least 100, at most 16,384 tiles; we stopped at 4,096). Without the minimum the score is 77.4%, no better than 1,600 tiles for all, but with less than half the tiles.</li>
+<li>The test pages in the film are redrawn from the same random seed in Verdana; the test itself used DejaVu Sans. The codes are the same.</li>
+<li>A 5 x 5 table lookup test was dropped: the model got only 15 of 120 right even with normal numbers.</li>
+</ul>
+    </article>
+  </div>
+</body>
+</html>

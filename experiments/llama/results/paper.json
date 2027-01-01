@@ -1,0 +1,9 @@
+{"_source": "arXiv 2302.13971v1, page numbers of the PDF",
+ "mix": [["CommonCrawl", 67.0, 1.10, "3.3 TB"], ["C4", 15.0, 1.06, "783 GB"], ["GitHub", 4.5, 0.64, "328 GB"], ["Wikipedia", 4.5, 2.45, "83 GB"], ["Books", 4.5, 2.23, "85 GB"], ["ArXiv", 2.5, 1.06, "92 GB"], ["StackExchange", 2.0, 1.03, "78 GB"]],
+ "sizes": [["7B", 6.7, 4096, 32, 32, 1.0], ["13B", 13.0, 5120, 40, 40, 1.0], ["33B", 32.5, 6656, 52, 60, 1.4], ["65B", 65.2, 8192, 64, 80, 1.4]],
+ "t3_65b": {"names": ["BoolQ", "PIQA", "SIQA", "HellaSwag", "WinoGrande", "ARC-e", "ARC-c", "OBQA"], "llama65": [85.3, 82.8, 52.3, 84.2, 77.0, 78.9, 56.0, 60.2], "chinchilla70": [83.7, 81.8, 51.3, 80.8, 74.9, null, null, null], "palm540": [88.0, 82.3, null, 83.4, 81.1, 76.6, 53.0, 53.4]},
+ "gpus": 2048, "tok_per_s_gpu": 380, "tokens": 1.4e12, "days": 21, "months_dev": 5, "mwh_dev": 2638, "tco2_dev": 1015,
+ "gpu_hours": {"7B": 82432, "13B": 135168, "33B": 530432, "65B": 1022362},
+ "mmlu": {"llama65": 63.4, "chinchilla70": 67.5, "palm540": 69.3, "gpt3": 43.9, "llama13": 46.9, "llamaI65": 68.9}, "books_gb": 177, "others_books_tb": 2,
+ "truthful": {"gpt3_175": 0.28, "llama65": 0.57, "llama7": 0.33}, "toxic_respectful": {"7B": 0.081, "13B": 0.095, "33B": 0.087, "65B": 0.141}, "toxic_basic": {"7B": 0.106, "13B": 0.104, "33B": 0.107, "65B": 0.128},
+ "chinchilla_rec": [10, 200], "llama7_tokens": 1000}

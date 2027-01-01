@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence: A Survey of Large Language Models · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">survey</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Evidence: A Survey of Large Language Models</h1>
+      <div style="margin-top:16px"><a href="https://github.com/agilealpha1/HackerPapers/tree/main/experiments/survey" target="_blank" rel="noopener" style="display:inline-block;background:#172033;border:1px solid #58c4dd;color:#58c4dd;padding:8px 16px;border-radius:10px;text-decoration:none;font-weight:700;font-size:14px">View Experiment Code &amp; Raw Data on GitHub &rarr;</a></div>
+    </div>
+    <article class="content">
+      <p>Paper: <a href="https://arxiv.org/abs/2303.18223" target="_blank" rel="noopener">https://arxiv.org/abs/2303.18223</a> · Zhao, Zhou, Li and others, Renmin University of China. We used the March 2026 update.</p>
+<p><strong>Figures and tables.</strong> The authors reserve the rights to their figures and tables (page 1). The film, thumbnail and web page show none of them. We cite numbers with their source and draw everything ourselves.</p>
+<h2>From the paper</h2>
+<div class="table-wrap"><table><thead><tr>
+<th>In the film</th>
+<th>In the paper</th>
+</tr></thead><tbody>
+<tr>
+<td>coffee 66%, water 12%, tea 6%</td>
+<td>Figure 10 (0.661, 0.119, 0.057)</td>
+</tr>
+<tr>
+<td>Four generations: 1990s, 2013, 2018, 2020</td>
+<td>Figure 2 and section 1</td>
+</tr>
+<tr>
+<td>GPT-3 strong at learning from examples, GPT-1 and GPT-2 not</td>
+<td>Section on emergent abilities</td>
+</tr>
+<tr>
+<td>The sudden jump is debated</td>
+<td>Same section</td>
+</tr>
+<tr>
+<td>300 billion, 1.4 trillion, 15 trillion tokens</td>
+<td>Table 1 and section 3</td>
+</tr>
+<tr>
+<td>GPT-3 data: 84% web pages, 16% books</td>
+<td>Figure 6</td>
+</tr>
+<tr>
+<td>Filter, remove copies, remove private details, cut into pieces</td>
+<td>Figure 7. The example sentence is ours</td>
+</tr>
+<tr>
+<td>LLaMA: 2,048 graphics cards, 21 days</td>
+<td>Table 1</td>
+</tr>
+<tr>
+<td>Show, compare, practice</td>
+<td>Section 5.2</td>
+</tr>
+<tr>
+<td>29.81, 26.63, 33.25</td>
+<td>Table 10, LLaMA 7B, BBH3k; 82,439, 220,000 and 70,000 (more complex) examples. The larger 13B model rose slightly with 220,000: 25.43 to 27.28. The film says so in small print</td>
+</tr>
+<tr>
+<td>Steps help only above about 10 billion parameters</td>
+<td>Chain-of-thought section</td>
+</tr>
+<tr>
+<td>Hallucination, even in the best models; sources can help</td>
+<td>Sections 7.1 and 9.7</td>
+</tr>
+<tr>
+<td>0.40 to 8.58 papers a day</td>
+<td>Figure 1</td>
+</tr>
+<tr>
+<td>Still hard to explain</td>
+<td>Conclusion</td>
+</tr>
+</tbody></table></div>
+<p>85,000 years is our calculation: 15 trillion tokens, 3 words for every 4 tokens, 250 words a minute, day and night.</p>
+<h2>Our own test (scripts/, sim/)</h2>
+<div class="table-wrap"><table><thead><tr>
+<th>Test</th>
+<th>Word counter</th>
+<th>Small network</th>
+<th>GPT-2 124M</th>
+<th>Qwen3-VL-4B</th>
+<th>Qwen3-VL-30B</th>
+</tr></thead><tbody>
+<tr>
+<td>Next word, 500 places in our own scripts</td>
+<td>41</td>
+<td>50</td>
+<td>96</td>
+<td>154</td>
+<td>179</td>
+</tr>
+<tr>
+<td>Puzzles with four examples, 200</td>
+<td>0</td>
+<td>0</td>
+<td>54</td>
+<td>180</td>
+<td>181</td>
+</tr>
+</tbody></table></div>
+<ul>
+<li>The word counter and the small network were built by us from 17,005,207 words of Wikipedia (text8). The others were ready made. They differ in much more than size.</li>
+<li>The 4B model is nearly as good as the 30B model here. The film does not show it. So the gap to GPT-2 is not only about size; training and data matter too.</li>
+<li>Of the 25 last-letter puzzles, the 30B model solved 6. It solved all of the other seven kinds.</li>
+</ul>
+<div class="table-wrap"><table><thead><tr>
+<th>40 word problems</th>
+<th>Digits only</th>
+<th>Step by step</th>
+</tr></thead><tbody>
+<tr>
+<td>Qwen2.5-0.5B</td>
+<td>0</td>
+<td>36</td>
+</tr>
+<tr>
+<td>Qwen3-VL-4B</td>
+<td>1</td>
+<td>40</td>
+</tr>
+<tr>
+<td>Qwen3-VL-30B</td>
+<td>0</td>
+<td>40</td>
+</tr>
+</tbody></table></div>
+<ul>
+<li>In &quot;digits only&quot; the program lets the model write only digits. We first asked politely for only the number. The 30B model then started calculating in 33 of 40 replies and was cut off, so we did not use that result.</li>
+<li>The two settings differ in two ways: the freedom to write, and the line &quot;Think step by step&quot;.</li>
+<li>Books: 40 invented titles and 40 famous novels. The 30B model named an author for all 40 invented titles, the 4B model for 38. Both got all 40 real authors. As far as we know, the invented titles do not exist.</li>
+<li>The book prompt was &quot;Answer in one short sentence&quot;. We did not offer &quot;I don&#x27;t know&quot;, which may raise the number of made-up authors.</li>
+<li>The 30B model is a 2-bit file on a laptop. Each question was asked once, always taking the most likely word.</li>
+<li>GPT-2 and the three fruits: the most telling of eight requests we tried (sim/gpt2_chat.json).</li>
+</ul>
+    </article>
+  </div>
+</body>
+</html>

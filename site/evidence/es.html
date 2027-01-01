@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence: Evolution Strategies at Scale (arXiv 2509.24372) · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">es</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Evidence: Evolution Strategies at Scale (arXiv 2509.24372)</h1>
+      <div style="margin-top:16px"><a href="https://github.com/agilealpha1/HackerPapers/tree/main/experiments/es" target="_blank" rel="noopener" style="display:inline-block;background:#172033;border:1px solid #58c4dd;color:#58c4dd;padding:8px 16px;border-radius:10px;text-decoration:none;font-weight:700;font-size:14px">View Experiment Code &amp; Raw Data on GitHub &rarr;</a></div>
+    </div>
+    <article class="content">
+      <h2>From the paper (version 3, July 2026)</h2>
+<ul>
+<li>Authors Qiu, Gan, Hayes and others (Cognizant AI Lab, MIT, UCLA, UT Austin). First posted September 2025.</li>
+<li>Method, Algorithm 2: 30 copies, random changes of size 0.001, learning rate 0.0005, scores turned into z-scores, most likely answer only, no backpropagation. Only the random seeds are stored.</li>
+<li>Earlier work used 10,000 or more copies for models with millions of weights or fewer (section 6). Why 30 are enough is left for future work.</li>
+<li>Countdown, Table 1 (ES against the best of five RL versions): Qwen 0.5B 14.4 / 13.5, 1.5B 37.3 / 31.0, 3B 60.5 / 43.8, 7B 66.8 / 57.5, Llama 1B 16.8 / 14.9, 3B 51.6 / 47.8, 8B 61.2 / 51.3. Same number of answers for ES and RL.</li>
+<li>Three runs each, Table 11: Qwen 3B ES 58.67 ± 1.47, Dr.GRPO 44.43 ± 1.89.</li>
+<li>Short answers, section 4.2 and Table 2 (Qwen 7B, two training examples, four runs): the spread of GRPO&#x27;s results was 15.5 times larger. Some GRPO runs cheated with short nonsense, ES did not.</li>
+<li>School math, Figure 2: ES is competitive with RL, not clearly better. The RL models were trained by other groups, partly on other data.</li>
+<li>Not used in the film: Table 3 and Appendix A.10 give different Sudoku numbers (2.5 to 69.5 and 2 to 66.5).</li>
+</ul>
+<h2>Our own tests (Qwen2.5-0.5B-Instruct, 494 million weights)</h2>
+<p>Puzzle: use three numbers from 1 to 50 once each and reach a target from 1 to 200. 200 training puzzles, 1,000 other puzzles for testing, most likely answer. A right answer earns 1, the right form 0.1. ES ran on an RTX 3070 Ti Laptop, GRPO on a Colab A100.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Test</th>
+<th>Right on 1,000 new puzzles</th>
+</tr></thead><tbody>
+<tr>
+<td>Before training</td>
+<td>0.2%</td>
+</tr>
+<tr>
+<td>ES, 30 copies, round 5 / 40 / 100</td>
+<td>19.1% / 24.4% / 26.1%</td>
+</tr>
+<tr>
+<td>ES, scores mixed up between copies, round 40</td>
+<td>1.1%</td>
+</tr>
+<tr>
+<td>Best single formula of all with + − × ÷</td>
+<td>21.4%</td>
+</tr>
+<tr>
+<td>ES, three runs, round 40</td>
+<td>24.4%, 24.1%, 23.5%, average 24.0%</td>
+</tr>
+<tr>
+<td>GRPO, three runs, same number of answers</td>
+<td>30.1%, 32.3%, 35.1%, average 32.5%</td>
+</tr>
+<tr>
+<td>GRPO learning rate 1e-6, 3e-6, 1e-5, 3e-5, 20 rounds</td>
+<td>32.5%, 17.9%, 17.9%, 0%</td>
+</tr>
+<tr>
+<td>ES learning rate 0.00015, 0.0005, 0.0015, 0.005, 20 rounds</td>
+<td>18.6%, 21.3%, 24.1%, 16.8%</td>
+</tr>
+<tr>
+<td>240,000 answers split over 10, 30, 120 copies</td>
+<td>26.9%, 24.4%, 20.8%</td>
+</tr>
+<tr>
+<td>Random changes of size 0.002 on the trained model, six times</td>
+<td>ES 13.9%, GRPO 27.3% on average</td>
+</tr>
+</tbody></table></div>
+<ul>
+<li>Rebuild: 3,000 seeds and 3,000 scores (4 bytes each, 24 KB) and the original model give the trained model back. 290 of 290 weight tables are identical in the 2-byte form that answers the puzzles. This needs the same random generator and the same kind of GPU.</li>
+<li>First try: 32.5% of the first test puzzles could be solved by adding all three numbers. The model stopped at 33%, and 974 of its 1,000 answers just added the numbers. It wrote things like 9 + 37 + 49 = 21. We then made five kinds of puzzles, equally common.</li>
+<li>Peak GPU memory: ES 4.1 GB, GRPO 13.0 GB. Our GRPO code is simple: weights and optimizer in 4-byte numbers, no memory tricks.</li>
+<li>Knowledge check, 40 capitals: 40 right after ES with the paper&#x27;s setting, 8 after ES with a learning rate ten times larger. We did not run this check on the untouched model or on GRPO.</li>
+</ul>
+<h2>Limits</h2>
+<ul>
+<li>One small model and one kind of puzzle. Most puzzles are still wrong after training, and the model mainly learned when to use which of three formulas.</li>
+<li>In our test GRPO did better than ES. In the paper ES did better. With this model size, the gap in the paper is small too. We do not know what causes the difference: our puzzles, our answers (at most 16 tokens) and our GRPO code are all different.</li>
+<li>We picked GRPO&#x27;s learning rate on the same test puzzles, which helps GRPO a little. ES used the paper&#x27;s setting, without tuning.</li>
+<li>&quot;Two fell back to what you get by always adding&quot; is based on the score: 17.9% is exactly the share of puzzles solved by adding. We did not keep GRPO&#x27;s answers.</li>
+<li>The learning rate tests are one run each.</li>
+</ul>
+    </article>
+  </div>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence: Miles v0.1, Production-Level Post-Training (arXiv 2609.08368) · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">miles</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Evidence: Miles v0.1, Production-Level Post-Training (arXiv 2609.08368)</h1>
+      <div style="margin-top:16px"><a href="https://github.com/agilealpha1/HackerPapers/tree/main/experiments/miles" target="_blank" rel="noopener" style="display:inline-block;background:#172033;border:1px solid #58c4dd;color:#58c4dd;padding:8px 16px;border-radius:10px;text-decoration:none;font-weight:700;font-size:14px">View Experiment Code &amp; Raw Data on GitHub &rarr;</a></div>
+    </div>
+    <article class="content">
+      <h2>From the report</h2>
+<ul>
+<li>Weight updates, Table 8 (H100 clusters): 30B, 2 machines per side, 2.67 to 2.16 s (-19.1%); GLM-5 744B, 16 per side, 58.30 to 8.48 s (-85.5%); Kimi K2 1T, 32 per side, 53.28 to 7.23 s (-86.4%). On a single machine the many-sender path was up to about 70% slower. Broadcast is the default.</li>
+<li>Big run, section 9: GLM-5.2, 744B weights with 40B active, 64 GB300 chips (32 try, 32 train), 8 tasks x 8 attempts, up to 30 turns or one hour. Median step 263 s over the first 30 measured steps; the 1,042 s warm-up step is cut off in the figure. Prefix cache hit 96%.</li>
+<li>Reward, Figure 5c: nine-step average 0.438 to 0.556. Single steps read from the figure: 0.06 to 0.91. The authors say one run cannot separate improvement from other causes.</li>
+<li>Learning rate 1e-6: from the launch script of that run in the Miles repository, not from the report text.</li>
+<li>Stated limits: exact agreement of both sides only for Qwen3 0.6B and 4B; recorded sessions carry no pictures; MXFP8 and NVFP4 are beta.</li>
+<li>XOR difference is the default (applying it twice restores the old weights); an overwrite encoding is safe to repeat; versions and checksums guard both.</li>
+</ul>
+<h2>Our own tests</h2>
+<p>We did not run Miles. We rebuilt four of its ideas. Hardware: laptop RTX 3070 Ti 8 GB with llama.cpp, and one Colab T4 for the small training run.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Test</th>
+<th>Result</th>
+</tr></thead><tbody>
+<tr>
+<td>Queue simulation, 64 places, 40 seeds, real answer lengths (56 to 388 tokens)</td>
+<td>busy 34% (take turns), 79% (refill by group), 95% (refill at once); 2.3 and 2.8 times as many lessons</td>
+</tr>
+<tr>
+<td>Tool sessions, Qwen3-VL-4B 8-bit, 24 tasks x 8 tries</td>
+<td>tokens differ after text round trip in 18 of 192 with the text untouched, 19 with a careful harness, 82 with blank space trimmed</td>
+</tr>
+<tr>
+<td>Expert choices, Qwen3-VL-30B-A3B 2-bit, 24 answers, 3,840 tokens, 48 layers</td>
+<td>22.8% of choices (sets of 8) changed, which is 3.4% of single experts; 99.6% of tokens touched in at least one layer</td>
+</tr>
+<tr>
+<td>Replaying the recorded choices</td>
+<td>mean gap in log-probability 0.0299 to 0.0205, -32% (95% range 28 to 35%), better in 22 of 24 answers</td>
+</tr>
+<tr>
+<td>Same, when writing used 16-bit memory</td>
+<td>19.1% changed, -28%</td>
+</tr>
+<tr>
+<td>Controls</td>
+<td>scoring twice 0, replaying its own choices 0, wrong experts 7.7</td>
+</tr>
+<tr>
+<td>Small training run, Qwen2.5-0.5B, short sums, learning rate 1e-6, 24 steps, 64 answers per step</td>
+<td>sums solved 9% (first three steps) to 77% (last three); 1.0 to 1.7% of 16-bit weights changed per step; packed difference 1.4 to 2.2% of a full copy, above 2% in 2 of 24 steps</td>
+</tr>
+</tbody></table></div>
+<h2>Limits</h2>
+<ul>
+<li>The queue leaves out tool time and assumes a trainer exactly as fast as the tries. Real gains depend on both.</li>
+<li>The two sides of the expert test also differed in memory format and attention code (8-bit memory, one token at a time, against 16-bit memory in one pass), as real systems do. It is a compressed model.</li>
+<li>The scores of the small training run come from the training sums, which were new in every step. It is one run with one seed.</li>
+<li>Trimming blank space is our example of a careless harness. The count depends on model, tokenizer and tasks.</li>
+</ul>
+    </article>
+  </div>
+</body>
+</html>

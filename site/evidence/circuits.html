@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence: A Mathematical Framework for Transformer Circuits (Anthropic, December 2021) · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">circuits</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Evidence: A Mathematical Framework for Transformer Circuits (Anthropic, December 2021)</h1>
+      
+    </div>
+    <article class="content">
+      <p>Everything in this film comes from the paper. We ran no tests of our own. Paper: <a href="https://transformer-circuits.pub/2021/framework/index.html" target="_blank" rel="noopener">https://transformer-circuits.pub/2021/framework/index.html</a> · Elhage, Nanda, Olsson and others.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>In the film</th>
+<th>In the paper</th>
+</tr></thead><tbody>
+<tr>
+<td>Toy models with zero, one and two attention layers, no MLP layers</td>
+<td>Model simplifications, model details</td>
+</tr>
+<tr>
+<td>Twelve heads per layer, 64 numbers wide, up to 2,048 tokens</td>
+<td>Model details</td>
+</tr>
+<tr>
+<td>Everything is added to one stream</td>
+<td>Residual stream</td>
+</tr>
+<tr>
+<td>1 + 24 + 144 paths</td>
+<td>Path expansion of the two-layer model. Exact only with the attention patterns held fixed</td>
+</tr>
+<tr>
+<td>Barack, then Obama: a table of pairs in the weights</td>
+<td>Zero-layer transformers (bigrams)</td>
+</tr>
+<tr>
+<td>Two tables: who looks at whom, what it changes</td>
+<td>QK and OV circuits of the one-layer model</td>
+</tr>
+<tr>
+<td>keep … in → mind, keep … at → bay</td>
+<td>Skip-trigram examples</td>
+</tr>
+<tr>
+<td>10 of 12 heads appear to copy (the paper: &quot;It appears that&quot;, by one summary score)</td>
+<td>Copying heads, one-layer model</td>
+</tr>
+<tr>
+<td>keep … in bay, keep … at mind as &quot;bugs&quot;</td>
+<td>Skip-trigram bugs. The paper calls its examples slightly cherry-picked</td>
+</tr>
+<tr>
+<td>Mr and Mrs D urs ley … Mr D → urs</td>
+<td>Induction head example, first paragraph of Harry Potter</td>
+</tr>
+<tr>
+<td>Random tokens repeated three times</td>
+<td>Checking the mechanism of induction heads</td>
+</tr>
+<tr>
+<td>1.8, 5.2 and 0.3 nats</td>
+<td>Term importance analysis: direct path, individual heads, virtual heads, each on top of the ones before</td>
+</tr>
+<tr>
+<td>4.0 and 0.05 nats</td>
+<td>Same analysis, layer 2 heads and layer 1 heads, each given the other. Without layer 2, layer 1 heads are worth 1.3</td>
+</tr>
+<tr>
+<td>Two thirds of a normal transformer left out</td>
+<td>MLP layers, share of the parameters</td>
+</tr>
+<tr>
+<td>Corrected diagram</td>
+<td>Correction: attention head composition diagram</td>
+</tr>
+</tbody></table></div>
+<h2>Drawings, not data</h2>
+<ul>
+<li>The opening: which two heads light up is our choice.</li>
+<li>Chapter 5: positions of the twelve heads are read off the paper&#x27;s histogram, so they are approximate.</li>
+<li>Chapter 7: token numbers in the random rows are made up.</li>
+<li>Chapter 8: lines in the &quot;corrected&quot; network are a sketch.</li>
+<li>&quot;Then came Barack&quot; is our own example sentence.</li>
+</ul>
+    </article>
+  </div>
+</body>
+</html>

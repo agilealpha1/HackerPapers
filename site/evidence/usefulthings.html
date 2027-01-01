@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence: A Few Useful Things to Know About Machine Learning · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">usefulthings</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Evidence: A Few Useful Things to Know About Machine Learning</h1>
+      <div style="margin-top:16px"><a href="https://github.com/agilealpha1/HackerPapers/tree/main/experiments/usefulthings" target="_blank" rel="noopener" style="display:inline-block;background:#172033;border:1px solid #58c4dd;color:#58c4dd;padding:8px 16px;border-radius:10px;text-decoration:none;font-weight:700;font-size:14px">View Experiment Code &amp; Raw Data on GitHub &rarr;</a></div>
+    </div>
+    <article class="content">
+      <p>Paper: <a href="https://homes.cs.washington.edu/~pedrod/papers/cacm12.pdf" target="_blank" rel="noopener">https://homes.cs.washington.edu/~pedrod/papers/cacm12.pdf</a> · Pedro Domingos, University of Washington · Communications of the ACM, October 2012, vol. 55 no. 10, pages 78 to 87. Page numbers below count from the first page of the PDF.</p>
+<p>None of the paper&#x27;s figures appear in the film, thumbnail or web page. We quote short phrases, cite numbers with their source, and draw everything ourselves.</p>
+<h2>From the paper</h2>
+<div class="table-wrap"><table><thead><tr>
+<th>In the film</th>
+<th>In the paper</th>
+</tr></thead><tbody>
+<tr>
+<td>A thousand funds with a 50% chance each year; one may win ten years in a row by luck</td>
+<td>Page 5</td>
+</tr>
+<tr>
+<td>Twelve lessons that textbooks often leave out</td>
+<td>Page 1, &quot;12 key lessons&quot;, &quot;folk knowledge&quot;</td>
+</tr>
+<tr>
+<td>Testing on the training data is the most common beginner&#x27;s mistake; keep some data to yourself</td>
+<td>Page 3</td>
+</tr>
+<tr>
+<td>Data alone is not enough; learning is like farming, with seeds and nutrients</td>
+<td>Page 4. There the example is 100 yes-or-no facts and a million examples</td>
+</tr>
+<tr>
+<td>The answer depends on two clues, 98 more are useless; nearest neighbor &quot;effectively makes random predictions&quot;</td>
+<td>Page 5</td>
+</tr>
+<tr>
+<td>In many dimensions most of an orange is skin</td>
+<td>Page 5. The paper gives no percentages</td>
+</tr>
+<tr>
+<td>&quot;Easily the most important factor is the features used&quot;</td>
+<td>Page 7</td>
+</tr>
+<tr>
+<td>&quot;a dumb algorithm with lots and lots of data beats a clever one with modest amounts of it&quot;</td>
+<td>Page 8, called a rule of thumb</td>
+</tr>
+<tr>
+<td>Try the simplest learners first</td>
+<td>Page 8</td>
+</tr>
+<tr>
+<td>From one favorite, to many, to combining them; Netflix winner and runner-up each combined over 100 learners, and joining the two improved it further</td>
+<td>Pages 8 and 9</td>
+</tr>
+<tr>
+<td>Beer and diapers; correlation is not causation; run the experiment</td>
+<td>Page 10</td>
+</tr>
+</tbody></table></div>
+<p>The film covers a selection of the twelve lessons, not all of them.</p>
+<h2>Ours, not the paper&#x27;s</h2>
+<ul>
+<li>The switches and the lamp, the email, the drawings and the three questions at the end.</li>
+<li>&quot;Textbooks often leave out&quot; is our short form of the paper&#x27;s remark that much of this knowledge is hard to find in textbooks.</li>
+</ul>
+<h2>Our own tests (scripts/, sim/)</h2>
+<p><strong>Lucky funds (luck.py).</strong> One seeded random run: 1,000, 509, 255, 119, 61, 28, 14, 6, 4, 2, 1. We chose a run that ends with exactly one winner. The chance that at least one fund wins all ten years is 62.4%; in the other runs nobody does. The same fund won 5 of its next 10 years. Over 1,000 such winners the average is 5.06.</p>
+<p><strong>Best of 1,000 guessers (luck.py).</strong> 100 yes-or-no questions, 1,000 repeats. Winner: 66.2 on average, 64 to 69 in most runs. Same winner on a new exam: 49.9.</p>
+<p><strong>Every rule (lunch.py).</strong> All 65,536 rules on four switches, 12 settings shown, 4 hidden. Always yes, most common answer, most similar setting: exactly 50% each. On the 68 rules that depend on one or two switches: 50%, 63% and 80%.</p>
+<p><strong>Useless clues (dims.py).</strong> Answer = clue 1 and clue 2. Nearest neighbor. The score counts yes and no equally, because only a quarter of the answers are yes.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Clues</th>
+<th>2</th>
+<th>5</th>
+<th>10</th>
+<th>20</th>
+<th>50</th>
+<th>100</th>
+</tr></thead><tbody>
+<tr>
+<td>1,000 examples</td>
+<td>100%</td>
+<td>100%</td>
+<td>95%</td>
+<td>80%</td>
+<td>68%</td>
+<td>62%</td>
+</tr>
+<tr>
+<td>10,000 examples</td>
+<td>100%</td>
+<td>100%</td>
+<td>100%</td>
+<td>87%</td>
+<td>72%</td>
+<td>65%</td>
+</tr>
+</tbody></table></div>
+<ul>
+<li><strong>A difference from the paper.</strong> It says the result is effectively random. In our test it stays somewhat above guessing. The film shows both.</li>
+</ul>
+<p><strong>Orange peel.</strong> Share = 1 − 0.95 to the power of the dimensions: 14%, 40%, 92%, 99.4% for 3, 10, 50 and 100.</p>
+<p><strong>One straight cut (rings.py).</strong> 400 dots to learn from, 4,000 to test, 20 repeats: 52.8% without the distance, 100% with it. The groups have a gap between them, which makes 100% possible. We chose the distance because we knew the shape. That is the point of the lesson.</p>
+<p><strong>Next word (words.py).</strong> Wikipedia text (text8), 20,000 test places, first guess counted. Both programs count words.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Words read</th>
+<th>10,000</th>
+<th>100,000</th>
+<th>1 million</th>
+<th>4 million</th>
+<th>16 million</th>
+</tr></thead><tbody>
+<tr>
+<td>Dumb (one word back)</td>
+<td>8.7%</td>
+<td>11.9%</td>
+<td>14.3%</td>
+<td>15.2%</td>
+<td>15.6%</td>
+</tr>
+<tr>
+<td>Clever (up to three back)</td>
+<td>8.8%</td>
+<td>12.0%</td>
+<td>15.4%</td>
+<td>not run</td>
+<td>not run</td>
+</tr>
+</tbody></table></div>
+<ul>
+<li>The comparison depends on the amounts chosen. With equal data the clever one is level or ahead.</li>
+</ul>
+<p><strong>Trees (rings.py).</strong> 64 yes-or-no facts, hidden if-then rules, 12 made-up tasks, 1,000 examples. One full tree: 64%. Votes of 1, 3, 11, 31, 101 simpler trees: 58, 62, 66, 69, 71%. The 101 votes beat the single tree in 12 of 12 tasks. The grid in chapter 7 is one task with 15 trees and 24 questions, a small sample.</p>
+    </article>
+  </div>
+</body>
+</html>

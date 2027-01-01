@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence: Playing Atari with Deep Reinforcement Learning (DeepMind, December 2013) · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">atari</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Evidence: Playing Atari with Deep Reinforcement Learning (DeepMind, December 2013)</h1>
+      <div style="margin-top:16px"><a href="https://github.com/agilealpha1/HackerPapers/tree/main/experiments/atari" target="_blank" rel="noopener" style="display:inline-block;background:#172033;border:1px solid #58c4dd;color:#58c4dd;padding:8px 16px;border-radius:10px;text-decoration:none;font-weight:700;font-size:14px">View Experiment Code &amp; Raw Data on GitHub &rarr;</a></div>
+    </div>
+    <article class="content">
+      <p>Paper: <a href="https://arxiv.org/abs/1312.5602" target="_blank" rel="noopener">https://arxiv.org/abs/1312.5602</a> · Mnih, Kavukcuoglu, Silver, Graves, Antonoglou, Wierstra, Riedmiller.</p>
+<h2>From the paper</h2>
+<div class="table-wrap"><table><thead><tr>
+<th>In the film</th>
+<th>In the paper</th>
+</tr></thead><tbody>
+<tr>
+<td>Seven games, same network, algorithm and settings</td>
+<td>Sections 1 and 5</td>
+</tr>
+<tr>
+<td>Last four screens, 84 x 84, grey</td>
+<td>Section 4.1</td>
+</tr>
+<tr>
+<td>One output for each button</td>
+<td>Section 4.1</td>
+</tr>
+<tr>
+<td>Space Invaders: every 3rd frame instead of every 4th, because of blinking lasers</td>
+<td>Section 5</td>
+</tr>
+<tr>
+<td>Memory of 1 million frames, batches of 32</td>
+<td>Section 5</td>
+</tr>
+<tr>
+<td>168 vs 31 (Breakout), 20 vs -3 (Pong), 470 vs 368 (Enduro)</td>
+<td>Table 1, average scores, human = median after about two hours</td>
+</tr>
+<tr>
+<td>581 vs 3,690 (Space Invaders), 1,705 vs 28,010 (Seaquest)</td>
+<td>Table 1</td>
+</tr>
+<tr>
+<td>Ahead of Sarsa and Contingency on all seven games</td>
+<td>Table 1. Against the evolved player (best single games) it is ahead on six</td>
+</tr>
+<tr>
+<td>Value peaks as the torpedo is about to hit</td>
+<td>Figure 3</td>
+</tr>
+<tr>
+<td>No divergence seen, no theoretical guarantee</td>
+<td>Section 5.1</td>
+</tr>
+</tbody></table></div>
+<p>The replay idea is from Lin, 1993. The frozen copy (target network) is from DeepMind&#x27;s 2015 follow-up: <a href="https://www.nature.com/articles/nature14236" target="_blank" rel="noopener">https://www.nature.com/articles/nature14236</a></p>
+<h2>Our own test (scripts/dqn_exp.py, sim/run1, sim/run2)</h2>
+<p>A 40 x 40 pixel brick game, the paper&#x27;s network shape, 400,000 steps, memory of 60,000 steps, four runs for each setting. Score = mean of 100 games for each run, with 1 random button press in 20.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Setting</th>
+<th>Mean</th>
+<th>Four runs</th>
+</tr></thead><tbody>
+<tr>
+<td>2013 recipe, first batch</td>
+<td>12.2</td>
+<td>13.3, 12.7, 14.4, 8.5</td>
+</tr>
+<tr>
+<td>2013 recipe, second batch</td>
+<td>12.2</td>
+<td>11.5, 13.7, 12.5, 11.2</td>
+</tr>
+<tr>
+<td>Learns from the newest 32 steps only</td>
+<td>0.4</td>
+<td>0.4, 0.3, 0.4, 0.5</td>
+</tr>
+<tr>
+<td>Small memory (1,000 steps)</td>
+<td>2.4</td>
+<td>1.9, 1.6, 2.7, 3.2</td>
+</tr>
+<tr>
+<td>One screen instead of four</td>
+<td>10.8</td>
+<td>12.1, 11.9, 11.5, 7.8</td>
+</tr>
+<tr>
+<td>Frozen copy only</td>
+<td>12.8</td>
+<td>9.8, 12.8, 13.7, 15.0</td>
+</tr>
+<tr>
+<td>Smaller steps only</td>
+<td>17.1</td>
+<td>11.0, 21.8, 16.5, 19.1</td>
+</tr>
+<tr>
+<td>Both</td>
+<td>21.5</td>
+<td>17.4, 23.3, 21.2, 24.2</td>
+</tr>
+<tr>
+<td>Both, one screen</td>
+<td>18.4</td>
+<td>20.5, 18.8, 15.1, 19.1</td>
+</tr>
+<tr>
+<td>Both, newest 32 steps only</td>
+<td>2.9</td>
+<td>3.8, 2.2, 4.8, 0.9</td>
+</tr>
+<tr>
+<td>Random buttons / follow the ball</td>
+<td>0.2 / 23.3</td>
+<td>400 games each</td>
+</tr>
+</tbody></table></div>
+<ul>
+<li>Peak of the 2013 recipe: 27.4 at 70,000 steps (first batch), 22.4 at 40,000 (second batch).</li>
+<li>Promised vs real at 30,000 steps (discounted the same way): 159.5 vs 2.4. With the frozen copy: 1.0 vs 2.8. Late in training the frozen copy still promises too much: 6.5 vs 3.0.</li>
+<li>Value around a brick hit (sim/values.json, 1,802 hits, one agent with both changes, 100,000 steps): 3.6, 4.0, 3.4.</li>
+<li>Opening: one recorded game of 23 points; that agent averages 25.6 over 64 games.</li>
+</ul>
+<h2>Limits</h2>
+<ul>
+<li>One tiny game of our own for the main results. Four runs do not make a strong statistical claim.</li>
+<li>Differences from the paper: smaller screens, smaller memory, fewer steps, no frame skipping.</li>
+<li>&quot;Guesses feed themselves&quot; is one likely reason for the decline; we did not prove the cause.</li>
+<li>Some drawings are simplified. The rules in chapter 8 are our own examples.</li>
+</ul>
+    </article>
+  </div>
+</body>
+</html>

@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence: BERT, Pre-training of Deep Bidirectional Transformers (arXiv 1810.04805) · HackerPapers Evidence</title>
+  <style>
+  :root {
+    --bg: #0b0f17; --card: #101622; --border: #243044;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #58c4dd; --gold: #f4c152;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65; padding: 32px 20px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  nav { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 14px; }
+  nav a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  .sep { color: #475569; }
+  .hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px; margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.25; color: #f8fafc; }
+  .content {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    margin: 28px 0 12px; font-size: 20px; color: var(--gold);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 20px 0 8px; font-size: 16px; color: var(--cyan); }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 16px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #172033; border: 1px solid #26344d; border-radius: 5px;
+    padding: 1px 6px; font-size: 0.9em; color: #bae6fd;
+  }
+  a { color: var(--cyan); }
+  .table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td {
+    text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: #f8fafc; background: #141c2c; font-weight: 700; }
+  tr:hover td { background: rgba(88, 196, 221, 0.04); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    display: block; text-decoration: none; background: var(--card);
+    border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .card-slug { font-size: 12px; color: var(--cyan); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .card-title { margin-top: 6px; font-size: 16px; font-weight: 700; color: #f8fafc; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">HackerPapers</a>
+      <span class="sep">/</span>
+      <a href="index.html">Evidence &amp; Fact-Check</a>
+      <span class="sep">/</span>
+      <span style="color:#94a3b8">bert</span>
+    </nav>
+    <div class="hero">
+      <div class="eyebrow">Evidence &amp; Fact-Check Log</div>
+      <h1>Evidence: BERT, Pre-training of Deep Bidirectional Transformers (arXiv 1810.04805)</h1>
+      <div style="margin-top:16px"><a href="https://github.com/agilealpha1/HackerPapers/tree/main/experiments/bert" target="_blank" rel="noopener" style="display:inline-block;background:#172033;border:1px solid #58c4dd;color:#58c4dd;padding:8px 16px;border-radius:10px;text-decoration:none;font-weight:700;font-size:14px">View Experiment Code &amp; Raw Data on GitHub &rarr;</a></div>
+    </div>
+    <article class="content">
+      <h2>From the paper</h2>
+<ul>
+<li>Authors Devlin, Chang, Lee, Toutanova (Google AI Language), first version 11 October 2018.</li>
+<li>Hidden words, section 3.1: 15% of WordPiece tokens are picked; 80% become [MASK], 10% a random token, 10% stay. &quot;my dog is hairy&quot; is the example of appendix A.1.</li>
+<li>Sentence task, section 3.1: 50% true next, 50% random; footnote 5 gives 97% to 98% accuracy. Table 5: without it, SQuAD 88.5 to 87.9, QNLI 88.4 to 84.9.</li>
+<li>Size and cost: Base 110 million, Large 340 million numbers; 800 million words of books and 2,500 million of Wikipedia; 4 days, Large on 64 TPU chips (appendix A.2); fine-tuning at most one hour on one Cloud TPU (section 3.2).</li>
+<li>SQuAD 1.1 test F1, Table 2: human 91.2, 7-model group with extra TriviaQA data 93.2, best earlier system 91.7 (nlnet, a group of models), best published single model 85.8. The big single model has only a development score, 90.9.</li>
+<li>One-sided twin, Table 5 (Base, development set): 88.5 with both tasks, 87.9 without the sentence task, 77.8 left to right without the sentence task, 84.9 with an extra two-way layer.</li>
+<li>Later work: RoBERTa (arXiv 1907.11692, section 4.2) found that dropping the sentence task matches or slightly improves results. Google Search use, one in 10 English searches in the U.S.: <a href="https://blog.google/products/search/search-language-understanding-bert/" target="_blank" rel="noopener">https://blog.google/products/search/search-language-understanding-bert/</a> (25 October 2019).</li>
+</ul>
+<h2>Our own tests (bert-base-uncased, one Colab T4)</h2>
+<div class="table-wrap"><table><thead><tr>
+<th>Test</th>
+<th>Result</th>
+</tr></thead><tbody>
+<tr>
+<td>Hidden word, 4,000 AG News stories, one word each with at least 10 words on both sides, first guess among 13,864 words that are one piece in both models</td>
+<td>BERT both sides 56.5%, GPT-2 small left side 36.4%, BERT left side only 9.3%, BERT right side only 16.6%</td>
+</tr>
+<tr>
+<td>Difference BERT both sides minus GPT-2</td>
+<td>20.0 points, 95% range 18.4 to 21.6</td>
+</tr>
+<tr>
+<td>BERT with the left side plus 1, 2, 3, 5, 8 words from the right</td>
+<td>36.8, 46.2, 49.8, 52.4, 54.3%</td>
+</tr>
+<tr>
+<td>20 words with several meanings (CoarseWSD-20), closest known example, average over words</td>
+<td>input 57.4%, after layer 1 90.2%, after layer 12 96.4%; always the most common meaning 66.7%</td>
+</tr>
+<tr>
+<td>Next sentence, 2,000 CNN news pairs of each kind, share of &quot;yes&quot;</td>
+<td>true next 96.7%, same two swapped 94.1%, same story at least 6 sentences apart 85.2%, other story 23.4%</td>
+</tr>
+<tr>
+<td>Movie reviews SST-2, 872 test sentences, average of 3 runs, 100 labels</td>
+<td>BERT 83.1%, same network from nothing 56.4%, word counts 56.9%</td>
+</tr>
+<tr>
+<td>Same, 10,000 labels</td>
+<td>BERT 90.5%, from nothing 77.6%, word counts 79.2%</td>
+</tr>
+</tbody></table></div>
+<h2>Limits</h2>
+<ul>
+<li>GPT-2 is a later model (2019) of similar size, trained on other text. The comparison is not a clean test of direction; the paper&#x27;s own twin (Table 5) is.</li>
+<li>BERT was never trained to see only the left side, so 9% shows that it needs both sides, not that it is bad at language.</li>
+<li>The hidden word test ran twice. GPT-2 gave 36.6% and 36.4% (16-bit rounding); BERT gave the same number. The film uses the second run.</li>
+<li>&quot;From nothing&quot; used two learning rates and the better average is shown. The higher rate failed to learn at 10,000 labels. More tuning could raise it.</li>
+<li>The crane picture shows 3 main directions; each layer is scaled to the same size, so distances between layers cannot be compared. At the input many points sit on top of each other, so there they are moved slightly apart (film and web page).</li>
+<li>The opening line was picked from cases where BERT was right and GPT-2 was not.</li>
+</ul>
+    </article>
+  </div>
+</body>
+</html>

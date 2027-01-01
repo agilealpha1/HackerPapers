@@ -10,6 +10,11 @@
     "url": "https://agilealpha1.github.io/HackerPapers/evidence/aqlm.html"
   },
   {
+    "slug": "atari",
+    "title": "Evidence: Playing Atari with Deep Reinforcement Learning (DeepMind, December 2013)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/atari.html"
+  },
+  {
     "slug": "attention",
     "title": "EVIDENCE.md — Attention Is All You Need (arXiv:1706.03762)",
     "url": "https://agilealpha1.github.io/HackerPapers/evidence/attention.html"
@@ -23,6 +28,16 @@
     "slug": "batchnorm",
     "title": "Evidence Ledger — Batch Normalization (2015)",
     "url": "https://agilealpha1.github.io/HackerPapers/evidence/batchnorm.html"
+  },
+  {
+    "slug": "bert",
+    "title": "Evidence: BERT, Pre-training of Deep Bidirectional Transformers (arXiv 1810.04805)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/bert.html"
+  },
+  {
+    "slug": "biasvar",
+    "title": "Evidence: A High-Bias, Low-Variance Introduction to Machine Learning for Physicists",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/biasvar.html"
   },
   {
     "slug": "bitnet158",
@@ -48,6 +63,11 @@
     "slug": "chinchilla",
     "title": "Chinchilla explainer: evidence ledger",
     "url": "https://agilealpha1.github.io/HackerPapers/evidence/chinchilla.html"
+  },
+  {
+    "slug": "circuits",
+    "title": "Evidence: A Mathematical Framework for Transformer Circuits (Anthropic, December 2021)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/circuits.html"
   },
   {
     "slug": "coconut",
@@ -98,6 +118,11 @@
     "slug": "eagle",
     "title": "EAGLE — Evidence ledger",
     "url": "https://agilealpha1.github.io/HackerPapers/evidence/eagle.html"
+  },
+  {
+    "slug": "es",
+    "title": "Evidence: Evolution Strategies at Scale (arXiv 2509.24372)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/es.html"
   },
   {
     "slug": "flashattention-deep",
@@ -235,6 +260,11 @@
     "url": "https://agilealpha1.github.io/HackerPapers/evidence/megatron.html"
   },
   {
+    "slug": "miles",
+    "title": "Evidence: Miles v0.1, Production-Level Post-Training (arXiv 2609.08368)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/miles.html"
+  },
+  {
     "slug": "mixtral",
     "title": "Evidence ledger: Mixtral 8x7B",
     "url": "https://agilealpha1.github.io/HackerPapers/evidence/mixtral.html"
@@ -318,6 +348,11 @@
     "slug": "quipsharp",
     "title": "QuIP# explainer: evidence ledger",
     "url": "https://agilealpha1.github.io/HackerPapers/evidence/quipsharp.html"
+  },
+  {
+    "slug": "qwen2vl",
+    "title": "Evidence: Qwen2-VL (arXiv 2409.12191)",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/qwen2vl.html"
   },
   {
     "slug": "qwen3vl",
@@ -425,6 +460,11 @@
     "url": "https://agilealpha1.github.io/HackerPapers/evidence/streamingllm.html"
   },
   {
+    "slug": "survey",
+    "title": "Evidence: A Survey of Large Language Models",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/survey.html"
+  },
+  {
     "slug": "switch",
     "title": "Evidence ledger: Switch Transformer",
     "url": "https://agilealpha1.github.io/HackerPapers/evidence/switch.html"
@@ -453,6 +493,11 @@
     "slug": "ulysses",
     "title": "EVIDENCE — DeepSpeed-Ulysses (Jacobs et al. · arXiv 2309.14509v2, 4 Oct 2023)",
     "url": "https://agilealpha1.github.io/HackerPapers/evidence/ulysses.html"
+  },
+  {
+    "slug": "usefulthings",
+    "title": "Evidence: A Few Useful Things to Know About Machine Learning",
+    "url": "https://agilealpha1.github.io/HackerPapers/evidence/usefulthings.html"
   },
   {
     "slug": "visualizingcnn",
